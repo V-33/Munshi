@@ -1,5 +1,7 @@
 "use client";
-import { Fragment, useEffect, useState } from "react";
+import { Fragment, useEffect, useRef, useState } from "react";
+import gsap from "gsap";
+import { useGSAP } from "@gsap/react";
 import { client } from "@/lib/api";
 import { periodLabel, rupees } from "@/lib/format";
 import type { CaseView, VerifyResult } from "@/lib/types";
@@ -24,13 +26,21 @@ export function ResultHero({ c }: { c: CaseView }) {
   const heads: [string, keyof typeof s.cash_payable][] = [["IGST", "igst"], ["CGST", "cgst"], ["SGST", "sgst"]];
   const itc = g ? g.itc_elg.itc_net.iamt + g.itc_elg.itc_net.camt + g.itc_elg.itc_net.samt : null;
   const carried = s.credit_carried_forward.igst + s.credit_carried_forward.cgst + s.credit_carried_forward.sgst;
+  const root = useRef<HTMLElement>(null);
+  useGSAP(() => {
+    const el = root.current?.querySelector(".payable");
+    if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const o = { v: 0 };
+    gsap.to(o, { v: s.cash_payable_total, duration: 1.6, ease: "power3.out", onUpdate: () => { el.textContent = rupees(o.v); } });
+    gsap.fromTo(root.current!.querySelectorAll(".head, dl > div"), { autoAlpha: 0, y: 10 }, { autoAlpha: 1, y: 0, stagger: 0.07, delay: 0.5, duration: 0.5, ease: "power3.out" });
+  }, { scope: root });
   return (
-    <section className="card overflow-hidden p-0">
+    <section ref={root} className="card overflow-hidden p-0">
       <div className="bg-ledger-900 px-6 py-6 text-white">
         <p className="text-sm text-ledger-200">GST to pay in cash for {periodLabel(c.business.period)}</p>
-        <p className="num mt-1 text-4xl font-semibold tracking-tight">{rupees(s.cash_payable_total)}</p>
+        <p className="payable num mt-1 text-4xl font-semibold tracking-tight sm:text-5xl">{rupees(s.cash_payable_total)}</p>
         <div className="mt-3 flex flex-wrap gap-x-6 gap-y-1 text-sm text-ledger-100">
-          {heads.map(([l, k]) => <span key={k}>{l} <span className="num">{rupees(s.cash_payable[k])}</span></span>)}
+          {heads.map(([l, k]) => <span key={k} className="head">{l} <span className="num">{rupees(s.cash_payable[k])}</span></span>)}
         </div>
       </div>
       <dl className="grid grid-cols-2 divide-x divide-stone-100 sm:grid-cols-4">

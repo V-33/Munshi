@@ -10,6 +10,7 @@ import { fileName, rupees } from "@/lib/format";
 import type { ManualDoc, ReviewItem } from "@/lib/types";
 import { BankLine, DocViewer } from "@/components/DocViewer";
 import { InvoiceForm } from "@/components/InvoiceForm";
+import { Stamp, StampInfo } from "@/components/Stamp";
 
 export default function ReviewConsole({ params }: { params: { id: string } }) {
   const router = useRouter();
@@ -18,6 +19,7 @@ export default function ReviewConsole({ params }: { params: { id: string } }) {
   const [busy, setBusy] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
   const [docIdx, setDocIdx] = useState(0);
+  const [stamp, setStamp] = useState<StampInfo | null>(null);
 
   const items = useMemo(() => (c?.review ?? []).filter((i) => i.status !== "withdrawn"), [c]);
   const open = items.filter((i) => i.status === "open");
@@ -36,8 +38,13 @@ export default function ReviewConsole({ params }: { params: { id: string } }) {
     setBusy(true); setError(null); setNotice(null);
     try {
       const v = await client.answer(c!.case_id, it.id, key, payload);
-      setC(v);
+      const reject = key === "discard" || key === "hold";
+      const label = key === "manual" ? "Keyed in" : reject ? "Rejected" : key === it.suggested ? "Approved" : "Overridden";
+      setStamp({ text: label, sub: `by reviewer · ${new Date().toLocaleTimeString("en-IN", { hour: "2-digit", minute: "2-digit" })}`, tone: reject ? "no" : "ok", n: Date.now() });
       if (v.notice) setNotice(v.notice);
+      // let the stamp land on this document before the console moves to the next one
+      await new Promise((r) => setTimeout(r, 900));
+      setC(v);
       const next = v.review.find((i) => i.status === "open" && i.id !== it.id);
       setSel(next?.id ?? null);
     } catch (e) {
@@ -103,7 +110,8 @@ export default function ReviewConsole({ params }: { params: { id: string } }) {
         </nav>
 
         {/* evidence */}
-        <div className="min-w-0 space-y-3 lg:sticky lg:top-20 lg:h-fit">
+        <div className="relative min-w-0 space-y-3 lg:sticky lg:top-20 lg:h-fit">
+          <Stamp s={stamp} />
           {item && fileRefs.length > 1 && (
             <div className="flex gap-1">
               {fileRefs.map((r, n) => (

@@ -4,8 +4,12 @@ import { useEffect, useRef, useState } from "react";
 import { API, FORCE_REPLAY, REPLAYS, client } from "@/lib/api";
 import { replay } from "@/lib/replay";
 import { checkGstin } from "@/lib/gstin";
-import { STEPS } from "@/lib/steps";
 import { useApiHealth } from "@/components/ModeBadge";
+import { HeroScene } from "@/components/landing/HeroScene";
+import { HeroCopy } from "@/components/landing/HeroCopy";
+import { StepsStory } from "@/components/landing/StepsStory";
+import { VerifyTerminal } from "@/components/landing/VerifyTerminal";
+import { Reveal } from "@/components/landing/Reveal";
 
 const ARCHETYPES = [
   { key: "electronics", label: "Electronics shop" },
@@ -70,52 +74,74 @@ export default function Home() {
   const uploadsOff = !API || FORCE_REPLAY || health === "offline";
 
   return (
-    <div className="space-y-14">
-      <section className="grid items-center gap-10 pt-4 lg:grid-cols-[1.2fr_1fr]">
-        <div>
-          <p className="eyebrow text-ledger-700">An AI-run bookkeeping and GST firm</p>
-          <h1 className="mt-3 font-serif text-4xl font-semibold leading-tight sm:text-5xl">
-            Send us your month.<br />Get back books and GST returns, ready to file.
-          </h1>
-          <p className="mt-4 max-w-xl text-lg text-stone-600">
-            Munshi&apos;s agents read every bill, reconcile your bank, and compute GSTR-1 and GSTR-3B. A person looks only at the few
-            things that need judgment, and every figure can be checked by code that didn&apos;t produce it.
-          </p>
-          <div className="mt-7 flex flex-wrap items-center gap-3">
-            <button className="btn-primary px-6 py-3 text-base" onClick={runSample} disabled={!!busy}>
-              {busy === "sample" ? "Starting…" : "Close a sample month"}
-            </button>
-            <a href="#start" className="btn-ghost px-5 py-3 text-base">Upload your own</a>
-          </div>
-          <p className="mt-3 text-xs text-stone-500">
-            {live ? "Runs live on the API, with a synthetic electronics shop's November." : health === "waking" ? "The API is waking up; until it answers, the sample replays a recorded run." : "Replays a recorded run of the real pipeline. No sign-up, no keys."}
-          </p>
-        </div>
-        <div className="card relative overflow-hidden p-0">
-          <div className="border-b border-stone-100 px-5 py-3 text-xs text-stone-500">What happens to one month</div>
-          <ol className="divide-y divide-stone-100">
-            {STEPS.map((s, i) => (
-              <li key={s.key} className="flex items-start gap-3 px-5 py-2.5">
-                <span className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[10px] font-bold ${s.key === "review" ? "bg-flag-100 text-flag-700" : "bg-ledger-100 text-ledger-700"}`}>{i + 1}</span>
-                <span className="text-sm"><span className="font-medium">{s.agent}.</span> <span className="text-stone-600">{s.does}</span></span>
-              </li>
-            ))}
-          </ol>
+    <div>
+      {/* hero */}
+      <section className="relative overflow-hidden bg-ledger-900 text-paper">
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_60%_at_75%_40%,rgba(47,122,85,.45),transparent_70%)]" />
+        <div className="pointer-events-none absolute inset-0 opacity-[.07] [background-image:linear-gradient(rgba(255,255,255,.6)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.6)_1px,transparent_1px)] [background-size:48px_48px]" />
+        <div className="relative mx-auto grid max-w-6xl items-center gap-6 px-4 pb-16 pt-14 lg:grid-cols-[1.15fr_1fr] lg:pb-24 lg:pt-20">
+          <HeroCopy
+            busy={busy === "sample"}
+            onSample={runSample}
+            note={live ? "Runs live on the API: a synthetic electronics shop's November." : health === "waking" ? "The API is waking up; until it answers, the sample replays a recorded run." : "Replays a recorded run of the real pipeline. No sign-up, no keys."}
+          />
+          <HeroScene />
         </div>
       </section>
 
-      <section className="grid gap-4 sm:grid-cols-3">
-        {[
-          ["Code calculates, models read", "A model may read an HSN code off a photo. The tax rate always comes from the CBIC schedule, and every rupee is added up in plain code."],
-          ["People only where it matters", "An invalid GSTIN, a bill missing from GSTR-2B, a payment with no invoice: these go to a person. Routine lines close on their own."],
-          ["Verify it yourself", "An independent verifier recomputes both returns with a separate calculator and traces every figure to a source document."],
-        ].map(([t, d]) => (
-          <div key={t} className="card"><h3 className="font-semibold">{t}</h3><p className="mt-2 text-sm text-stone-600">{d}</p></div>
-        ))}
+      {/* proof band */}
+      <Reveal className="border-b border-stone-200 bg-white">
+        <div className="mx-auto grid max-w-6xl grid-cols-2 gap-y-8 px-4 py-10 sm:grid-cols-4">
+          {[
+            ["8", "steps, each with narrow tools", ""],
+            ["12", "independent checks on every return", ""],
+            ["0", "sums done by a language model", ""],
+            ["0", "spent on models: free tiers only", "₹"],
+          ].map(([n, label, pre]) => (
+            <div key={label} className="reveal px-2">
+              <p className="font-serif text-5xl font-semibold tracking-tight text-ledger-700">{pre}<span className="count" data-to={n}>{n}</span></p>
+              <p className="mt-1 max-w-[14rem] text-sm text-stone-600">{label}</p>
+            </div>
+          ))}
+        </div>
+      </Reveal>
+
+      {/* the story */}
+      <section className="mx-auto max-w-6xl px-4 py-20">
+        <Reveal className="max-w-2xl">
+          <p className="reveal eyebrow text-ledger-700">How a month closes</p>
+          <h2 className="reveal mt-3 font-serif text-4xl font-semibold leading-tight sm:text-5xl">Seven agents do the work. A person makes the calls.</h2>
+          <p className="reveal mt-4 text-lg text-stone-600">Each step has one job and narrow tools. Anything that needs judgment stops at a person instead of being guessed.</p>
+        </Reveal>
+        <div className="mt-12"><StepsStory /></div>
       </section>
 
-      <section id="start" className="scroll-mt-20 space-y-4">
-        <h2 className="font-serif text-2xl font-semibold">Start a month</h2>
+      {/* verification */}
+      <section className="bg-ledger-900 text-paper">
+        <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 py-20 lg:grid-cols-[1fr_1.15fr]">
+          <Reveal>
+            <p className="reveal eyebrow text-emerald-300/80">Don&apos;t trust it. Check it.</p>
+            <h2 className="reveal mt-3 font-serif text-4xl font-semibold leading-tight sm:text-5xl">The code that makes a return never grades it.</h2>
+            <ul className="mt-6 space-y-4 text-ledger-100">
+              {[
+                ["Two calculators, no shared code.", "The pipeline computes tax in integer paise; a separate reference calculator recomputes it in decimals. They must agree to the paisa."],
+                ["Official shapes.", "GSTR-1 and GSTR-3B are checked against JSON Schemas built from the GSTN formats."],
+                ["Every figure has a source.", "Each ledger line traces to an uploaded file by its hash, and every decision a person made is in the review log."],
+              ].map(([t, d]) => (
+                <li key={t} className="reveal"><p className="font-semibold text-paper">{t}</p><p className="mt-0.5 text-sm text-ledger-100/80">{d}</p></li>
+              ))}
+            </ul>
+          </Reveal>
+          <VerifyTerminal />
+        </div>
+      </section>
+
+      {/* start */}
+      <section id="start" className="mx-auto max-w-6xl scroll-mt-16 space-y-6 px-4 py-20">
+        <Reveal>
+          <p className="reveal eyebrow text-ledger-700">Try it</p>
+          <h2 className="reveal mt-3 font-serif text-4xl font-semibold">Close a month now</h2>
+        </Reveal>
         <div className="grid gap-4 lg:grid-cols-[1fr_1.3fr]">
           <div className="card space-y-4">
             <div>
@@ -124,8 +150,8 @@ export default function Home() {
             </div>
             {REPLAYS.map((r) => (
               <button key={r.name} onClick={() => go(replay.newId(r.name))}
-                className="block w-full rounded-lg border border-stone-200 px-4 py-3 text-left transition hover:border-ledger-500 hover:bg-ledger-50">
-                <span className="block text-sm font-medium">{r.label}</span>
+                className="group block w-full rounded-xl border border-stone-200 px-4 py-3 text-left transition hover:-translate-y-0.5 hover:border-ledger-500 hover:bg-ledger-50 hover:shadow-md">
+                <span className="flex items-center justify-between text-sm font-semibold">{r.label}<span className="text-stone-300 transition group-hover:translate-x-1 group-hover:text-ledger-700">→</span></span>
                 <span className="block text-xs text-stone-500">{r.blurb}</span>
               </button>
             ))}
@@ -166,7 +192,7 @@ export default function Home() {
               onDragLeave={() => setDrag(false)}
               onDrop={(e) => { e.preventDefault(); setDrag(false); setFiles((f) => [...f, ...Array.from(e.dataTransfer.files)]); }}
               onClick={() => input.current?.click()}
-              className={`cursor-pointer rounded-xl border-2 border-dashed px-4 py-6 text-center transition ${drag ? "border-ledger-500 bg-ledger-50" : "border-stone-300 hover:border-stone-400"}`}>
+              className={`cursor-pointer rounded-xl border-2 border-dashed px-4 py-8 text-center transition ${drag ? "scale-[1.01] border-ledger-500 bg-ledger-50" : "border-stone-300 hover:border-stone-400"}`}>
               <p className="text-sm font-medium">Drop the month&apos;s files here, or click to choose</p>
               <p className="text-xs text-stone-500">PDF, JPG, PNG, CSV, JSON</p>
               <input ref={input} type="file" multiple className="hidden" onChange={(e) => setFiles((f) => [...f, ...Array.from(e.target.files ?? [])])} />
