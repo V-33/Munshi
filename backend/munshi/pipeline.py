@@ -179,18 +179,57 @@ class Case:
             rec["flags"].append(f"GSTIN read as {read}; corrected to {cands[0]} from GSTR-2B (same invoice number)")
             d.seller_gstin = cands[0]
 
+    def _gstin_readable(self, rec) -> bool:
+        """A model's read of a GSTIN that fails validation is more likely a misread than a wrong bill, and a wrong
+        state code would put tax under the wrong head. Fix look-alike characters if that makes it valid; otherwise
+        send the bill to a person to check against the photo. Text read exactly (PDF text, register, a person)
+        is trusted as it is, so a bad GSTIN there goes to the usual invalid_gstin question."""
+        d = rec["doc"]
+        if d.method.startswith(("parser", "register", "manual", "truth")):
+            return True
+        for side in ("seller_gstin", "buyer_gstin"):
+            g = getattr(d, side)
+            if not g or gstin_mod.validate(g)[0]:
+                continue
+            fixed = gstin_mod.repair_read(g)
+            if fixed:
+                rec["flags"].append(f"{side.split('_')[0]} GSTIN read as {g}; look-alike characters fixed to {fixed}")
+                setattr(d, side, fixed)
+                continue
+            if side == "buyer_gstin" and rec["direction"] == "purchase":
+                continue  # our own GSTIN on a supplier's bill does not change the tax
+            self._send_to_person(rec, f"Munshi read the GSTIN on {d.file} as {g}, which is not valid.")
+            return False
+        return True
+
+    def _send_to_person(self, rec, why: str):
+        """Turn a model's read back into a request for a person to key the bill in from the original."""
+        d = rec["doc"]
+        rec.update(status="needs_manual", file=d.file)
+        for item in self.review.values():  # questions about the misread figures no longer apply
+            if item.type != "unreadable_document" and item.id.split(":", 1)[1].split("#")[0] == d.file:
+                item.status, item.answer, item.answered_by = "withdrawn", None, None
+        if why not in rec["flags"]:
+            rec["flags"].append(why)
+        self.ask("unreadable_document", d.file, f"{why} Please check the bill and key in its fields.",
+                 [("manual", "Enter the fields"), ("discard", "Not a bill for this month, discard")], "manual",
+                 confidence=0.3)
+
     def _check_doc(self, rec):
         """Per-document checks: rates from the table, printed tax, GSTINs, instructions, near-duplicates."""
         d, biz = rec["doc"], self.business
         ref = d.file
         if rec["direction"] == "purchase":
             self._repair_gstin_from_2b(rec)
+        if not self._gstin_readable(rec):
+            return False
         party_gstin = d.buyer_gstin if rec["direction"] == "sales" else d.seller_gstin
         pos = d.place_of_supply or (biz["state_code"] if rec["direction"] == "purchase" else None)
         supplier_state = biz["state_code"] if rec["direction"] == "sales" else (party_gstin or "")[:2] or pos
         inter = supplier_state != pos
         total = Decimal(0)
         line_flagged = False
+        asks = []  # tax questions, asked only once we know the figures were read exactly
         for i, ln in enumerate(d.lines):
             r = lookup(ln.hsn)
             if r is None:
@@ -208,20 +247,29 @@ class Case:
             line_tax = Decimal(i_ + c_ + s_) / 100
             if ln.tax_printed is not None and abs(ln.tax_printed - line_tax) > PRINTED_TAX_TOLERANCE:
                 line_flagged = True
-                self.ask("tax_mismatch", f"{ref}#{i + 1}", f"{ref} line {i + 1} prints tax {ln.tax_printed}, "
-                         f"but {rate}% of {ln.taxable_value} is {line_tax}.",
-                         [("computed", "Use the computed tax"), ("exclude", "Leave this line out")], "computed",
-                         impact=float(abs(ln.tax_printed - line_tax)), refs=[ref])
+                asks.append(("tax_mismatch", f"{ref}#{i + 1}", f"{ref} line {i + 1} prints tax {ln.tax_printed}, "
+                             f"but {rate}% of {ln.taxable_value} is {line_tax}.",
+                             [("computed", "Use the computed tax"), ("exclude", "Leave this line out")], "computed",
+                             abs(ln.tax_printed - line_tax)))
             total += ln.taxable_value + line_tax
         rec["total"] = total
         if d.totals.total is not None and abs(d.totals.total - total) > PRINTED_TAX_TOLERANCE * max(1, len(d.lines)):
-            rec["flags"].append(f"printed total {d.totals.total} differs from computed {total}")
+            note = f"printed total {d.totals.total} differs from computed {total}"
+            if note not in rec["flags"]:
+                rec["flags"].append(note)
             if not line_flagged and not rec["key"].startswith("register:"):
                 # Many bills print tax only as a total per rate, so the error shows up in the grand total.
-                self.ask("tax_mismatch", ref, f"{ref} totals Rs {d.totals.total}, but its lines at the scheduled rates "
-                         f"come to Rs {total}. The printed tax looks wrong.",
-                         [("computed", "Use the computed tax"), ("discard", "Leave this bill out")], "computed",
-                         impact=float(abs(d.totals.total - total)), refs=[ref])
+                asks.append(("tax_mismatch", ref, f"{ref} totals Rs {d.totals.total}, but its lines at the scheduled "
+                             f"rates come to Rs {total}. The printed tax looks wrong.",
+                             [("computed", "Use the computed tax"), ("discard", "Leave this bill out")], "computed",
+                             abs(d.totals.total - total)))
+        if asks and not d.method.startswith(("parser", "register", "manual", "truth")):
+            # A model read whose own figures don't add up is more likely misread than misprinted: a person
+            # looking at the bill can tell, and if the bill really is wrong the question comes back after keying.
+            self._send_to_person(rec, f"The figures Munshi read from {ref} do not add up ({asks[0][2]})")
+            return False
+        for type_, iid_ref, question, options, suggested, impact in asks:
+            self.ask(type_, iid_ref, question, options, suggested, impact=float(impact), refs=[ref])
         if party_gstin:
             ok, why = gstin_mod.validate(party_gstin)
             if not ok:
@@ -236,6 +284,7 @@ class Case:
         if d.date[:7] != self.business["period"]:
             self.ask("wrong_period", ref, f"{ref} is dated {d.date}, outside {self.business['period']}.",
                      [("discard", "Leave it out of this month"), ("keep", "Include it")], "discard", impact=float(total))
+        return True
 
     def step_categorise(self):
         self._apply_manual_entries()
@@ -246,7 +295,8 @@ class Case:
                     or self.answer(f"wrong_period:{d.file}") == "discard" or self.answer(f"tax_mismatch:{d.file}") == "discard":
                 rec["status"] = "discarded"
                 continue
-            self._check_doc(rec)
+            if not self._check_doc(rec):
+                continue  # sent back to a person to key in
             rec["account"] = categorise.doc_account(d, rec["direction"])
             party = (d.seller_gstin if rec["direction"] == "purchase" else d.buyer_gstin) or d.seller_name
             k = (rec["kind"], party.upper(), d.number.upper())
@@ -346,7 +396,7 @@ class Case:
             d = rec["doc"]
             party_gstin = d.buyer_gstin if rec["direction"] == "sales" else d.seller_gstin
             pos = d.place_of_supply or self.business["state_code"]
-            state = (party_gstin or "")[:2] if party_gstin else pos
+            state = party_gstin[:2] if party_gstin and party_gstin[:2] in gstin_mod.STATES else pos
             lines = []
             for i, ln in enumerate(d.lines):
                 if self.answer(f"unknown_hsn:{d.file}#{i + 1}") or self.answer(f"rate_mismatch:{d.file}#{i + 1}") == "exclude" \

@@ -36,3 +36,27 @@ def validate(gstin) -> tuple[bool, str]:
 
 def is_valid(gstin) -> bool:
     return validate(gstin)[0]
+
+
+_TO_DIGIT = {"O": "0", "D": "0", "Q": "0", "I": "1", "L": "1", "Z": "2", "S": "5", "B": "8", "G": "6", "T": "7"}
+_TO_LETTER = {v: k for k, v in {"O": "0", "I": "1", "Z": "2", "S": "5", "B": "8", "G": "6", "T": "7"}.items()}
+
+
+def repair_read(gstin) -> str | None:
+    """A GSTIN read off a photo can confuse look-alike characters (O and 0, I and 1, B and 8). The format fixes
+    which positions are digits and which are letters, so swap look-alikes into the class each position needs.
+    Returns the repaired GSTIN only if it then passes every check, else None."""
+    g = (gstin or "").strip().upper().replace(" ", "")
+    if len(g) != 15 or validate(g)[0]:
+        return None
+    out = []
+    for i, ch in enumerate(g):
+        if i in (0, 1, 7, 8, 9, 10):
+            ch = _TO_DIGIT.get(ch, ch)
+        elif i in (2, 3, 4, 5, 6, 11):
+            ch = _TO_LETTER.get(ch, ch)
+        elif i == 13 and ch == "2":
+            ch = "Z"
+        out.append(ch)
+    fixed = "".join(out)
+    return fixed if fixed != g and validate(fixed)[0] else None

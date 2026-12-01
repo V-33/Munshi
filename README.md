@@ -106,6 +106,10 @@ so every photo goes to a person for keying. Full table: [evals/results/latest.md
 | Human touches per case (incl. keying photos) | 6.8 | 5.8 | 8.2 |
 | Seconds per case | 0.26 | | |
 
+In replay mode (CI's mode: the recorded answers of the live Gemini, Groq and OCR runs, which read some photos and
+misread a few), the result is the same: 50/50 exact, no silent errors, 6.3 touches per case. A model read whose
+GSTIN is invalid or whose figures don't add up goes back to a person instead of into the books.
+
 The hard months add problems the normal ones don't have: a bill whose printed tax is wrong (the business pays the
 printed total, the supplier's GSTR-2B has the right one), last month's bill uploaded by mistake, goods returned at
 the shop counter and refunded from the till, a supplier paid under a trade name that shares nothing with the name on

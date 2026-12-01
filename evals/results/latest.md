@@ -14,7 +14,7 @@
 | Photos keyed in by a human per case | 3.22 |
 | Bank matching precision / recall | 100.0% / 100.0% |
 | Extraction field accuracy | date 100.0%, gstin 100.0%, hsn 100.0%, line_count 100.0%, number 100.0%, taxable_value 100.0% |
-| Seconds per case | 0.26 |
+| Seconds per case | 0.28 |
 | Model calls served | none (offline) |
 
 | Case | Exact | Verified | Touches | Missed escalations | Diff (first) |
