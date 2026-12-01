@@ -46,8 +46,8 @@ export async function checkHealth(timeoutMs = 4000): Promise<ApiHealth> {
 
 /** One client for both the live API and recorded replays; replay case ids start with "replay-". */
 export const client = {
-  async sample(archetype: string, seed = Math.floor(Math.random() * 100000)): Promise<CaseView> {
-    return api<CaseView>(`/cases/sample?archetype=${archetype}&seed=${seed}&background=1`, { method: "POST" });
+  async sample(archetype: string, seed = Math.floor(Math.random() * 100000), hard = false): Promise<CaseView> {
+    return api<CaseView>(`/cases/sample?archetype=${archetype}&seed=${seed}&background=1${hard ? "&hard=1" : ""}`, { method: "POST" });
   },
   async upload(form: FormData): Promise<CaseView> {
     return api<CaseView>(`/cases?background=1`, { method: "POST", body: form });

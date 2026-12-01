@@ -51,9 +51,9 @@ export default function Home() {
     }
   }
 
-  async function runArchetype(a: string) {
-    setBusy(a); setError(null);
-    try { go((await client.sample(a)).case_id); } catch (e) { setError((e as Error).message); setBusy(null); }
+  async function runArchetype(a: string, hard = false) {
+    setBusy(hard ? "hard" : a); setError(null);
+    try { go((await client.sample(a, undefined, hard)).case_id); } catch (e) { setError((e as Error).message); setBusy(null); }
   }
 
   async function upload(e: React.FormEvent<HTMLFormElement>) {
@@ -139,6 +139,11 @@ export default function Home() {
                     </button>
                   ))}
                 </div>
+                <button className="btn-ghost btn-sm mt-3 border-flag-200 text-flag-700 hover:bg-flag-50" disabled={!!busy}
+                  onClick={() => runArchetype(ARCHETYPES[Math.floor(Math.random() * ARCHETYPES.length)].key, true)}>
+                  {busy === "hard" ? "Generating…" : "Try a tricky month"}
+                </button>
+                <p className="mt-1 text-[11px] text-stone-500">Wrong printed tax, last month&apos;s bill, refunds, a payee under another trade name, twin bills.</p>
               </div>
             )}
           </div>
