@@ -7,6 +7,7 @@ import { itemLabel } from "@/lib/steps";
 import { periodLabel, rupees } from "@/lib/format";
 import { EventLog, ModelCalls, Pipeline } from "@/components/Timeline";
 import { Documents } from "@/components/Documents";
+import { AnswerKeyMatch } from "@/components/AnswerKeyMatch";
 import { Downloads, OwnerNote, PnL, ResultHero, VerifyPanel } from "@/components/Deliverables";
 
 const STATUS: Record<string, [string, string]> = {
@@ -101,6 +102,7 @@ export default function CasePage({ params }: { params: { id: string } }) {
       )}
 
       {done && c.summary && <div className="animate-rise"><ResultHero c={c} /></div>}
+      {done && <AnswerKeyMatch c={c} />}
 
       <div className="grid gap-6 lg:grid-cols-[1fr_1.15fr]">
         <section className="card h-fit">

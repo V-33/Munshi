@@ -4,7 +4,7 @@ export PYTHONPATH := backend:.
 export PYTHONWARNINGS := ignore
 CASE ?=
 
-.PHONY: setup test test-unit test-integration test-e2e golden data eval eval-stages verify run api web replay clean
+.PHONY: setup test test-unit test-integration test-e2e golden data eval eval-stages verify run api web replay kit clean
 
 setup:            ## create .venv and install dependencies
 	python3 -m venv .venv
@@ -59,6 +59,9 @@ web:              ## start the web app on :3000
 replay:           ## re-record the sample months the web app replays (frontend/public/replay)
 	$(PY) frontend/scripts/record_replay.py --archetype electronics --seed 101 --name sample-month
 	$(PY) frontend/scripts/record_replay.py --archetype it_services --seed 42 --name it-services
+
+kit:              ## build the downloadable demo month for the upload form (frontend/public/demo-kit)
+	$(PY) frontend/scripts/build_kit.py
 
 clean:            ## remove run outputs (not the committed cases)
 	$(PY) -c "import shutil; [shutil.rmtree(p, ignore_errors=True) for p in ('runs', 'var', '.pytest_cache')]"
