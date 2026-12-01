@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq_vision",
+  "model": "qwen/qwen3.8-27b",
+  "data": {
+    "title": "invoice",
+    "number": null,
+    "date": null,
+    "seller_name": "Dynamic Bakery & Cafe",
+    "seller_gstin": null,
+    "buyer_name": null,
+    "buyer_gstin": null,
+    "place_of_supply": null,
+    "original_number": null,
+    "lines": [
+      {
+        "description": "DONAT GULA",
+        "hsn": "",
+        "qty": 1,
+        "uqc": "Items",
+        "unit_price": 11000,
+        "taxable_value": 11000,
+        "rate_printed": "NONGST",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 11000,
+      "igst": null,
+      "cgst": null,
+      "sgst": null,
+      "total": 11000
+    },
+    "notes": null,
+    "confidence": 0.3
+  }
+}

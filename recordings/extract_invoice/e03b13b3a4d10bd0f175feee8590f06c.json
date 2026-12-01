@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq_vision",
+  "model": "qwen/qwen3.8-27b",
+  "data": {
+    "title": "invoice",
+    "number": null,
+    "date": null,
+    "seller_name": null,
+    "seller_gstin": null,
+    "buyer_name": null,
+    "buyer_gstin": null,
+    "place_of_supply": null,
+    "original_number": null,
+    "lines": [
+      {
+        "description": "J.STB PROMO",
+        "hsn": "",
+        "qty": 1,
+        "uqc": "",
+        "unit_price": 17500,
+        "taxable_value": 17500,
+        "rate_printed": "NONGST",
+        "tax_printed": null
+      },
+      {
+        "description": "Y.B.BAT",
+        "hsn": "",
+        "qty": 1,
+        "uqc": "",
+        "unit_price": 46000,
+        "taxable_value": 46000,
+        "rate_printed": "NONGST",
+        "tax_printed": null
+      },
+      {
+        "description": "Y.BASO PROM",
+        "hsn": "",
+        "qty": 1,
+        "uqc": "",
+        "unit_price": 27500,
+        "taxable_value": 27500,
+        "rate_printed": "NONGST",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 91000,
+      "igst": null,
+      "cgst": null,
+      "sgst": null,
+      "total": 91000
+    },
+    "notes": null,
+    "confidence": 0.3
+  }
+}

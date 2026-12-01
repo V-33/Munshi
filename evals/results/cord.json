@@ -1,0 +1,437 @@
+{
+ "n": 30,
+ "counts": {
+  "read": 30,
+  "model:groq_vision/qwen/qwen3.8-27b": 7,
+  "total_strict": 9,
+  "total_tolerant": 11,
+  "lines_count_ok": 8,
+  "line_amounts": 72,
+  "line_tolerant": 22,
+  "line_strict": 20,
+  "model:groq/openai/gpt-oss-120b (via local OCR)": 18,
+  "model:groq/qwen/qwen3.8-27b (via local OCR)": 5
+ },
+ "rows": [
+  {
+   "i": 0,
+   "read": true,
+   "model": "groq_vision/qwen/qwen3.8-27b",
+   "total": [
+    "60.0",
+    60000
+   ],
+   "lines": [
+    1,
+    1
+   ],
+   "seconds": 0.0
+  },
+  {
+   "i": 1,
+   "read": true,
+   "model": "groq_vision/qwen/qwen3.8-27b",
+   "total": [
+    "91000",
+    91000
+   ],
+   "lines": [
+    3,
+    3
+   ],
+   "seconds": 0.0
+  },
+  {
+   "i": 2,
+   "read": true,
+   "model": "groq_vision/qwen/qwen3.8-27b",
+   "total": [
+    "28000",
+    28000
+   ],
+   "lines": [
+    2,
+    1
+   ],
+   "seconds": 0.0
+  },
+  {
+   "i": 3,
+   "read": true,
+   "model": "groq_vision/qwen/qwen3.8-27b",
+   "total": [
+    "11000",
+    11000
+   ],
+   "lines": [
+    1,
+    1
+   ],
+   "seconds": 0.0
+  },
+  {
+   "i": 4,
+   "read": true,
+   "model": "groq_vision/qwen/qwen3.8-27b",
+   "total": [
+    "174600",
+    174600
+   ],
+   "lines": [
+    3,
+    3
+   ],
+   "seconds": 0.0
+  },
+  {
+   "i": 5,
+   "read": true,
+   "model": "groq_vision/qwen/qwen3.8-27b",
+   "total": [
+    "31.0",
+    31000
+   ],
+   "lines": [
+    1,
+    1
+   ],
+   "seconds": 0.0
+  },
+  {
+   "i": 6,
+   "read": true,
+   "model": "groq/openai/gpt-oss-120b (via local OCR)",
+   "total": [
+    "50000",
+    46000
+   ],
+   "lines": [
+    0,
+    3
+   ],
+   "seconds": 0.0
+  },
+  {
+   "i": 7,
+   "read": true,
+   "model": "groq/openai/gpt-oss-120b (via local OCR)",
+   "total": [
+    "None",
+    111000
+   ],
+   "lines": [
+    0,
+    1
+   ],
+   "seconds": 0.0
+  },
+  {
+   "i": 8,
+   "read": true,
+   "model": "groq/openai/gpt-oss-120b (via local OCR)",
+   "total": [
+    "None",
+    50000
+   ],
+   "lines": [
+    0,
+    1
+   ],
+   "seconds": 0.0
+  },
+  {
+   "i": 9,
+   "read": true,
+   "model": "groq/openai/gpt-oss-120b (via local OCR)",
+   "total": [
+    "None",
+    null
+   ],
+   "lines": [
+    0,
+    1
+   ],
+   "seconds": 0.0
+  },
+  {
+   "i": 10,
+   "read": true,
+   "model": "groq/openai/gpt-oss-120b (via local OCR)",
+   "total": [
+    "17000",
+    17000
+   ],
+   "lines": [
+    0,
+    1
+   ],
+   "seconds": 0.0
+  },
+  {
+   "i": 11,
+   "read": true,
+   "model": "groq/openai/gpt-oss-120b (via local OCR)",
+   "total": [
+    "None",
+    230000
+   ],
+   "lines": [
+    0,
+    1
+   ],
+   "seconds": 0.0
+  },
+  {
+   "i": 12,
+   "read": true,
+   "model": "groq/openai/gpt-oss-120b (via local OCR)",
+   "total": [
+    "None",
+    120000
+   ],
+   "lines": [
+    0,
+    2
+   ],
+   "seconds": 0.0
+  },
+  {
+   "i": 13,
+   "read": true,
+   "model": "groq/openai/gpt-oss-120b (via local OCR)",
+   "total": [
+    "None",
+    51300
+   ],
+   "lines": [
+    0,
+    2
+   ],
+   "seconds": 0.0
+  },
+  {
+   "i": 14,
+   "read": true,
+   "model": "groq/openai/gpt-oss-120b (via local OCR)",
+   "total": [
+    "None",
+    281435
+   ],
+   "lines": [
+    0,
+    6
+   ],
+   "seconds": 0.0
+  },
+  {
+   "i": 15,
+   "read": true,
+   "model": "groq/openai/gpt-oss-120b (via local OCR)",
+   "total": [
+    "None",
+    63000
+   ],
+   "lines": [
+    0,
+    2
+   ],
+   "seconds": 0.0
+  },
+  {
+   "i": 16,
+   "read": true,
+   "model": "groq/openai/gpt-oss-120b (via local OCR)",
+   "total": [
+    "None",
+    70000
+   ],
+   "lines": [
+    5,
+    2
+   ],
+   "seconds": 0.0
+  },
+  {
+   "i": 17,
+   "read": true,
+   "model": "groq/openai/gpt-oss-120b (via local OCR)",
+   "total": [
+    "14000",
+    91000
+   ],
+   "lines": [
+    9,
+    6
+   ],
+   "seconds": 0.0
+  },
+  {
+   "i": 18,
+   "read": true,
+   "model": "groq/openai/gpt-oss-120b (via local OCR)",
+   "total": [
+    "None",
+    156000
+   ],
+   "lines": [
+    0,
+    1
+   ],
+   "seconds": 0.0
+  },
+  {
+   "i": 19,
+   "read": true,
+   "model": "groq/openai/gpt-oss-120b (via local OCR)",
+   "total": [
+    "None",
+    176000
+   ],
+   "lines": [
+    0,
+    2
+   ],
+   "seconds": 0.0
+  },
+  {
+   "i": 20,
+   "read": true,
+   "model": "groq/openai/gpt-oss-120b (via local OCR)",
+   "total": [
+    "None",
+    377859
+   ],
+   "lines": [
+    0,
+    5
+   ],
+   "seconds": 0.0
+  },
+  {
+   "i": 21,
+   "read": true,
+   "model": "groq/qwen/qwen3.8-27b (via local OCR)",
+   "total": [
+    "None",
+    38000
+   ],
+   "lines": [
+    0,
+    2
+   ],
+   "seconds": 0.0
+  },
+  {
+   "i": 22,
+   "read": true,
+   "model": "groq/openai/gpt-oss-120b (via local OCR)",
+   "total": [
+    "40000",
+    40000
+   ],
+   "lines": [
+    2,
+    2
+   ],
+   "seconds": 0.0
+  },
+  {
+   "i": 23,
+   "read": true,
+   "model": "groq/qwen/qwen3.8-27b (via local OCR)",
+   "total": [
+    "None",
+    63000
+   ],
+   "lines": [
+    2,
+    2
+   ],
+   "seconds": 0.0
+  },
+  {
+   "i": 24,
+   "read": true,
+   "model": "groq/qwen/qwen3.8-27b (via local OCR)",
+   "total": [
+    "118000",
+    118000
+   ],
+   "lines": [
+    0,
+    3
+   ],
+   "seconds": 0.0
+  },
+  {
+   "i": 25,
+   "read": true,
+   "model": "groq/openai/gpt-oss-120b (via local OCR)",
+   "total": [
+    "None",
+    43000
+   ],
+   "lines": [
+    0,
+    3
+   ],
+   "seconds": 0.0
+  },
+  {
+   "i": 26,
+   "read": true,
+   "model": "groq/qwen/qwen3.8-27b (via local OCR)",
+   "total": [
+    "None",
+    138000
+   ],
+   "lines": [
+    0,
+    3
+   ],
+   "seconds": 0.0
+  },
+  {
+   "i": 27,
+   "read": true,
+   "model": "groq/qwen/qwen3.8-27b (via local OCR)",
+   "total": [
+    "61600",
+    61600
+   ],
+   "lines": [
+    2,
+    2
+   ],
+   "seconds": 0.0
+  },
+  {
+   "i": 28,
+   "read": true,
+   "model": "groq/openai/gpt-oss-120b (via local OCR)",
+   "total": [
+    "26198",
+    426195
+   ],
+   "lines": [
+    6,
+    3
+   ],
+   "seconds": 0.0
+  },
+  {
+   "i": 29,
+   "read": true,
+   "model": "groq_vision/qwen/qwen3.8-27b",
+   "total": [
+    "145900",
+    145900
+   ],
+   "lines": [
+    8,
+    6
+   ],
+   "seconds": 0.0
+  }
+ ]
+}

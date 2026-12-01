@@ -1,0 +1,107 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq_vision",
+  "model": "qwen/qwen3.8-27b",
+  "data": {
+    "title": "invoice",
+    "number": null,
+    "date": null,
+    "seller_name": null,
+    "seller_gstin": null,
+    "buyer_name": null,
+    "buyer_gstin": null,
+    "place_of_supply": null,
+    "original_number": null,
+    "lines": [
+      {
+        "description": "COLD OCHA",
+        "hsn": "",
+        "qty": 1,
+        "uqc": "",
+        "unit_price": 10909,
+        "taxable_value": 10909,
+        "rate_printed": "NONGST",
+        "tax_printed": null
+      },
+      {
+        "description": "BCA PROMO",
+        "hsn": "",
+        "qty": 1,
+        "uqc": "",
+        "unit_price": 54455,
+        "taxable_value": 54455,
+        "rate_printed": "NONGST",
+        "tax_printed": null
+      },
+      {
+        "description": "-ABURA UDON SPICY",
+        "hsn": "",
+        "qty": 1,
+        "uqc": "",
+        "unit_price": 0,
+        "taxable_value": 0,
+        "rate_printed": "NONGST",
+        "tax_printed": null
+      },
+      {
+        "description": "-KAKE UDON",
+        "hsn": "",
+        "qty": 1,
+        "uqc": "",
+        "unit_price": 0,
+        "taxable_value": 0,
+        "rate_printed": "NONGST",
+        "tax_printed": null
+      },
+      {
+        "description": "SKEWERED SHUMAI",
+        "hsn": "",
+        "qty": 1,
+        "uqc": "",
+        "unit_price": 12727,
+        "taxable_value": 12727,
+        "rate_printed": "NONGST",
+        "tax_printed": null
+      },
+      {
+        "description": "SKEWERED TOFU ROLL",
+        "hsn": "",
+        "qty": 1,
+        "uqc": "",
+        "unit_price": 12727,
+        "taxable_value": 12727,
+        "rate_printed": "NONGST",
+        "tax_printed": null
+      },
+      {
+        "description": "EBI TEMPURA",
+        "hsn": "",
+        "qty": 1,
+        "uqc": "",
+        "unit_price": 13636,
+        "taxable_value": 13636,
+        "rate_printed": "NONGST",
+        "tax_printed": null
+      },
+      {
+        "description": "KITSUNE UDON (KIDS)",
+        "hsn": "",
+        "qty": 1,
+        "uqc": "",
+        "unit_price": 28182,
+        "taxable_value": 28182,
+        "rate_printed": "NONGST",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 132636,
+      "igst": null,
+      "cgst": null,
+      "sgst": null,
+      "total": 145900
+    },
+    "notes": "RESTAURANT TAX 13,264",
+    "confidence": 0.3
+  }
+}

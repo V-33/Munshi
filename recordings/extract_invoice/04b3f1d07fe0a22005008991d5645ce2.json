@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq_vision",
+  "model": "qwen/qwen3.8-27b",
+  "data": {
+    "title": "invoice",
+    "number": null,
+    "date": null,
+    "seller_name": null,
+    "seller_gstin": null,
+    "buyer_name": null,
+    "buyer_gstin": null,
+    "place_of_supply": null,
+    "original_number": null,
+    "lines": [
+      {
+        "description": "ICE BLACKCOFFEE",
+        "hsn": "",
+        "qty": 2,
+        "uqc": "",
+        "unit_price": null,
+        "taxable_value": 82000,
+        "rate_printed": "NONGST",
+        "tax_printed": null
+      },
+      {
+        "description": "AVOCADO COFFEE",
+        "hsn": "",
+        "qty": 1,
+        "uqc": "",
+        "unit_price": null,
+        "taxable_value": 61000,
+        "rate_printed": "NONGST",
+        "tax_printed": null
+      },
+      {
+        "description": "CHIKEN KATSU FF",
+        "hsn": "",
+        "qty": 1,
+        "uqc": "",
+        "unit_price": null,
+        "taxable_value": 51000,
+        "rate_printed": "NONGST",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 194000,
+      "igst": null,
+      "cgst": null,
+      "sgst": null,
+      "total": 174600
+    },
+    "notes": null,
+    "confidence": 0.3
+  }
+}

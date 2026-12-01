@@ -1,0 +1,87 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b (via local OCR)",
+  "data": {
+    "title": "invoice",
+    "number": null,
+    "date": null,
+    "seller_name": null,
+    "seller_gstin": null,
+    "buyer_name": null,
+    "buyer_gstin": null,
+    "place_of_supply": null,
+    "original_number": null,
+    "lines": [
+      {
+        "description": "SAMGYOPSAL",
+        "hsn": null,
+        "qty": 2,
+        "uqc": null,
+        "unit_price": null,
+        "taxable_value": 194000,
+        "rate_printed": null,
+        "tax_printed": null
+      },
+      {
+        "description": "SUL LUNG TANG",
+        "hsn": null,
+        "qty": 1,
+        "uqc": null,
+        "unit_price": null,
+        "taxable_value": 75000,
+        "rate_printed": null,
+        "tax_printed": null
+      },
+      {
+        "description": "MAKOLI",
+        "hsn": null,
+        "qty": 1,
+        "uqc": null,
+        "unit_price": null,
+        "taxable_value": 400000,
+        "rate_printed": null,
+        "tax_printed": null
+      },
+      {
+        "description": "Simos",
+        "hsn": null,
+        "qty": null,
+        "uqc": null,
+        "unit_price": null,
+        "taxable_value": 3691000,
+        "rate_printed": null,
+        "tax_printed": null
+      },
+      {
+        "description": "Service",
+        "hsn": null,
+        "qty": null,
+        "uqc": null,
+        "unit_price": null,
+        "taxable_value": 18450,
+        "rate_printed": null,
+        "tax_printed": null
+      },
+      {
+        "description": "VAT",
+        "hsn": null,
+        "qty": null,
+        "uqc": null,
+        "unit_price": null,
+        "taxable_value": 38745,
+        "rate_printed": null,
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": null,
+      "igst": null,
+      "cgst": null,
+      "sgst": null,
+      "total": 26198
+    },
+    "notes": null,
+    "confidence": 0.6
+  }
+}

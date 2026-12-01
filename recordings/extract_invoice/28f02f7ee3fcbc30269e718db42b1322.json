@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq_vision",
+  "model": "qwen/qwen3.8-27b",
+  "data": {
+    "title": "invoice",
+    "number": "102",
+    "date": null,
+    "seller_name": null,
+    "seller_gstin": null,
+    "buyer_name": null,
+    "buyer_gstin": null,
+    "place_of_supply": null,
+    "original_number": null,
+    "lines": [
+      {
+        "description": "JASMINE MT (L)",
+        "hsn": "",
+        "qty": 1,
+        "uqc": "",
+        "unit_price": null,
+        "taxable_value": 24000,
+        "rate_printed": "NONGST",
+        "tax_printed": null
+      },
+      {
+        "description": "COCONUT JELLY (L)",
+        "hsn": "",
+        "qty": 1,
+        "uqc": "",
+        "unit_price": null,
+        "taxable_value": 4000,
+        "rate_printed": "NONGST",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 28000,
+      "igst": null,
+      "cgst": null,
+      "sgst": null,
+      "total": 28000
+    },
+    "notes": null,
+    "confidence": 0.4
+  }
+}

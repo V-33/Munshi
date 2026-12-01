@@ -132,6 +132,11 @@ def report(r: dict) -> str:
          f"{pct(c.get('line_strict', 0), c.get('line_amounts', 0))} / {pct(c.get('line_tolerant', 0), c.get('line_amounts', 0))} of {c.get('line_amounts', 0)}"),
         ("Models that answered", models),
     ]
+    for label, is_ocr in (("a vision model", False), ("local OCR + a text model", True)):
+        rs = [x for x in r["rows"] if x.get("read") and ("via local OCR" in x["model"]) == is_ocr]
+        ok = sum(1 for x in rs if x["total"][1] is not None and x["total"][0] != "None"
+                 and Decimal(x["total"][0]) in (x["total"][1], Decimal(x["total"][1]) / 1000))
+        rows.append((f"Grand total right (separator-tolerant) when read by {label}", f"{ok}/{len(rs)}"))
     return "\n".join(["| CORD v2 test split | Result |", "|---|---|"] + [f"| {a} | {b} |" for a, b in rows]) + "\n"
 
 

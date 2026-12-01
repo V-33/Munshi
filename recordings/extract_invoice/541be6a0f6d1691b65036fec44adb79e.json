@@ -1,0 +1,117 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b (via local OCR)",
+  "data": {
+    "title": "invoice",
+    "number": null,
+    "date": null,
+    "seller_name": "Goblin's Mace",
+    "seller_gstin": null,
+    "buyer_name": null,
+    "buyer_gstin": null,
+    "place_of_supply": null,
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Mozarelia Hot",
+        "hsn": null,
+        "qty": null,
+        "uqc": null,
+        "unit_price": null,
+        "taxable_value": null,
+        "rate_printed": null,
+        "tax_printed": null
+      },
+      {
+        "description": "Dog",
+        "hsn": null,
+        "qty": null,
+        "uqc": null,
+        "unit_price": null,
+        "taxable_value": null,
+        "rate_printed": null,
+        "tax_printed": null
+      },
+      {
+        "description": "Chili Pepper",
+        "hsn": null,
+        "qty": null,
+        "uqc": null,
+        "unit_price": null,
+        "taxable_value": null,
+        "rate_printed": null,
+        "tax_printed": null
+      },
+      {
+        "description": "Croquetio",
+        "hsn": null,
+        "qty": null,
+        "uqc": null,
+        "unit_price": null,
+        "taxable_value": null,
+        "rate_printed": null,
+        "tax_printed": null
+      },
+      {
+        "description": "Cheese",
+        "hsn": null,
+        "qty": null,
+        "uqc": null,
+        "unit_price": null,
+        "taxable_value": null,
+        "rate_printed": null,
+        "tax_printed": null
+      },
+      {
+        "description": "Croquette",
+        "hsn": null,
+        "qty": null,
+        "uqc": null,
+        "unit_price": null,
+        "taxable_value": null,
+        "rate_printed": null,
+        "tax_printed": null
+      },
+      {
+        "description": "Plastik Amook",
+        "hsn": null,
+        "qty": null,
+        "uqc": null,
+        "unit_price": null,
+        "taxable_value": null,
+        "rate_printed": null,
+        "tax_printed": null
+      },
+      {
+        "description": "Plastik Putih",
+        "hsn": null,
+        "qty": null,
+        "uqc": null,
+        "unit_price": null,
+        "taxable_value": null,
+        "rate_printed": null,
+        "tax_printed": null
+      },
+      {
+        "description": "Take Away",
+        "hsn": null,
+        "qty": null,
+        "uqc": null,
+        "unit_price": null,
+        "taxable_value": null,
+        "rate_printed": null,
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 25000,
+      "igst": null,
+      "cgst": null,
+      "sgst": null,
+      "total": 14000
+    },
+    "notes": null,
+    "confidence": 0.3
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b (via local OCR)",
+  "data": {
+    "title": "invoice",
+    "number": null,
+    "date": null,
+    "seller_name": null,
+    "seller_gstin": null,
+    "buyer_name": null,
+    "buyer_gstin": null,
+    "place_of_supply": null,
+    "original_number": null,
+    "lines": [],
+    "totals": {
+      "taxable": null,
+      "igst": null,
+      "cgst": null,
+      "sgst": null,
+      "total": null
+    },
+    "notes": null,
+    "confidence": 0.0
+  }
+}

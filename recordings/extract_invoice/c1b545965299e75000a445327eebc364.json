@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b (via local OCR)",
+  "data": {
+    "title": "invoice",
+    "number": null,
+    "date": null,
+    "seller_name": null,
+    "seller_gstin": null,
+    "buyer_name": null,
+    "buyer_gstin": null,
+    "place_of_supply": null,
+    "original_number": null,
+    "lines": [
+      {
+        "description": "TWIST DONUT",
+        "hsn": null,
+        "qty": 6,
+        "uqc": null,
+        "unit_price": null,
+        "taxable_value": null,
+        "rate_printed": null,
+        "tax_printed": null
+      },
+      {
+        "description": "REDBEAN BREAD",
+        "hsn": null,
+        "qty": 1,
+        "uqc": null,
+        "unit_price": null,
+        "taxable_value": null,
+        "rate_printed": null,
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": null,
+      "igst": null,
+      "cgst": null,
+      "sgst": null,
+      "total": null
+    },
+    "notes": null,
+    "confidence": 0.1
+  }
+}

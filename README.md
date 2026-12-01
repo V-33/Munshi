@@ -115,12 +115,20 @@ printed total, the supplier's GSTR-2B has the right one), last month's bill uplo
 the shop counter and refunded from the till, a supplier paid under a trade name that shares nothing with the name on
 the bill, and two bills from one supplier for the same amount.
 
+**Outside benchmark: real receipt photos.** We ran Munshi's photo reader on 30 receipts from CORD v2, a public
+dataset of Indonesian shop receipts (CC BY 4.0) that we did not make. They are not GST invoices, so we score only
+the fields the two share. The result splits sharply by reader path. When a vision model read the photo, the grand
+total was right 7 times out of 7, allowing for "60.000" meaning sixty thousand. When the free vision models were
+busy and the photo went through local OCR and a text model, it was right only 4 times out of 23, mostly because the
+model returned no total at all. In Munshi, such a read fails its own checks and goes to a person, so a poor read
+costs a human touch, not a wrong figure. But it means the local OCR fallback is a last resort, not a reader. Full
+table: [evals/results/cord.md](evals/results/cord.md); `python -m evals.cord --n 30` replays it from the recordings.
+
 **Read these numbers with care.** The digital invoices come from the generator's own two layouts, which the offline
 parser was written for, so extraction accuracy here says little about real invoices. Every photo is keyed in by the
 evaluation's stand-in reviewer (an "oracle" that answers from the answer key), and each of those counts as a human
 touch. We wrote the handling for the hard problems after planting them, so the hard set shows the rules work as
-designed, not how Munshi does on problems nobody anticipated. Live-model runs and a benchmark on an open receipt
-dataset we did not create are next.
+designed, not how Munshi does on problems nobody anticipated. A live-model run of all 50 months is next.
 
 Cost: [docs/economics.md](docs/economics.md) estimates 10 to 15 minutes of reviewer time and no model cost per shop-month, against Rs 2,000 to 4,000 a month for a filing service today.
 
