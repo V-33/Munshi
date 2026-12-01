@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "credit_note",
+    "number": "CN-12",
+    "date": "2026-11-28",
+    "seller_name": "Ganesh Pvt Ltd",
+    "seller_gstin": "32SGMCI8376G1ZE",
+    "buyer_name": "Ray Electronics",
+    "buyer_gstin": "07GWOFI7216G3ZR",
+    "place_of_supply": "07",
+    "original_number": "GP/9363",
+    "lines": [
+      {
+        "description": "Mobile phones (return)",
+        "hsn": "8517",
+        "qty": 2,
+        "uqc": "NOS",
+        "unit_price": 14430.8,
+        "taxable_value": 28861.6,
+        "rate_printed": "18",
+        "tax_printed": 5195.09
+      }
+    ],
+    "totals": {
+      "taxable": 28861.6,
+      "igst": 5195.09,
+      "cgst": null,
+      "sgst": null,
+      "total": 34056.69
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 1.0
+  }
+}

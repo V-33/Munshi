@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "credit_note",
+    "number": "CN/2627/0002",
+    "date": "2026-11-24",
+    "seller_name": "Mangal Electronics",
+    "seller_gstin": "36NPAFJ0151R2Z0",
+    "buyer_name": "Jani Wholesale",
+    "buyer_gstin": "36KADCC5112D3ZX",
+    "place_of_supply": "36",
+    "original_number": "INV/2627/0102",
+    "lines": [
+      {
+        "description": "Laptops and computers (retur",
+        "hsn": "8471",
+        "qty": 1,
+        "uqc": "NOS",
+        "unit_price": 41840.0,
+        "taxable_value": 41840.0,
+        "rate_printed": "18",
+        "tax_printed": 7531.2
+      }
+    ],
+    "totals": {
+      "taxable": 41840.0,
+      "igst": null,
+      "cgst": 3765.6,
+      "sgst": 3765.6,
+      "total": 49371.2
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

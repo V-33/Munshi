@@ -1,0 +1,10 @@
+{
+  "task": "categorise_bank_txn",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "account": "Unidentified",
+    "confidence": 0.85,
+    "reason": "Narration only shows a name (Balaji) with no indication of purpose, so the expense cannot be identified."
+  }
+}

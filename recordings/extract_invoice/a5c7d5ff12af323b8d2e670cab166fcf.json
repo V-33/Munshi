@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "LT/4639",
+    "date": "2026-11-24",
+    "seller_name": "Ladli Traders",
+    "seller_gstin": "36VIGCN7391U1Z9",
+    "buyer_name": "ThreadLane Apparel",
+    "buyer_gstin": "36WNGFT8303E2ZW",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Men's trousers",
+        "hsn": "6203",
+        "qty": 5,
+        "uqc": "PCS",
+        "unit_price": 826.8,
+        "taxable_value": 4134.0,
+        "rate_printed": "5%",
+        "tax_printed": 206.7
+      },
+      {
+        "description": "Hair oil and shampoo",
+        "hsn": "3305",
+        "qty": 37,
+        "uqc": "BTL",
+        "unit_price": 119.94,
+        "taxable_value": 4437.78,
+        "rate_printed": "5%",
+        "tax_printed": 221.88
+      },
+      {
+        "description": "T-shirts",
+        "hsn": "6109",
+        "qty": 13,
+        "uqc": "PCS",
+        "unit_price": 325.42,
+        "taxable_value": 4230.46,
+        "rate_printed": "5%",
+        "tax_printed": 211.52
+      }
+    ],
+    "totals": {
+      "taxable": 12802.24,
+      "igst": null,
+      "cgst": 320.05,
+      "sgst": 320.05,
+      "total": 13442.34
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

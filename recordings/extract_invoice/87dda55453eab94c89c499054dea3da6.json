@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "data": {
+    "title": "invoice",
+    "number": "MS/7102",
+    "date": "2026-11-21",
+    "seller_name": "MOHINI SUPPLIERS",
+    "seller_gstin": "07JNYCV3017G1Z1",
+    "buyer_name": "CottonBox Apparel",
+    "buyer_gstin": "07UEUFU9749D2ZL",
+    "place_of_supply": "07",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Men's trousers",
+        "hsn": "6203",
+        "qty": 6,
+        "uqc": null,
+        "unit_price": 545.9,
+        "taxable_value": 3275.4,
+        "rate_printed": "5",
+        "tax_printed": null
+      },
+      {
+        "description": "Hair oil and shampoo",
+        "hsn": "3305",
+        "qty": 28,
+        "uqc": null,
+        "unit_price": 127.31,
+        "taxable_value": 3564.68,
+        "rate_printed": "5",
+        "tax_printed": null
+      },
+      {
+        "description": "Toilet soap",
+        "hsn": "3401",
+        "qty": 140,
+        "uqc": null,
+        "unit_price": 25.96,
+        "taxable_value": 3634.4,
+        "rate_printed": "5",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 10474.48,
+      "igst": null,
+      "cgst": 261.87,
+      "sgst": 261.87,
+      "total": 10998.22
+    },
+    "notes": null,
+    "confidence": 0.95
+  }
+}

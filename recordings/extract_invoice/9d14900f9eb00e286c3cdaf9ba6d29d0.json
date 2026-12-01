@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "INV/2627/0101",
+    "date": "2026-11-07",
+    "seller_name": "ThreadCraft Apparel",
+    "seller_gstin": "33FSGFU7277U3ZV",
+    "buyer_name": "Yachana Marketing",
+    "buyer_gstin": "33MBRCV7733A2ZU",
+    "place_of_supply": "33",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Toilet soap",
+        "hsn": "3401",
+        "qty": 8,
+        "uqc": "NOS",
+        "unit_price": 54.52,
+        "taxable_value": 436.16,
+        "rate_printed": "5",
+        "tax_printed": 21.8
+      }
+    ],
+    "totals": {
+      "taxable": 436.16,
+      "igst": null,
+      "cgst": 10.9,
+      "sgst": 10.9,
+      "total": 457.96
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

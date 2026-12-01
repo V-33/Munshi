@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "SM/4013",
+    "date": "2026-11-15",
+    "seller_name": "Shanker Marketing",
+    "seller_gstin": "29WVNCU2498C3Z0",
+    "buyer_name": "Amble General Store",
+    "buyer_gstin": "29AAJPH0755J2ZH",
+    "place_of_supply": "29",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Potatoes",
+        "hsn": "0701",
+        "qty": 202,
+        "uqc": "KGS",
+        "unit_price": 28.09,
+        "taxable_value": 5674.18,
+        "rate_printed": "0",
+        "tax_printed": 0.0
+      }
+    ],
+    "totals": {
+      "taxable": 5674.18,
+      "igst": null,
+      "cgst": null,
+      "sgst": null,
+      "total": 5674.18
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 1.0
+  }
+}

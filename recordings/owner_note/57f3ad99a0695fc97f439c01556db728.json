@@ -1,0 +1,8 @@
+{
+  "task": "owner_note",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "note": "# Mangal Electronics \u2013 GST Summary for November 2026\n\n**Amount due:** Rs\u202f220,915.44 (IGST\u202f92,996.14, CGU\u202f63,959.65, SGST\u202f63,959.65)\n\n**Input tax credit used:**\n- IGST\u202f49,122.86\n- CGST\u202f100,413.65\n- SGST\u202f100,413.65\n\n**Credit waiting on suppliers:** Rs\u202f41,159.66 (still pending because the supplier hasn\u2019t filed yet)\n\n## Decisions made this month\n- Munshi could not read `invoices/purchase_01.jpg` with enough confidence. Please key in the invoice fields. **Enter the fields**\n- Munshi could not read `invoices/purchase_07.jpg` with enough confidence. Please key in the invoice fields. **Enter the fields**\n- `invoices/IMG_wa_04_copy.pdf` is byte\u2011for\u2011byte the same file as `invoices/purchase_04.pdf`. Discard the copy? **Discard the copy**\n- MM/1061 from Mitali Marketing (GST Rs\u202f41,159.66) is not in your GSTR\u20112B. The supplier may not have filed yet. Defer the credit to a later month? **Defer the credit**\n- Rs\u202f18,386.00 paid on 2026\u201111\u201111 (\"UPI DR PATLA MARKETIN\") has no invoice. What was it? **Business purchase, no GST credit**\n\nThe GSTR\u20111 and GSTR\u20113B files are ready to upload. Please review them before filing; Munshi prepares the returns and a human signs off, but it does not file on your behalf.\n"
+  }
+}

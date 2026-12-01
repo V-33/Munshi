@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "ST/6454",
+    "date": "2026-11-04",
+    "seller_name": "SHREE TRADERS",
+    "seller_gstin": "24MROCV2699B1ZR",
+    "buyer_name": "KurtaCraft Apparel",
+    "buyer_gstin": "24SPPFX9707N3ZU",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Men's trousers",
+        "hsn": "6203",
+        "qty": 18,
+        "uqc": null,
+        "unit_price": 373.76,
+        "taxable_value": 6727.68,
+        "rate_printed": "5",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 6727.68,
+      "igst": null,
+      "cgst": 168.19,
+      "sgst": 168.19,
+      "total": 7064.06
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "credit_note",
+    "number": "CN-13",
+    "date": "2026-11-28",
+    "seller_name": "Sai Suppliers",
+    "seller_gstin": "27DHACE2414T2ZV",
+    "buyer_name": "Buch Tech Solutions",
+    "buyer_gstin": "29VBQFR4476Y3ZT",
+    "place_of_supply": "29",
+    "original_number": "SS/3429",
+    "lines": [
+      {
+        "description": "Computer parts and accessori",
+        "hsn": "8473",
+        "qty": 1,
+        "uqc": "NOS",
+        "unit_price": 1344.6,
+        "taxable_value": 1344.6,
+        "rate_printed": "18",
+        "tax_printed": 242.03
+      }
+    ],
+    "totals": {
+      "taxable": 1344.6,
+      "igst": 242.03,
+      "cgst": null,
+      "sgst": null,
+      "total": 1586.63
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

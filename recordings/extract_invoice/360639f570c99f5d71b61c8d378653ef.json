@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "HF/6430",
+    "date": "2026-11-24",
+    "seller_name": "HIGHWAY FUELS",
+    "seller_gstin": "29QUHCG7286K1Z9",
+    "buyer_name": "Amble General Store",
+    "buyer_gstin": "29AAJPH0755J2ZH",
+    "place_of_supply": "29",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Diesel",
+        "hsn": "2710",
+        "qty": 15,
+        "uqc": null,
+        "unit_price": 89.47,
+        "taxable_value": 1342.05,
+        "rate_printed": "NONGST",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 1342.05,
+      "igst": null,
+      "cgst": null,
+      "sgst": null,
+      "total": 1342.05
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

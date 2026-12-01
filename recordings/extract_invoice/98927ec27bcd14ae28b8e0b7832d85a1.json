@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "data": {
+    "title": "invoice",
+    "number": "SS/8412",
+    "date": "2026-11-06",
+    "seller_name": "SHREE SUPPLIERS",
+    "seller_gstin": "07ZPICU1919T1ZZ",
+    "buyer_name": "Ray Electronics",
+    "buyer_gstin": "07GWOF17216G3ZR",
+    "place_of_supply": "07",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Air conditioners",
+        "hsn": "8415",
+        "qty": 5,
+        "uqc": null,
+        "unit_price": 23718.5,
+        "taxable_value": 118592.5,
+        "rate_printed": "18",
+        "tax_printed": null
+      },
+      {
+        "description": "Printers",
+        "hsn": "8443",
+        "qty": 19,
+        "uqc": null,
+        "unit_price": 6888.6,
+        "taxable_value": 130883.4,
+        "rate_printed": "18",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 249475.9,
+      "igst": null,
+      "cgst": 22452.84,
+      "sgst": 22452.84,
+      "total": 294381.58
+    },
+    "notes": null,
+    "confidence": 0.95
+  }
+}

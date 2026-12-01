@@ -1,0 +1,8 @@
+{
+  "task": "owner_note",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "note": "## Manne Tech Solutions \u2013 GST for November\u202f2026\n\nYou owe **Rs\u202f37,458.82** in GST this month (IGST\u202f26,324.10, CGST\u202f5,567.36, SGST\u202f5,567.36).  \nInput tax credit used: IGST\u202f25,011.90, CGST\u202f14,971.54, SGST\u202f14,971.54.\n\n### Decisions made this month\n- Munshi could not read invoices/purchase_03.jpg with enough confidence. Please key in the invoice fields. **Enter the fields**\n- Munshi could not read invoices/purchase_08.jpg with enough confidence. Please key in the invoice fields. **Enter the fields**\n\nThe GSTR\u20111 and GSTR\u20113B files are ready to upload. Please review them before filing; Munshi prepares the returns and a human signs off, it does not file on your behalf."
+  }
+}

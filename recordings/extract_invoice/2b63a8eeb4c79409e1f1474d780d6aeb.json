@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "SM/6817",
+    "date": "2026-11-08",
+    "seller_name": "SAI MARKETING",
+    "seller_gstin": "36COSPU9294K3ZI",
+    "buyer_name": "Mannan Electronics",
+    "buyer_gstin": "36MMTFQ2094D3ZV",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Shop rent Nov 2026",
+        "hsn": "997212",
+        "qty": 1,
+        "uqc": null,
+        "unit_price": 39070.0,
+        "taxable_value": 39070.0,
+        "rate_printed": "18",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 39070.0,
+      "igst": null,
+      "cgst": 3516.3,
+      "sgst": 3516.3,
+      "total": 46102.6
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

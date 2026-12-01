@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "credit_note",
+    "number": "CN/2627/0003",
+    "date": "2026-11-17",
+    "seller_name": "ThreadLane Apparel",
+    "seller_gstin": "36WNGFT8303E2ZW",
+    "buyer_name": "Shree Wholesale",
+    "buyer_gstin": "36YYFCP7722N3ZU",
+    "place_of_supply": "36",
+    "original_number": "INV/2627/0103",
+    "lines": [
+      {
+        "description": "Hair oil and shampoo (return",
+        "hsn": "3305",
+        "qty": 4,
+        "uqc": "BTL",
+        "unit_price": 99.2,
+        "taxable_value": 396.8,
+        "rate_printed": "5%",
+        "tax_printed": 19.84
+      }
+    ],
+    "totals": {
+      "taxable": 396.8,
+      "igst": null,
+      "cgst": 9.92,
+      "sgst": 9.92,
+      "total": 416.64
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "data": {
+    "title": "invoice",
+    "number": "MM/1367",
+    "date": "2026-11-03",
+    "seller_name": "Mitali Marketing",
+    "seller_gstin": "36IVECZ5314L2ZK",
+    "buyer_name": "Mangal Electronics",
+    "buyer_gstin": "36NPAFJ0151R2Z0",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Air conditioners",
+        "hsn": "8415",
+        "qty": 2.0,
+        "uqc": "NOS",
+        "unit_price": 27432.0,
+        "taxable_value": 54864.0,
+        "rate_printed": "18%",
+        "tax_printed": 9875.52
+      },
+      {
+        "description": "Printers",
+        "hsn": "8443",
+        "qty": 5.0,
+        "uqc": "NOS",
+        "unit_price": 12792.5,
+        "taxable_value": 63962.5,
+        "rate_printed": "18%",
+        "tax_printed": 11513.26
+      },
+      {
+        "description": "Television sets",
+        "hsn": "8528",
+        "qty": 2.0,
+        "uqc": "NOS",
+        "unit_price": 35478.0,
+        "taxable_value": 70956.0,
+        "rate_printed": "18%",
+        "tax_printed": 12772.08
+      }
+    ],
+    "totals": {
+      "taxable": 189782.5,
+      "igst": null,
+      "cgst": 17080.43,
+      "sgst": 17080.43,
+      "total": 223943.36
+    },
+    "notes": null,
+    "confidence": 0.95
+  }
+}

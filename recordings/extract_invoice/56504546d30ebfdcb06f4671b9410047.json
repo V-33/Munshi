@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "RR/4022",
+    "date": "2026-11-01",
+    "seller_name": "Ring Road Fuels",
+    "seller_gstin": "27GLICO9872V3Z4",
+    "buyer_name": "Gokhale General Store",
+    "buyer_gstin": "27CPKPW6226Q2ZS",
+    "place_of_supply": "27",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Diesel",
+        "hsn": "2710",
+        "qty": 31,
+        "uqc": "LTR",
+        "unit_price": 90.81,
+        "taxable_value": 2815.11,
+        "rate_printed": "Non-GST",
+        "tax_printed": 0.0
+      }
+    ],
+    "totals": {
+      "taxable": 2815.11,
+      "igst": null,
+      "cgst": null,
+      "sgst": null,
+      "total": 2815.11
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

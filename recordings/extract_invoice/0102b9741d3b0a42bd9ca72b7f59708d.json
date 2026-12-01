@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "CF/6110",
+    "date": "2026-11-21",
+    "seller_name": "CITY FUELS",
+    "seller_gstin": "24NHKCY8725J2ZZ",
+    "buyer_name": "Wable General Store",
+    "buyer_gstin": "24JPWPW8882K3Z8",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Diesel",
+        "hsn": "2710",
+        "qty": 32,
+        "uqc": null,
+        "unit_price": 91.92,
+        "taxable_value": 2941.44,
+        "rate_printed": "Non-GST",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 2941.44,
+      "igst": null,
+      "cgst": null,
+      "sgst": null,
+      "total": 2941.44
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

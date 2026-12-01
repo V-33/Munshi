@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "SW/6146",
+    "date": "2026-11-15",
+    "seller_name": "Shree Wholesale",
+    "seller_gstin": "29KKLCT4684J2ZN",
+    "buyer_name": "Amble General Store",
+    "buyer_gstin": "29AAJPH0755J2ZH",
+    "place_of_supply": "29",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Ghee and butter",
+        "hsn": "0405",
+        "qty": 7,
+        "uqc": "KGS",
+        "unit_price": 535.15,
+        "taxable_value": 3746.05,
+        "rate_printed": "5",
+        "tax_printed": 187.3
+      },
+      {
+        "description": "Dried pulses",
+        "hsn": "0713",
+        "qty": 37,
+        "uqc": "KGS",
+        "unit_price": 109.18,
+        "taxable_value": 4039.66,
+        "rate_printed": "0",
+        "tax_printed": 0.0
+      }
+    ],
+    "totals": {
+      "taxable": 7785.71,
+      "igst": null,
+      "cgst": 93.65,
+      "sgst": 93.65,
+      "total": 7973.01
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

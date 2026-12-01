@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "NF/617",
+    "date": "2026-11-12",
+    "seller_name": "Netlink Fibre Pvt Ltd",
+    "seller_gstin": "24GYICL2296V1Z1",
+    "buyer_name": "Wable General Store",
+    "buyer_gstin": "24JPWPW8882K3Z8",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Broadband Nov 2026",
+        "hsn": "9984",
+        "qty": 1,
+        "uqc": "OTH",
+        "unit_price": 1980.0,
+        "taxable_value": 1980.0,
+        "rate_printed": "18",
+        "tax_printed": 356.4
+      }
+    ],
+    "totals": {
+      "taxable": 1980.0,
+      "igst": null,
+      "cgst": 178.2,
+      "sgst": 178.2,
+      "total": 2336.4
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

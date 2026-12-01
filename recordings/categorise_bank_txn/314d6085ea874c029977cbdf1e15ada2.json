@@ -1,0 +1,10 @@
+{
+  "task": "categorise_bank_txn",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "account": "Purchases - no invoice",
+    "confidence": 0.78,
+    "reason": "Vendor payment without invoice, likely a purchase"
+  }
+}

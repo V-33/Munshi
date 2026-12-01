@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "data": {
+    "title": "invoice",
+    "number": "YM/107",
+    "date": "2026-11-17",
+    "seller_name": "YAUVANI MARKETING",
+    "seller_gstin": "27CGFCY1266J3ZK",
+    "buyer_name": "Gokhale General Store",
+    "buyer_gstin": "27CPKPW6226Q2ZS",
+    "place_of_supply": "27",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Biscuits",
+        "hsn": "1905",
+        "qty": 128,
+        "uqc": "OTH",
+        "unit_price": 27.54,
+        "taxable_value": 3525.12,
+        "rate_printed": "5",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 3525.12,
+      "igst": null,
+      "cgst": 88.13,
+      "sgst": 88.13,
+      "total": 3701.38
+    },
+    "notes": null,
+    "confidence": 0.98
+  }
+}

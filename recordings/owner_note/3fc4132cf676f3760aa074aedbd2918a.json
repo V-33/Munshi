@@ -1,0 +1,8 @@
+{
+  "task": "owner_note",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "note": "## ThreadLane Apparel \u2013 GST Summary (Nov\u202f2026)\n\n**You owe Rs 0.00 in GST this month** (IGST 0.00, CGST 0.00, SGST 0.00).\n\n- Input tax credit used: IGST 1,656.88, CGST 4,797.14, SGST 4,797.14.\n- Rs 316.58 of credit is waiting for your suppliers to file; it is not claimed yet.\n- Rs 5,437.39 of unused credit carries forward to next month.\n\n### Decisions made this month\n- Munshi could not read invoices/purchase_02.jpg with enough confidence. Please key in the invoice fields. **Enter the fields**\n- Munshi could not read invoices/purchase_05.jpg with enough confidence. Please key in the invoice fields. **Enter the fields**\n- Munshi could not read invoices/purchase_08.jpg with enough confidence. Please key in the invoice fields. **Enter the fields**\n- The GSTIN 36XQACE2900O3ZF on invoices/purchase_03.pdf (Chakradev Traders) is not valid (check digit should be 3). Input tax credit cannot be claimed on it. **Book it without claiming GST credit**\n- Rs 10563.00 paid on 2026-11-17 ('UPI DR NIKITA ENTERPRISES') has no invoice. What was it? **Business purchase, no GST credit**\n\nThe GSTR\u20111 and GSTR\u20113B files are ready to upload. Please review them before filing; Munshi prepares the returns and a human signs off, it does not file on your behalf.\n"
+  }
+}

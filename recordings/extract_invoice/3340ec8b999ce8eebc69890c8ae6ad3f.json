@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "SW/5059",
+    "date": "2026-11-07",
+    "seller_name": "SAI WHOLESALE",
+    "seller_gstin": "29OLBCI6670P2ZS",
+    "buyer_name": "Dar Electronics",
+    "buyer_gstin": "29QKRFM3371F2ZV",
+    "place_of_supply": "29",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Printers",
+        "hsn": "8443",
+        "qty": 22,
+        "uqc": null,
+        "unit_price": 7582.8,
+        "taxable_value": 166821.6,
+        "rate_printed": "18",
+        "tax_printed": null
+      },
+      {
+        "description": "Laptops and computers",
+        "hsn": "8471",
+        "qty": 3,
+        "uqc": null,
+        "unit_price": 45553.2,
+        "taxable_value": 136659.6,
+        "rate_printed": "18",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 303481.2,
+      "igst": null,
+      "cgst": 27313.3,
+      "sgst": 27313.3,
+      "total": 358107.8
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

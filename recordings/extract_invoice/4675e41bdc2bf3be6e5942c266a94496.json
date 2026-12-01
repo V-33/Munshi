@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "KS/2920",
+    "date": "2026-11-03",
+    "seller_name": "Kaur Suppliers",
+    "seller_gstin": "07MFICU4524T3ZW",
+    "buyer_name": "CottonBox Apparel",
+    "buyer_gstin": "07UEUFU9749D2ZL",
+    "place_of_supply": "07",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "T-shirts",
+        "hsn": "6109",
+        "qty": 18,
+        "uqc": "PCS",
+        "unit_price": 397.29,
+        "taxable_value": 7151.22,
+        "rate_printed": "5",
+        "tax_printed": 357.56
+      },
+      {
+        "description": "Toilet soap",
+        "hsn": "3401",
+        "qty": 225,
+        "uqc": "NOS",
+        "unit_price": 32.99,
+        "taxable_value": 7422.75,
+        "rate_printed": "5",
+        "tax_printed": 371.14
+      }
+    ],
+    "totals": {
+      "taxable": 14573.97,
+      "igst": null,
+      "cgst": 364.35,
+      "sgst": 364.35,
+      "total": 15302.67
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

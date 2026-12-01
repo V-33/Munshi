@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "MM/4792",
+    "date": "2026-11-09",
+    "seller_name": "Mitra Marketing",
+    "seller_gstin": "29VQEPU7021Z3ZX",
+    "buyer_name": "Amble General Store",
+    "buyer_gstin": "29AAJPH0755J2ZH",
+    "place_of_supply": "29",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Shop rent Nov 2026",
+        "hsn": "997212",
+        "qty": 1,
+        "uqc": "OTH",
+        "unit_price": null,
+        "taxable_value": 35140.0,
+        "rate_printed": "18",
+        "tax_printed": 6325.2
+      }
+    ],
+    "totals": {
+      "taxable": 35140.0,
+      "igst": null,
+      "cgst": 3162.6,
+      "sgst": 3162.6,
+      "total": 41465.2
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

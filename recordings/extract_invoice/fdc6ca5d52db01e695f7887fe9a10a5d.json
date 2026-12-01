@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "SE/8266",
+    "date": "2026-11-25",
+    "seller_name": "Sagar Enterprises",
+    "seller_gstin": "36YJHCG2966J2Z0",
+    "buyer_name": "Mannan Electronics",
+    "buyer_gstin": "36MMTFQ2094D3ZV",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Television sets",
+        "hsn": "8528",
+        "qty": 8,
+        "uqc": "NOS",
+        "unit_price": 21502.4,
+        "taxable_value": 172019.2,
+        "rate_printed": "18",
+        "tax_printed": 30963.46
+      },
+      {
+        "description": "Computer parts and accessori",
+        "hsn": "8473",
+        "qty": 99,
+        "uqc": "NOS",
+        "unit_price": 1748.7,
+        "taxable_value": 173121.3,
+        "rate_printed": "18",
+        "tax_printed": 31161.84
+      }
+    ],
+    "totals": {
+      "taxable": 345140.5,
+      "igst": null,
+      "cgst": 31062.65,
+      "sgst": 31062.65,
+      "total": 407265.8
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 1.0
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "data": {
+    "title": "invoice",
+    "number": "SD/4350",
+    "date": "2026-11-20",
+    "seller_name": "SAGAR DISTRIBUTORS",
+    "seller_gstin": "27XOGCI8888N1Z1",
+    "buyer_name": "Gokhale General Store",
+    "buyer_gstin": "27CPKPW6226Q2ZS",
+    "place_of_supply": "27",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Biscuits",
+        "hsn": "1905",
+        "qty": 103,
+        "uqc": "",
+        "unit_price": 15.26,
+        "taxable_value": 1571.78,
+        "rate_printed": "5",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 1571.78,
+      "igst": null,
+      "cgst": 39.29,
+      "sgst": 39.29,
+      "total": 1650.36
+    },
+    "notes": null,
+    "confidence": 0.98
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "credit_note",
+    "number": "CN-42",
+    "date": "2026-11-28",
+    "seller_name": "Kaur Suppliers",
+    "seller_gstin": "07MFICU4524T3ZW",
+    "buyer_name": "CottonBox Apparel",
+    "buyer_gstin": "07UEUFU9749D2ZL",
+    "place_of_supply": "07",
+    "original_number": "KS/2920",
+    "lines": [
+      {
+        "description": "T-shirts (return)",
+        "hsn": "6109",
+        "qty": 3,
+        "uqc": "PCS",
+        "unit_price": 397.29,
+        "taxable_value": 1191.87,
+        "rate_printed": "5",
+        "tax_printed": 59.6
+      }
+    ],
+    "totals": {
+      "taxable": 1191.87,
+      "igst": null,
+      "cgst": 29.8,
+      "sgst": 29.8,
+      "total": 1251.47
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

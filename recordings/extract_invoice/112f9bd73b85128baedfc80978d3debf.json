@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "CT/9949",
+    "date": "2026-11-10",
+    "seller_name": "Chaudry Traders",
+    "seller_gstin": "33ULECI6327A2ZV",
+    "buyer_name": "Dhaliwal General Store",
+    "buyer_gstin": "27BUOPY5235O2ZI",
+    "place_of_supply": "27",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Rice",
+        "hsn": "1006",
+        "qty": 45,
+        "uqc": "KGS",
+        "unit_price": 70.56,
+        "taxable_value": 3175.2,
+        "rate_printed": "5",
+        "tax_printed": 158.76
+      },
+      {
+        "description": "Fresh milk",
+        "hsn": "0401",
+        "qty": 67,
+        "uqc": "LTR",
+        "unit_price": 48.19,
+        "taxable_value": 3228.73,
+        "rate_printed": "0",
+        "tax_printed": 0.0
+      }
+    ],
+    "totals": {
+      "taxable": 6403.93,
+      "igst": 158.76,
+      "cgst": null,
+      "sgst": null,
+      "total": 6562.69
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

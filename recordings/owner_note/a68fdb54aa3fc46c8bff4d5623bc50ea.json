@@ -1,0 +1,8 @@
+{
+  "task": "owner_note",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "data": {
+    "note": "# CottonBox Apparel: GST Summary for November 2026\n\nHello! Here is your GST update for November 2026 (2026-11).\n\n### Tax Summary\nGreat news! **You owe Rs 0.00 in GST this month** (IGST 0.00, CGST 0.00, SGST 0.00).\n\nHere is how your Input Tax Credit (ITC) was applied:\n- **Credit used:** IGST 2,427.51, CGST 5,525.13, and SGST 5,525.13.\n- **Pending credit:** Rs 523.74 is waiting for your suppliers to file their returns, so it has not been claimed yet.\n- **Carried forward:** Rs 4,523.71 of unused credit will carry forward to next month.\n\n---\n\n### Decisions & Action Items This Month\n- **Invoice Entry Needed:** Munshi couldn't read `invoices/purchase_06.jpg` with high enough confidence. Please key in the invoice fields manually.\n- **Mohini Suppliers Invoice:** The GSTIN `07JNYCV3017G1Z1` on `invoices/purchase_06.jpg` is invalid (the check digit should be 0). Because of this, input tax credit cannot be claimed, so it has been booked without claiming GST credit.\n- **Missing Invoice:** The payment of Rs 12898.00 made on 2026-11-21 (`UPI DR NAVKAR AND SONS`) didn't have an invoice attached. It has been categorized as a business purchase with no GST credit.\n\n---\n\n### Next Steps\nYour **GSTR-1** and **GSTR-3B** files are completely ready for upload. Please review them before filing. As a quick reminder, Munshi prepares your returns, but a human needs to sign off and file them on your behalf."
+  }
+}

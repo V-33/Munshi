@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "GM/6514",
+    "date": "2026-11-17",
+    "seller_name": "Ganesh Marketing",
+    "seller_gstin": "24TQJPI8091X1Z6",
+    "buyer_name": "KurtaCraft Apparel",
+    "buyer_gstin": "24SPPFX9707N3ZU",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Shop rent Nov 2026",
+        "hsn": "997212",
+        "qty": 1,
+        "uqc": "OTH",
+        "unit_price": 25530.0,
+        "taxable_value": 25530.0,
+        "rate_printed": "18",
+        "tax_printed": 4595.4
+      }
+    ],
+    "totals": {
+      "taxable": 25530.0,
+      "igst": null,
+      "cgst": 2297.7,
+      "sgst": 2297.7,
+      "total": 30125.4
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

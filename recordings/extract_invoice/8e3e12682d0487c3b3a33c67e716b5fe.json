@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "credit_note",
+    "number": "CN/2627/0002",
+    "date": "2026-11-23",
+    "seller_name": "CottonBox Apparel",
+    "seller_gstin": "07UEUFU9749D2ZL",
+    "buyer_name": "Navkar Wholesale",
+    "buyer_gstin": "07SJSCB8665W1Z4",
+    "place_of_supply": "07",
+    "original_number": "INV/2627/0102",
+    "lines": [
+      {
+        "description": "Hair oil and shampoo (return",
+        "hsn": "3305",
+        "qty": 2,
+        "uqc": "BTL",
+        "unit_price": 120.08,
+        "taxable_value": 240.16,
+        "rate_printed": "5",
+        "tax_printed": 12.0
+      }
+    ],
+    "totals": {
+      "taxable": 240.16,
+      "igst": null,
+      "cgst": 6.0,
+      "sgst": 6.0,
+      "total": 252.16
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

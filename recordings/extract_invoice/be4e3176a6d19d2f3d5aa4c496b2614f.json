@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "LI/1703",
+    "date": "2026-11-22",
+    "seller_name": "Lakshmi Industries",
+    "seller_gstin": "36KFGCO1167D2Z2",
+    "buyer_name": "ThreadLane Apparel",
+    "buyer_gstin": "36WNGFT8303E2ZW",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Plastic packaging (boxes",
+        "hsn": "3923",
+        "qty": 713,
+        "uqc": "NOS",
+        "unit_price": 6.63,
+        "taxable_value": 4727.19,
+        "rate_printed": "18",
+        "tax_printed": 850.9
+      }
+    ],
+    "totals": {
+      "taxable": 4727.19,
+      "igst": null,
+      "cgst": 425.45,
+      "sgst": 425.45,
+      "total": 5578.09
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "OP/6929",
+    "date": "2026-11-08",
+    "seller_name": "OM PVT LTD",
+    "seller_gstin": "27VIKCM7238I1ZZ",
+    "buyer_name": "Dhaliwal General Store",
+    "buyer_gstin": "27BUOPY5235O2ZI",
+    "place_of_supply": "27",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Sugar",
+        "hsn": "1701",
+        "qty": 46,
+        "uqc": null,
+        "unit_price": 36.61,
+        "taxable_value": 1684.06,
+        "rate_printed": "5",
+        "tax_printed": null
+      },
+      {
+        "description": "Biscuits",
+        "hsn": "1905",
+        "qty": 123,
+        "uqc": null,
+        "unit_price": 13.67,
+        "taxable_value": 1681.41,
+        "rate_printed": "5",
+        "tax_printed": null
+      },
+      {
+        "description": "Toilet soap",
+        "hsn": "3401",
+        "qty": 36,
+        "uqc": null,
+        "unit_price": 45.85,
+        "taxable_value": 1650.6,
+        "rate_printed": "5",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 5016.07,
+      "igst": null,
+      "cgst": 125.41,
+      "sgst": 125.41,
+      "total": 5266.89
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

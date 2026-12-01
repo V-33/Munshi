@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "SB/477",
+    "date": "2026-11-16",
+    "seller_name": "Skyline Broadband Pvt Ltd",
+    "seller_gstin": "24RYPCG9815F3ZG",
+    "buyer_name": "KurtaCraft Apparel",
+    "buyer_gstin": "24SPPFX9707N3ZU",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Broadband Nov 2026",
+        "hsn": "9984",
+        "qty": 1,
+        "uqc": "OTH",
+        "unit_price": 1100.0,
+        "taxable_value": 1100.0,
+        "rate_printed": "18",
+        "tax_printed": 198.0
+      }
+    ],
+    "totals": {
+      "taxable": 1100.0,
+      "igst": null,
+      "cgst": 99.0,
+      "sgst": 99.0,
+      "total": 1298.0
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

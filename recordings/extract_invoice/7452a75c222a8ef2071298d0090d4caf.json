@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "GM/7692",
+    "date": "2026-11-02",
+    "seller_name": "GANGA MARKETING",
+    "seller_gstin": "08HBPCW0689K1Z8",
+    "buyer_name": "Gokhale General Store",
+    "buyer_gstin": "27CPKPW6226Q2ZS",
+    "place_of_supply": "27",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Toilet soap",
+        "hsn": "3401",
+        "qty": 26,
+        "uqc": null,
+        "unit_price": 27.49,
+        "taxable_value": 714.74,
+        "rate_printed": "5",
+        "tax_printed": null
+      },
+      {
+        "description": "Tea",
+        "hsn": "0902",
+        "qty": 2,
+        "uqc": null,
+        "unit_price": 357.67,
+        "taxable_value": 715.34,
+        "rate_printed": "5",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 1430.08,
+      "igst": 71.51,
+      "cgst": null,
+      "sgst": null,
+      "total": 1501.59
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

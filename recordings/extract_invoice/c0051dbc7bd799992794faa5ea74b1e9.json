@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "KA/4642",
+    "date": "2026-11-03",
+    "seller_name": "Kala Agencies",
+    "seller_gstin": "09RYVCB2794T3ZE",
+    "buyer_name": "KurtaStory Apparel",
+    "buyer_gstin": "24KPXFT2649Q1ZZ",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Hair oil and shampoo",
+        "hsn": "3305",
+        "qty": 57,
+        "uqc": "BTL",
+        "unit_price": 93.4,
+        "taxable_value": 5323.8,
+        "rate_printed": "5",
+        "tax_printed": 266.19
+      },
+      {
+        "description": "Toilet soap",
+        "hsn": "3401",
+        "qty": 272,
+        "uqc": "NOS",
+        "unit_price": 19.71,
+        "taxable_value": 5361.12,
+        "rate_printed": "5",
+        "tax_printed": 268.06
+      },
+      {
+        "description": "Men's trousers",
+        "hsn": "6203",
+        "qty": 14,
+        "uqc": "PCS",
+        "unit_price": 373.88,
+        "taxable_value": 5234.32,
+        "rate_printed": "5",
+        "tax_printed": 261.72
+      }
+    ],
+    "totals": {
+      "taxable": 15919.24,
+      "igst": 795.97,
+      "cgst": null,
+      "sgst": null,
+      "total": 16715.21
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

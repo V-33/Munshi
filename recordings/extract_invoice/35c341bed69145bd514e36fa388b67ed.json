@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "RP/4675",
+    "date": "2026-11-05",
+    "seller_name": "Raval Pvt Ltd",
+    "seller_gstin": "24XLACX2170W1ZF",
+    "buyer_name": "Wable General Store",
+    "buyer_gstin": "24JPWPW8882K3Z8",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Plastic packaging (boxes",
+        "hsn": "3923",
+        "qty": 852,
+        "uqc": "NOS",
+        "unit_price": 3.85,
+        "taxable_value": 3280.2,
+        "rate_printed": "18",
+        "tax_printed": 590.44
+      }
+    ],
+    "totals": {
+      "taxable": 3280.2,
+      "igst": null,
+      "cgst": 295.22,
+      "sgst": 295.22,
+      "total": 3870.64
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

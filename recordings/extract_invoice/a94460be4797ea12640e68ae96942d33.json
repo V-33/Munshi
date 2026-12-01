@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "data": {
+    "title": "invoice",
+    "number": "GI/2318",
+    "date": "2026-11-05",
+    "seller_name": "Gaurang Industries",
+    "seller_gstin": "07BQRCL8815M2ZP",
+    "buyer_name": "CottonBox Apparel",
+    "buyer_gstin": "07UEUFU9749D2ZL",
+    "place_of_supply": "07",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "T-shirts",
+        "hsn": "6109",
+        "qty": 14,
+        "uqc": "PCS",
+        "unit_price": 466.27,
+        "taxable_value": 6527.78,
+        "rate_printed": "5",
+        "tax_printed": 326.38
+      },
+      {
+        "description": "Hair oil and shampoo",
+        "hsn": "3305",
+        "qty": 71,
+        "uqc": "BTL",
+        "unit_price": 93.39,
+        "taxable_value": 6630.69,
+        "rate_printed": "5",
+        "tax_printed": 331.54
+      },
+      {
+        "description": "Men's trousers",
+        "hsn": "6203",
+        "qty": 15,
+        "uqc": "PCS",
+        "unit_price": 426.05,
+        "taxable_value": 6390.75,
+        "rate_printed": "5",
+        "tax_printed": 319.54
+      }
+    ],
+    "totals": {
+      "taxable": 19549.22,
+      "igst": null,
+      "cgst": 488.73,
+      "sgst": 488.73,
+      "total": 20526.68
+    },
+    "notes": null,
+    "confidence": 1.0
+  }
+}

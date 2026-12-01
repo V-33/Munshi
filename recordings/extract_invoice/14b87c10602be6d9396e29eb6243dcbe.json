@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "GP/1507",
+    "date": "2026-11-09",
+    "seller_name": "Ganesh Pvt Ltd",
+    "seller_gstin": "32SGMCI8376G1ZE",
+    "buyer_name": "Ray Electronics",
+    "buyer_gstin": "07GWOFI7216G3ZR",
+    "place_of_supply": "07",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Computer parts and accessori",
+        "hsn": "8473",
+        "qty": 138,
+        "uqc": "NOS",
+        "unit_price": 2058.0,
+        "taxable_value": 284004.0,
+        "rate_printed": "18",
+        "tax_printed": 51120.72
+      }
+    ],
+    "totals": {
+      "taxable": 284004.0,
+      "igst": 51120.72,
+      "cgst": null,
+      "sgst": null,
+      "total": 335124.72
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

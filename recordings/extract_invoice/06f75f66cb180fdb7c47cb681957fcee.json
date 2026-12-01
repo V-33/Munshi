@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "INV/2627/0105",
+    "date": "2026-11-27",
+    "seller_name": "Manne Tech Solutions",
+    "seller_gstin": "33CQCFG8462Z3ZD",
+    "buyer_name": "Navkar Industries",
+    "buyer_gstin": "29FLCCC4927T1Z3",
+    "place_of_supply": "29",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Maintenance and repair servi",
+        "hsn": "9987",
+        "qty": 1,
+        "uqc": "OTH",
+        "unit_price": 1830.0,
+        "taxable_value": 1830.0,
+        "rate_printed": "18",
+        "tax_printed": 329.4
+      }
+    ],
+    "totals": {
+      "taxable": 1830.0,
+      "igst": 329.4,
+      "cgst": null,
+      "sgst": null,
+      "total": 2159.4
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

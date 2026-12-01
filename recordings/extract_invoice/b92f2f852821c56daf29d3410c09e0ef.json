@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "AI/8155",
+    "date": "2026-11-18",
+    "seller_name": "ANNAPURNA INDUSTRIES",
+    "seller_gstin": "24IENCP1021Q3ZQ",
+    "buyer_name": "Wable General Store",
+    "buyer_gstin": "24JPWPW8882K3Z8",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Biscuits",
+        "hsn": "1905",
+        "qty": 51,
+        "uqc": null,
+        "unit_price": 27.01,
+        "taxable_value": 1377.51,
+        "rate_printed": "5",
+        "tax_printed": null
+      },
+      {
+        "description": "Toilet soap",
+        "hsn": "3401",
+        "qty": 39,
+        "uqc": null,
+        "unit_price": 35.3,
+        "taxable_value": 1376.7,
+        "rate_printed": "5",
+        "tax_printed": null
+      },
+      {
+        "description": "Toothpaste",
+        "hsn": "3306",
+        "qty": 15,
+        "uqc": null,
+        "unit_price": 92.57,
+        "taxable_value": 1388.55,
+        "rate_printed": "5",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 4142.76,
+      "igst": null,
+      "cgst": 103.57,
+      "sgst": 103.57,
+      "total": 4349.9
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "data": {
+    "title": "invoice",
+    "number": "PA/9888",
+    "date": "2026-11-15",
+    "seller_name": "Pai Agencies",
+    "seller_gstin": "33BNYCE8793Y1Z0",
+    "buyer_name": "CottonBox Apparel",
+    "buyer_gstin": "07UEUFU9749D2ZL",
+    "place_of_supply": "07",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Men's trousers",
+        "hsn": "6203",
+        "qty": 9,
+        "uqc": "PCS",
+        "unit_price": 683.2,
+        "taxable_value": 6148.8,
+        "rate_printed": "5",
+        "tax_printed": 307.44
+      },
+      {
+        "description": "T-shirts",
+        "hsn": "6109",
+        "qty": 38,
+        "uqc": "PCS",
+        "unit_price": 167.95,
+        "taxable_value": 6382.1,
+        "rate_printed": "5",
+        "tax_printed": 319.11
+      },
+      {
+        "description": "Hair oil and shampoo",
+        "hsn": "3305",
+        "qty": 81,
+        "uqc": "BTL",
+        "unit_price": 80.33,
+        "taxable_value": 6506.73,
+        "rate_printed": "5",
+        "tax_printed": 325.34
+      }
+    ],
+    "totals": {
+      "taxable": 19037.63,
+      "igst": 951.89,
+      "cgst": null,
+      "sgst": null,
+      "total": 19989.52
+    },
+    "notes": null,
+    "confidence": 0.95
+  }
+}

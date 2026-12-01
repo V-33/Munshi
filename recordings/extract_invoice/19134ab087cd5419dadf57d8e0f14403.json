@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "MD/773",
+    "date": "2026-11-26",
+    "seller_name": "MANE DISTRIBUTORS",
+    "seller_gstin": "27XPUCA9592D1ZJ",
+    "buyer_name": "Kalita Tech Solutions",
+    "buyer_gstin": "27TRWFZ9646O2Z3",
+    "place_of_supply": "27",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Laptops and computers",
+        "hsn": "8471",
+        "qty": 2,
+        "uqc": null,
+        "unit_price": 37430.4,
+        "taxable_value": 74860.8,
+        "rate_printed": "18",
+        "tax_printed": null
+      },
+      {
+        "description": "Computer parts and accessori",
+        "hsn": "8473",
+        "qty": 1,
+        "uqc": null,
+        "unit_price": 2222.2,
+        "taxable_value": 2222.2,
+        "rate_printed": "18",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 77083.0,
+      "igst": null,
+      "cgst": 6937.47,
+      "sgst": 6937.47,
+      "total": 90957.94
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "GP/9363",
+    "date": "2026-11-26",
+    "seller_name": "Ganesh Pvt Ltd",
+    "seller_gstin": "32SGMCI8376G1ZE",
+    "buyer_name": "Ray Electronics",
+    "buyer_gstin": "07GWOFI7216G3ZR",
+    "place_of_supply": "07",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Mobile phones",
+        "hsn": "8517",
+        "qty": 11,
+        "uqc": "NOS",
+        "unit_price": 14430.8,
+        "taxable_value": 158738.8,
+        "rate_printed": "18",
+        "tax_printed": 28572.98
+      },
+      {
+        "description": "Computer parts and accessori",
+        "hsn": "8473",
+        "qty": 413,
+        "uqc": "NOS",
+        "unit_price": 402.8,
+        "taxable_value": 166356.4,
+        "rate_printed": "18",
+        "tax_printed": 29944.15
+      }
+    ],
+    "totals": {
+      "taxable": 325095.2,
+      "igst": 58517.13,
+      "cgst": null,
+      "sgst": null,
+      "total": 383612.33
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

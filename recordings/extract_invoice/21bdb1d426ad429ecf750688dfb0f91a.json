@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "WI/5800",
+    "date": "2026-11-10",
+    "seller_name": "WALLA INDUSTRIES",
+    "seller_gstin": "33KCACZ4004T3ZL",
+    "buyer_name": "Parmar General Store",
+    "buyer_gstin": "33NGBPF1737Z1ZI",
+    "place_of_supply": "33",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Dried pulses",
+        "hsn": "0713",
+        "qty": 13,
+        "uqc": null,
+        "unit_price": 92.78,
+        "taxable_value": 1206.14,
+        "rate_printed": "0",
+        "tax_printed": null
+      },
+      {
+        "description": "Fresh milk",
+        "hsn": "0401",
+        "qty": 24,
+        "uqc": null,
+        "unit_price": 53.16,
+        "taxable_value": 1275.84,
+        "rate_printed": "0",
+        "tax_printed": null
+      },
+      {
+        "description": "Ghee and butter",
+        "hsn": "0405",
+        "qty": 2,
+        "uqc": null,
+        "unit_price": 512.46,
+        "taxable_value": 1024.92,
+        "rate_printed": "5",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 3506.9,
+      "igst": null,
+      "cgst": 25.62,
+      "sgst": 25.62,
+      "total": 3558.14
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

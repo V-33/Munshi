@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "data": {
+    "title": "invoice",
+    "number": "LI/6899",
+    "date": "2026-11-08",
+    "seller_name": "Lakshmi Industries",
+    "seller_gstin": "36KFGCO1167D2Z2",
+    "buyer_name": "ThreadLane Apparel",
+    "buyer_gstin": "36WNGFT8303E2ZW",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "T-shirts",
+        "hsn": "6109",
+        "qty": 39,
+        "uqc": "PCS",
+        "unit_price": 247.43,
+        "taxable_value": 9649.77,
+        "rate_printed": "5",
+        "tax_printed": 482.48
+      }
+    ],
+    "totals": {
+      "taxable": 9649.77,
+      "igst": null,
+      "cgst": 241.24,
+      "sgst": 241.24,
+      "total": 10132.25
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 1.0
+  }
+}

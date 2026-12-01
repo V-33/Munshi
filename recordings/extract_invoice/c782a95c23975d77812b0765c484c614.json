@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "INV/2627/0101",
+    "date": "2026-11-12",
+    "seller_name": "Amble General Store",
+    "seller_gstin": "29AAJPH0755J2ZH",
+    "buyer_name": "Gokhale Wholesale",
+    "buyer_gstin": "08ZWOCA0174G1ZR",
+    "place_of_supply": "08",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Dried pulses",
+        "hsn": "0713",
+        "qty": 12,
+        "uqc": "KGS",
+        "unit_price": 100.28,
+        "taxable_value": 1203.36,
+        "rate_printed": "0",
+        "tax_printed": 0.0
+      }
+    ],
+    "totals": {
+      "taxable": 1203.36,
+      "igst": 0.0,
+      "cgst": null,
+      "sgst": null,
+      "total": 1203.36
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

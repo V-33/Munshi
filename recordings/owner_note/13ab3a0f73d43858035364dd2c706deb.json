@@ -1,0 +1,8 @@
+{
+  "task": "owner_note",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "note": "## Parmar General Store \u2013 GST for 2026-11\n\n**You owe Rs 0.00 in GST this month** (IGST 0.00, CGST 0.00, SGST 0.00).\n\n- Input tax credit used: IGST 498.51, CGST 4,968.53, SGST 4,968.53.  \n- Rs 244.07 of credit is waiting for your suppliers to file; it is not claimed yet.  \n- Rs 6,305.41 of unused credit carries forward to next month.\n\n### Decisions made this month\n- Munshi could not read invoices/purchase_01.jpg with enough confidence. Please key in the invoice fields. **Enter the fields**\n- Munshi could not read invoices/purchase_07.jpg with enough confidence. Please key in the invoice fields. **Enter the fields**\n- Munshi could not read invoices/purchase_08.jpg with enough confidence. Please key in the invoice fields. **Enter the fields**\n- Munshi could not read invoices/purchase_10.jpg with enough confidence. Please key in the invoice fields. **Enter the fields**\n- Munshi could not read invoices/purchase_14.jpg with enough confidence. Please key in the invoice fields. **Enter the fields**\n- VP/5612 from Vrinda Pvt Ltd (GST Rs 244.07) is not in your GSTR-2B. The supplier may not have filed yet. Defer the credit to a later month? **Defer the credit**\n\nThe GSTR-1 and GSTR-3B files are ready to upload. Please review them before filing; Munshi prepares returns and a human signs off, it does not file on your behalf."
+  }
+}

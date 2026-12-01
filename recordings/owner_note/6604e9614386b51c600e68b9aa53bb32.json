@@ -1,0 +1,8 @@
+{
+  "task": "owner_note",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "note": "## GST Summary for November 2026\n\n**You owe Rs 19,381.57 in GST this month** (IGST 12,764.77, CGST 3,308.40, SGST 3,308.40).  \nInput tax credit used: IGST 242.03, CGST 3,079.80, SGST 3,079.80.  \nRs 38,284.80 of credit is waiting for your suppliers to file; it is not claimed yet.\n\n### Decisions needed\n\n- Munshi could not read `invoices/purchase_01.jpg` with enough confidence. Please key in the invoice fields. **Enter the fields**\n- Munshi could not read `invoices/purchase_02.jpg` with enough confidence. Please key in the invoice fields. **Enter the fields**\n- Munshi could not read `invoices/purchase_06.jpg` with enough confidence. Please key in the invoice fields. **Enter the fields**\n- `invoices/IMG_wa_02_copy.jpg` is exactly the same file as `invoices/purchase_02.jpg`. Discard the copy? **Discard the copy**\n- The GSTIN **29VYNCD4996I3ZP** on `invoices/purchase_02.jpg` (Dara Agencies) is not valid (check digit should be S). The input tax credit cannot be claimed. **Book it without claiming GST credit**\n- RA/971 from Rachana Agencies (GST Rs 17998.20) is not in your GSTR-2B yet. Defer the credit to a later month? **Defer the credit**\n\nThe GSTR-1 and GSTR-3B files are ready to upload. Please review them before filing; Munshi prepares the returns and a human signs off, it does not file on your behalf."
+  }
+}

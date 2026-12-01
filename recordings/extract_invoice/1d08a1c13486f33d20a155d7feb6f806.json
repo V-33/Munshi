@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "NF/1712",
+    "date": "2026-11-12",
+    "seller_name": "NETLINK FIBRE PVT LTD",
+    "seller_gstin": "29OVYCQ7428W2Z1",
+    "buyer_name": "Amble General Store",
+    "buyer_gstin": "29AAJPH0755J2ZH",
+    "place_of_supply": "29",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Broadband Nov 2026",
+        "hsn": "9984",
+        "qty": 1,
+        "uqc": null,
+        "unit_price": 2100.0,
+        "taxable_value": 2100.0,
+        "rate_printed": "18",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 2100.0,
+      "igst": null,
+      "cgst": 189.0,
+      "sgst": 189.0,
+      "total": 2478.0
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

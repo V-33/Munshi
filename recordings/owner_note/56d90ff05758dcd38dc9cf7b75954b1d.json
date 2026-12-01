@@ -1,0 +1,8 @@
+{
+  "task": "owner_note",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "note": "# Ray Electronics: GST for November 2026\n\nYou owe **Rs 89,191.53** in GST this month (IGST 0.00, CGST 6,882.24, SGST 82,309.29).\n\nYou have used the following input tax credit:\n- IGST 156,984.68\n- CGST 90,438.31\n- SGST 90,438.31\n\n## Decisions made this month\n- Munshi could not read invoices/purchase_02.jpg with enough confidence. Please key in the invoice fields. **Enter the fields**\n- Munshi could not read invoices/purchase_04.jpg with enough confidence. Please key in the invoice fields. **Enter the fields**\n\nThe GSTR\u20111 and GSTR\u20113B files are ready to upload. Please take a moment to review them before filing. Munshi prepares the returns, and a human signs off \u2013 we don\u2019t file on your behalf.\n"
+  }
+}

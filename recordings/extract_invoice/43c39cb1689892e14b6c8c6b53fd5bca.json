@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "INV/2627/0101",
+    "date": "2026-11-06",
+    "seller_name": "Gokhale General Store",
+    "seller_gstin": "27CPKPW6226Q2ZS",
+    "buyer_name": "Wakeeta Wholesale",
+    "buyer_gstin": "27YIFCW8596Y1ZG",
+    "place_of_supply": "27",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Toilet soap",
+        "hsn": "3401",
+        "qty": 8,
+        "uqc": "NOS",
+        "unit_price": 42.08,
+        "taxable_value": 336.64,
+        "rate_printed": "5",
+        "tax_printed": 16.84
+      },
+      {
+        "description": "Sugar",
+        "hsn": "1701",
+        "qty": 20,
+        "uqc": "KGS",
+        "unit_price": 45.7,
+        "taxable_value": 914.0,
+        "rate_printed": "5",
+        "tax_printed": 45.7
+      }
+    ],
+    "totals": {
+      "taxable": 1250.64,
+      "igst": null,
+      "cgst": 31.27,
+      "sgst": 31.27,
+      "total": 1313.18
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

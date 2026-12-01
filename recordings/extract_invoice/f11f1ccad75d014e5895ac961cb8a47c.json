@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "KA/3603",
+    "date": "2026-11-09",
+    "seller_name": "Kala Agencies",
+    "seller_gstin": "09RYVCB2794T3ZE",
+    "buyer_name": "KurtaStory Apparel",
+    "buyer_gstin": "24KPXFT2649Q1ZZ",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Men's trousers",
+        "hsn": "6203",
+        "qty": 11,
+        "uqc": "PCS",
+        "unit_price": 934.2,
+        "taxable_value": 10276.2,
+        "rate_printed": "5",
+        "tax_printed": 513.81
+      },
+      {
+        "description": "T-shirts",
+        "hsn": "6109",
+        "qty": 28,
+        "uqc": "PCS",
+        "unit_price": 386.41,
+        "taxable_value": 10819.48,
+        "rate_printed": "5",
+        "tax_printed": 540.97
+      }
+    ],
+    "totals": {
+      "taxable": 21095.68,
+      "igst": 1054.78,
+      "cgst": null,
+      "sgst": null,
+      "total": 22150.46
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

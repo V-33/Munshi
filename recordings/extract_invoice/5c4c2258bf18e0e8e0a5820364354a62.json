@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "data": {
+    "title": "invoice",
+    "number": "S&/4976",
+    "date": "2026-11-13",
+    "seller_name": "Shree & Sons",
+    "seller_gstin": "29EPFCE6536I2ZB",
+    "buyer_name": "Amble General Store",
+    "buyer_gstin": "29AAJPH0755J2ZH",
+    "place_of_supply": "29",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Toilet soap",
+        "hsn": "3401",
+        "qty": 47,
+        "uqc": "NOS",
+        "unit_price": 52.13,
+        "taxable_value": 2450.11,
+        "rate_printed": "5",
+        "tax_printed": 122.5
+      },
+      {
+        "description": "Dried pulses",
+        "hsn": "0713",
+        "qty": 23,
+        "uqc": "KGS",
+        "unit_price": 105.07,
+        "taxable_value": 2416.61,
+        "rate_printed": "0",
+        "tax_printed": 0.0
+      },
+      {
+        "description": "Fresh milk",
+        "hsn": "0401",
+        "qty": 47,
+        "uqc": "LTR",
+        "unit_price": 52.79,
+        "taxable_value": 2481.13,
+        "rate_printed": "0",
+        "tax_printed": 0.0
+      }
+    ],
+    "totals": {
+      "taxable": 7347.85,
+      "igst": null,
+      "cgst": 61.25,
+      "sgst": 61.25,
+      "total": 7470.35
+    },
+    "notes": null,
+    "confidence": 1.0
+  }
+}

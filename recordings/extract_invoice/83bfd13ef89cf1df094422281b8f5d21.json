@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "SW/6982",
+    "date": "2026-11-06",
+    "seller_name": "Shree Wholesale",
+    "seller_gstin": "29KKLCT4684J2ZN",
+    "buyer_name": "Amble General Store",
+    "buyer_gstin": "29AAJPH0755J2ZH",
+    "place_of_supply": "29",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Hair oil and shampoo",
+        "hsn": "3305",
+        "qty": 9,
+        "uqc": "BTL",
+        "unit_price": 189.63,
+        "taxable_value": 1706.67,
+        "rate_printed": "5",
+        "tax_printed": 85.34
+      },
+      {
+        "description": "Rice",
+        "hsn": "1006",
+        "qty": 37,
+        "uqc": "KGS",
+        "unit_price": 49.89,
+        "taxable_value": 1845.93,
+        "rate_printed": "5",
+        "tax_printed": 92.3
+      },
+      {
+        "description": "Wheat flour (atta)",
+        "hsn": "1101",
+        "qty": 45,
+        "uqc": "KGS",
+        "unit_price": 41.34,
+        "taxable_value": 1860.3,
+        "rate_printed": "5",
+        "tax_printed": 93.02
+      }
+    ],
+    "totals": {
+      "taxable": 5412.9,
+      "igst": null,
+      "cgst": 135.33,
+      "sgst": 135.33,
+      "total": 5683.56
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

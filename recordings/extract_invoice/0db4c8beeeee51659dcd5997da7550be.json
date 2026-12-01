@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "KI/6398",
+    "date": "2026-11-05",
+    "seller_name": "Kapadia Industries",
+    "seller_gstin": "36WTUCM3844U3ZH",
+    "buyer_name": "Parmar General Store",
+    "buyer_gstin": "33NGBPF1737Z1ZI",
+    "place_of_supply": "33",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Namkeen and bhujia",
+        "hsn": "2106",
+        "qty": 49,
+        "uqc": "PAC",
+        "unit_price": 43.9,
+        "taxable_value": 2151.1,
+        "rate_printed": "5",
+        "tax_printed": 107.56
+      },
+      {
+        "description": "Fresh milk",
+        "hsn": "0401",
+        "qty": 38,
+        "uqc": "LTR",
+        "unit_price": 55.99,
+        "taxable_value": 2127.62,
+        "rate_printed": "0",
+        "tax_printed": 0.0
+      }
+    ],
+    "totals": {
+      "taxable": 4278.72,
+      "igst": 107.56,
+      "cgst": null,
+      "sgst": null,
+      "total": 4386.28
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

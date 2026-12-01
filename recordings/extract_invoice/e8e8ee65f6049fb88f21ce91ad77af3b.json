@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "INV/2627/0101",
+    "date": "2026-11-02",
+    "seller_name": "Mannan Electronics",
+    "seller_gstin": "36MMTFQ2094D3ZV",
+    "buyer_name": "Ramanathan Pvt Ltd",
+    "buyer_gstin": "07FZVCG3254S2Z1",
+    "place_of_supply": "07",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Mobile phones",
+        "hsn": "8517",
+        "qty": 6,
+        "uqc": "NOS",
+        "unit_price": 18440.0,
+        "taxable_value": 110640.0,
+        "rate_printed": "18",
+        "tax_printed": 19915.2
+      }
+    ],
+    "totals": {
+      "taxable": 110640.0,
+      "igst": 19915.2,
+      "cgst": null,
+      "sgst": null,
+      "total": 130555.2
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

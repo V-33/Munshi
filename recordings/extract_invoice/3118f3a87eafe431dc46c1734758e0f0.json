@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "INV/2627/0103",
+    "date": "2026-11-18",
+    "seller_name": "Kalita Tech Solutions",
+    "seller_gstin": "27TRWFZ9646O2Z3",
+    "buyer_name": "Vrinda & Sons",
+    "buyer_gstin": "27OIDCZ9557Y3ZS",
+    "place_of_supply": "27",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "IT design and development se",
+        "hsn": "998314",
+        "qty": 1,
+        "uqc": "OTH",
+        "unit_price": 135670.0,
+        "taxable_value": 135670.0,
+        "rate_printed": "18",
+        "tax_printed": 24420.6
+      },
+      {
+        "description": "Maintenance and repair servi",
+        "hsn": "9987",
+        "qty": 1,
+        "uqc": "OTH",
+        "unit_price": 5500.0,
+        "taxable_value": 5500.0,
+        "rate_printed": "18",
+        "tax_printed": 990.0
+      }
+    ],
+    "totals": {
+      "taxable": 141170.0,
+      "igst": null,
+      "cgst": 12705.3,
+      "sgst": 12705.3,
+      "total": 166580.6
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

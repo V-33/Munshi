@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "S&/1667",
+    "date": "2026-11-13",
+    "seller_name": "Shree & Sons",
+    "seller_gstin": "08KUCCR306H1Z1",
+    "buyer_name": "KurtaStory Apparel",
+    "buyer_gstin": "24KPXFT2649Q1ZZ",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Toilet soap",
+        "hsn": "3401",
+        "qty": 118,
+        "uqc": "NOS",
+        "unit_price": 34.22,
+        "taxable_value": 4037.96,
+        "rate_printed": "5",
+        "tax_printed": 201.9
+      },
+      {
+        "description": "Hair oil and shampoo",
+        "hsn": "3305",
+        "qty": 54,
+        "uqc": "BTL",
+        "unit_price": 74.84,
+        "taxable_value": 4041.36,
+        "rate_printed": "5",
+        "tax_printed": 202.07
+      }
+    ],
+    "totals": {
+      "taxable": 8079.32,
+      "igst": 403.97,
+      "cgst": null,
+      "sgst": null,
+      "total": 8483.29
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

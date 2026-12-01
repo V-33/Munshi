@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "MC/444",
+    "date": "2026-11-09",
+    "seller_name": "MUTTI CATERERS",
+    "seller_gstin": "07CFZCD0474L2ZM",
+    "buyer_name": "CottonBox Apparel",
+    "buyer_gstin": "07UEUFU9749D2ZL",
+    "place_of_supply": "07",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Staff lunch",
+        "hsn": "996331",
+        "qty": 1,
+        "uqc": null,
+        "unit_price": 1590.0,
+        "taxable_value": 1590.0,
+        "rate_printed": "5",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 1590.0,
+      "igst": null,
+      "cgst": 39.75,
+      "sgst": 39.75,
+      "total": 1669.5
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "GM/7612",
+    "date": "2026-11-16",
+    "seller_name": "GANGA MARKETING",
+    "seller_gstin": "08HBPCW0689K1Z8",
+    "buyer_name": "Gokhale General Store",
+    "buyer_gstin": "27CPKPW6226Q2ZS",
+    "place_of_supply": "27",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Biscuits",
+        "hsn": "1905",
+        "qty": 49,
+        "uqc": null,
+        "unit_price": 20.93,
+        "taxable_value": 1025.57,
+        "rate_printed": "5",
+        "tax_printed": null
+      },
+      {
+        "description": "Fresh milk",
+        "hsn": "0401",
+        "qty": 19,
+        "uqc": null,
+        "unit_price": 52.16,
+        "taxable_value": 991.04,
+        "rate_printed": "0",
+        "tax_printed": null
+      },
+      {
+        "description": "Tea",
+        "hsn": "0902",
+        "qty": 3,
+        "uqc": null,
+        "unit_price": 337.95,
+        "taxable_value": 1013.85,
+        "rate_printed": "5",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 3030.46,
+      "igst": 101.97,
+      "cgst": null,
+      "sgst": null,
+      "total": 3132.43
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

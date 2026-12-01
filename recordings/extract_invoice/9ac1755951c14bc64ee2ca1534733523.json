@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "SM/5457",
+    "date": "2026-11-03",
+    "seller_name": "Shanker Marketing",
+    "seller_gstin": "29WVNCU2498C3Z0",
+    "buyer_name": "Amble General Store",
+    "buyer_gstin": "29AAJPH0755J2ZH",
+    "place_of_supply": "29",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Hair oil and shampoo",
+        "hsn": "3305",
+        "qty": 14,
+        "uqc": "BTL",
+        "unit_price": 164.31,
+        "taxable_value": 2300.34,
+        "rate_printed": "5",
+        "tax_printed": 115.02
+      },
+      {
+        "description": "Tea",
+        "hsn": "0902",
+        "qty": 6,
+        "uqc": "KGS",
+        "unit_price": 385.32,
+        "taxable_value": 2311.92,
+        "rate_printed": "5",
+        "tax_printed": 115.6
+      },
+      {
+        "description": "Namkeen and bhujia",
+        "hsn": "2106",
+        "qty": 54,
+        "uqc": "PAC",
+        "unit_price": 43.5,
+        "taxable_value": 2349.0,
+        "rate_printed": "5",
+        "tax_printed": 117.46
+      }
+    ],
+    "totals": {
+      "taxable": 6961.26,
+      "igst": null,
+      "cgst": 174.04,
+      "sgst": 174.04,
+      "total": 7309.34
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "NF/6454",
+    "date": "2026-11-12",
+    "seller_name": "NETLINK FIBRE PVT LTD",
+    "seller_gstin": "07WBICA1553J1Z1",
+    "buyer_name": "CottonBox Apparel",
+    "buyer_gstin": "07UEUFU9749D2ZL",
+    "place_of_supply": "07",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Broadband Nov 2026 9984",
+        "hsn": null,
+        "qty": 1,
+        "uqc": null,
+        "unit_price": 2050.0,
+        "taxable_value": 2050.0,
+        "rate_printed": "18",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 2050.0,
+      "igst": null,
+      "cgst": 184.5,
+      "sgst": 184.5,
+      "total": 2419.0
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

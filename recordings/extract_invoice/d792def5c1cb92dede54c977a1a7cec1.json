@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "UP/8231",
+    "date": "2026-11-04",
+    "seller_name": "UNNATI PVT LTD",
+    "seller_gstin": "24UFNCD3834F1ZW",
+    "buyer_name": "KurtaCraft Apparel",
+    "buyer_gstin": "24SPPFX9707N3ZU",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "T-shirts",
+        "hsn": "6109",
+        "qty": 15,
+        "uqc": null,
+        "unit_price": 173.26,
+        "taxable_value": 2598.9,
+        "rate_printed": "5",
+        "tax_printed": null
+      },
+      {
+        "description": "Men's trousers",
+        "hsn": "6203",
+        "qty": 3,
+        "uqc": null,
+        "unit_price": 766.8,
+        "taxable_value": 2300.4,
+        "rate_printed": "5",
+        "tax_printed": null
+      },
+      {
+        "description": "Hair oil and shampoo",
+        "hsn": "3305",
+        "qty": 33,
+        "uqc": null,
+        "unit_price": 77.21,
+        "taxable_value": 2547.93,
+        "rate_printed": "5",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 7447.23,
+      "igst": null,
+      "cgst": 186.18,
+      "sgst": 186.18,
+      "total": 7819.59
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

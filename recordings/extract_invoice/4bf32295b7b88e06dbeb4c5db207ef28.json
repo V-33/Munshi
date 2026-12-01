@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "MM/1061",
+    "date": "2026-11-03",
+    "seller_name": "Mitali Marketing",
+    "seller_gstin": "36IVECZ5314L2ZK",
+    "buyer_name": "Mangal Electronics",
+    "buyer_gstin": "36NPAFJ0151R2Z0",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Air conditioners",
+        "hsn": "8415",
+        "qty": 8,
+        "uqc": "NOS",
+        "unit_price": 28583.1,
+        "taxable_value": 228664.8,
+        "rate_printed": "18",
+        "tax_printed": 41159.66
+      }
+    ],
+    "totals": {
+      "taxable": 228664.8,
+      "igst": null,
+      "cgst": 20579.83,
+      "sgst": 20579.83,
+      "total": 269824.46
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

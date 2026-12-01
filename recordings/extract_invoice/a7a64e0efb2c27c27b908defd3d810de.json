@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "RP/911",
+    "date": "2026-11-10",
+    "seller_name": "Raval Pvt Ltd",
+    "seller_gstin": "24XLACX2170W1ZF",
+    "buyer_name": "Wable General Store",
+    "buyer_gstin": "24JPWPW8882K3Z8",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Wheat flour (atta)",
+        "hsn": "1101",
+        "qty": 30,
+        "uqc": "KGS",
+        "unit_price": 32.82,
+        "taxable_value": 984.6,
+        "rate_printed": "5",
+        "tax_printed": 49.24
+      },
+      {
+        "description": "Toothpaste",
+        "hsn": "3306",
+        "qty": 16,
+        "uqc": "NOS",
+        "unit_price": 61.78,
+        "taxable_value": 988.48,
+        "rate_printed": "5",
+        "tax_printed": 49.42
+      }
+    ],
+    "totals": {
+      "taxable": 1973.08,
+      "igst": null,
+      "cgst": 49.33,
+      "sgst": 49.33,
+      "total": 2071.74
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

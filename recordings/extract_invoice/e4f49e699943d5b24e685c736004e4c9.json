@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "CA/4063",
+    "date": "2026-11-26",
+    "seller_name": "Chadha Agencies",
+    "seller_gstin": "24ZQPCD0467K1ZS",
+    "buyer_name": "KurtaCraft Apparel",
+    "buyer_gstin": "24SPPFX9707N3ZU",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Plastic packaging (boxes",
+        "hsn": "3923",
+        "qty": 670,
+        "uqc": "NOS",
+        "unit_price": 7.36,
+        "taxable_value": 4931.2,
+        "rate_printed": "18",
+        "tax_printed": 887.62
+      }
+    ],
+    "totals": {
+      "taxable": 4931.2,
+      "igst": null,
+      "cgst": 443.81,
+      "sgst": 443.81,
+      "total": 5818.82
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

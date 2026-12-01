@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "credit_note",
+    "number": "CN/2627/0002",
+    "date": "2026-11-24",
+    "seller_name": "Dar Electronics",
+    "seller_gstin": "29QKRFM3371F2ZV",
+    "buyer_name": "Yashawini Enterprises",
+    "buyer_gstin": "07CXUCS5422T3ZW",
+    "place_of_supply": "07",
+    "original_number": "INV/2627/0102",
+    "lines": [
+      {
+        "description": "Television sets (return)",
+        "hsn": "8528",
+        "qty": 1,
+        "uqc": "NOS",
+        "unit_price": 31780.0,
+        "taxable_value": 31780.0,
+        "rate_printed": "18",
+        "tax_printed": 5720.4
+      }
+    ],
+    "totals": {
+      "taxable": 31780.0,
+      "igst": 5720.4,
+      "cgst": null,
+      "sgst": null,
+      "total": 37500.4
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 1.0
+  }
+}

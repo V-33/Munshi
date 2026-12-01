@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "SB/8620",
+    "date": "2026-11-21",
+    "seller_name": "Skyline Broadband Pvt Ltd",
+    "seller_gstin": "29MLHCW2852B2ZB",
+    "buyer_name": "Dar Electronics",
+    "buyer_gstin": "29QKRFM3371F2ZV",
+    "place_of_supply": "29",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Broadband Nov 2026",
+        "hsn": "9984",
+        "qty": 1,
+        "uqc": "OTH",
+        "unit_price": 2230.0,
+        "taxable_value": 2230.0,
+        "rate_printed": "18",
+        "tax_printed": 401.4
+      }
+    ],
+    "totals": {
+      "taxable": 2230.0,
+      "igst": null,
+      "cgst": 200.7,
+      "sgst": 200.7,
+      "total": 2631.4
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

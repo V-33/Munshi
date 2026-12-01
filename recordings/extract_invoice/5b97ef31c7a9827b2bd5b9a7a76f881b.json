@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "INV/2627/0105",
+    "date": "2026-11-21",
+    "seller_name": "Buch Tech Solutions",
+    "seller_gstin": "29VBQFR4476Y3ZT",
+    "buyer_name": "Bhandari Industries",
+    "buyer_gstin": "09IHXCQ5267R3ZB",
+    "place_of_supply": "09",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Maintenance and repair servi",
+        "hsn": "9987",
+        "qty": 1,
+        "uqc": "OTH",
+        "unit_price": null,
+        "taxable_value": 4660.0,
+        "rate_printed": "18",
+        "tax_printed": 838.8
+      }
+    ],
+    "totals": {
+      "taxable": 4660.0,
+      "igst": 838.8,
+      "cgst": null,
+      "sgst": null,
+      "total": 5498.8
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "PP/6512",
+    "date": "2026-11-01",
+    "seller_name": "Parmar Pvt Ltd",
+    "seller_gstin": "09HGKCN7287T2ZJ",
+    "buyer_name": "Mangal Electronics",
+    "buyer_gstin": "36NPAFJ0151R2Z0",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Mobile phones",
+        "hsn": "8517",
+        "qty": 4,
+        "uqc": "NOS",
+        "unit_price": 8775.0,
+        "taxable_value": 35100.0,
+        "rate_printed": "18",
+        "tax_printed": 6318.0
+      },
+      {
+        "description": "Laptops and computers",
+        "hsn": "8471",
+        "qty": 1,
+        "uqc": "NOS",
+        "unit_price": 33190.5,
+        "taxable_value": 33190.5,
+        "rate_printed": "18",
+        "tax_printed": 5974.29
+      },
+      {
+        "description": "Printers",
+        "hsn": "8443",
+        "qty": 3,
+        "uqc": "NOS",
+        "unit_price": 10938.1,
+        "taxable_value": 32814.3,
+        "rate_printed": "18",
+        "tax_printed": 5906.57
+      }
+    ],
+    "totals": {
+      "taxable": 101104.8,
+      "igst": 18198.86,
+      "cgst": null,
+      "sgst": null,
+      "total": 119303.66
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "GS/4404",
+    "date": "2026-11-07",
+    "seller_name": "Ganga Suppliers",
+    "seller_gstin": "07YXIPU4899J1ZS",
+    "buyer_name": "CottonBox Apparel",
+    "buyer_gstin": "07UEUFU9749D2ZL",
+    "place_of_supply": "07",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Shop rent Nov 2026",
+        "hsn": "997212",
+        "qty": 1,
+        "uqc": "OTH",
+        "unit_price": 41930.0,
+        "taxable_value": 41930.0,
+        "rate_printed": "18",
+        "tax_printed": 7547.4
+      }
+    ],
+    "totals": {
+      "taxable": 41930.0,
+      "igst": null,
+      "cgst": 3773.7,
+      "sgst": 3773.7,
+      "total": 49477.4
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

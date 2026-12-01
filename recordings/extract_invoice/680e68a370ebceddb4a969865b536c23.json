@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "SB/8553",
+    "date": "2026-11-12",
+    "seller_name": "Skyline Broadband Pvt Ltd",
+    "seller_gstin": "29RGMCK1235L2ZC",
+    "buyer_name": "Buch Tech Solutions",
+    "buyer_gstin": "29VBQFR4476Y3ZT",
+    "place_of_supply": "29",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Broadband Nov 2026",
+        "hsn": "9984",
+        "qty": 1,
+        "uqc": "OTH",
+        "unit_price": 2420.0,
+        "taxable_value": 2420.0,
+        "rate_printed": "18",
+        "tax_printed": 435.6
+      }
+    ],
+    "totals": {
+      "taxable": 2420.0,
+      "igst": null,
+      "cgst": 217.8,
+      "sgst": 217.8,
+      "total": 2855.6
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

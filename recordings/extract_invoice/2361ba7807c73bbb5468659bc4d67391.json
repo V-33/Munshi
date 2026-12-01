@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "AI/509",
+    "date": "2026-11-12",
+    "seller_name": "ANNAPURNA INDUSTRIES",
+    "seller_gstin": "24IENCP1021Q3ZQ",
+    "buyer_name": "Wable General Store",
+    "buyer_gstin": "24JPWPW8882K3Z8",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Rice",
+        "hsn": "1006",
+        "qty": 23,
+        "uqc": null,
+        "unit_price": 49.46,
+        "taxable_value": 1137.58,
+        "rate_printed": "5",
+        "tax_printed": null
+      },
+      {
+        "description": "Toothpaste",
+        "hsn": "3306",
+        "qty": 19,
+        "uqc": null,
+        "unit_price": 59.99,
+        "taxable_value": 1139.81,
+        "rate_printed": "5",
+        "tax_printed": null
+      },
+      {
+        "description": "Namkeen and bhujia",
+        "hsn": "2106",
+        "qty": 69,
+        "uqc": null,
+        "unit_price": 16.64,
+        "taxable_value": 1148.16,
+        "rate_printed": "5",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 3425.55,
+      "igst": null,
+      "cgst": 85.64,
+      "sgst": 85.64,
+      "total": 3596.83
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

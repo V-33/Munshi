@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "BI/7041",
+    "date": "2026-11-13",
+    "seller_name": "Batta Industries",
+    "seller_gstin": "29DNYCR6370V1ZV",
+    "buyer_name": "Amble General Store",
+    "buyer_gstin": "29AAJPH0755J2ZH",
+    "place_of_supply": "29",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Plastic packaging (boxes",
+        "hsn": "3923",
+        "qty": 210,
+        "uqc": "NOS",
+        "unit_price": 4.77,
+        "taxable_value": 1001.7,
+        "rate_printed": "18",
+        "tax_printed": 180.3
+      }
+    ],
+    "totals": {
+      "taxable": 1001.7,
+      "igst": null,
+      "cgst": 90.15,
+      "sgst": 90.15,
+      "total": 1182.0
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

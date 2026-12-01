@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "MD/902",
+    "date": "2026-11-14",
+    "seller_name": "Matthew Distributors",
+    "seller_gstin": "24HNMPN4262A2Z1",
+    "buyer_name": "Wable General Store",
+    "buyer_gstin": "24JPWPW8882K3Z8",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Shop rent Nov 2026",
+        "hsn": "997212",
+        "qty": 1,
+        "uqc": "OTH",
+        "unit_price": 24380.0,
+        "taxable_value": 24380.0,
+        "rate_printed": "18",
+        "tax_printed": 4388.4
+      }
+    ],
+    "totals": {
+      "taxable": 24380.0,
+      "igst": null,
+      "cgst": 2194.2,
+      "sgst": 2194.2,
+      "total": 28768.4
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

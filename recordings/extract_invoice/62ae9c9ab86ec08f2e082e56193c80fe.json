@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "MM/9626",
+    "date": "2026-11-09",
+    "seller_name": "Mugdha Marketing",
+    "seller_gstin": "27EOBCY6425H1Z9",
+    "buyer_name": "ThreadCraft Apparel",
+    "buyer_gstin": "33FSGFU7277U3ZV",
+    "place_of_supply": "33",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "T-shirts",
+        "hsn": "6109",
+        "qty": 8,
+        "uqc": "PCS",
+        "unit_price": 413.28,
+        "taxable_value": 3306.24,
+        "rate_printed": "5",
+        "tax_printed": 165.31
+      },
+      {
+        "description": "Men's trousers",
+        "hsn": "6203",
+        "qty": 6,
+        "uqc": "PCS",
+        "unit_price": 544.27,
+        "taxable_value": 3265.62,
+        "rate_printed": "5",
+        "tax_printed": 163.28
+      },
+      {
+        "description": "Toilet soap",
+        "hsn": "3401",
+        "qty": 149,
+        "uqc": "NOS",
+        "unit_price": 24.01,
+        "taxable_value": 3577.49,
+        "rate_printed": "5",
+        "tax_printed": 178.87
+      }
+    ],
+    "totals": {
+      "taxable": 10149.35,
+      "igst": 507.46,
+      "cgst": null,
+      "sgst": null,
+      "total": 10656.81
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

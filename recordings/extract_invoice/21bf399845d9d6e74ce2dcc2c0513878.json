@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "AI/7109",
+    "date": "2026-11-21",
+    "seller_name": "ANNAPURNA INDUSTRIES",
+    "seller_gstin": "24IENCP1021Q3ZQ",
+    "buyer_name": "Wable General Store",
+    "buyer_gstin": "24JPWPW8882K3Z8",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Fresh milk",
+        "hsn": "0401",
+        "qty": 31,
+        "uqc": null,
+        "unit_price": 49.95,
+        "taxable_value": 1548.45,
+        "rate_printed": "0",
+        "tax_printed": null
+      },
+      {
+        "description": "Aerated drinks with added su",
+        "hsn": "2202",
+        "qty": 43,
+        "uqc": null,
+        "unit_price": 35.61,
+        "taxable_value": 1531.23,
+        "rate_printed": "40",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 3079.68,
+      "igst": null,
+      "cgst": 306.25,
+      "sgst": 306.25,
+      "total": 3692.18
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

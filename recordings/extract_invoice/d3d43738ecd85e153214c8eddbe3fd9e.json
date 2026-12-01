@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "data": {
+    "title": "invoice",
+    "number": "KW/4540",
+    "date": "2026-11-14",
+    "seller_name": "Kulkarni Wholesale",
+    "seller_gstin": "07SAOCC1914H3Z5",
+    "buyer_name": "CottonBox Apparel",
+    "buyer_gstin": "07UEUFU9749D2ZL",
+    "place_of_supply": "07",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "T-shirts",
+        "hsn": "6109",
+        "qty": 22.0,
+        "uqc": "PCS",
+        "unit_price": 214.15,
+        "taxable_value": 4711.3,
+        "rate_printed": "5%",
+        "tax_printed": 235.56
+      },
+      {
+        "description": "Toilet soap",
+        "hsn": "3401",
+        "qty": 204.0,
+        "uqc": "NOS",
+        "unit_price": 23.5,
+        "taxable_value": 4794.0,
+        "rate_printed": "5%",
+        "tax_printed": 239.7
+      }
+    ],
+    "totals": {
+      "taxable": 9505.3,
+      "igst": null,
+      "cgst": 237.63,
+      "sgst": 237.63,
+      "total": 9980.56
+    },
+    "notes": null,
+    "confidence": 0.95
+  }
+}

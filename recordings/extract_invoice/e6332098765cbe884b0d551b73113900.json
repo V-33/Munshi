@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "GP/3479",
+    "date": "2026-11-24",
+    "seller_name": "Ganesh Pvt Ltd",
+    "seller_gstin": "32SGMCI8376G1ZE",
+    "buyer_name": "Ray Electronics",
+    "buyer_gstin": "07GWOFI7216G3ZR",
+    "place_of_supply": "07",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Laptops and computers",
+        "hsn": "8471",
+        "qty": 1,
+        "uqc": "NOS",
+        "unit_price": 53800.2,
+        "taxable_value": 53800.2,
+        "rate_printed": "18",
+        "tax_printed": 9684.04
+      },
+      {
+        "description": "Television sets",
+        "hsn": "8528",
+        "qty": 2,
+        "uqc": "NOS",
+        "unit_price": 24437.6,
+        "taxable_value": 48875.2,
+        "rate_printed": "18",
+        "tax_printed": 8797.54
+      },
+      {
+        "description": "Air conditioners",
+        "hsn": "8415",
+        "qty": 2,
+        "uqc": "NOS",
+        "unit_price": 27765.6,
+        "taxable_value": 55531.2,
+        "rate_printed": "18",
+        "tax_printed": 9995.62
+      }
+    ],
+    "totals": {
+      "taxable": 158206.6,
+      "igst": 28477.2,
+      "cgst": null,
+      "sgst": null,
+      "total": 186683.8
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

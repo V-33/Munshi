@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "SB/2696",
+    "date": "2026-11-22",
+    "seller_name": "Skyline Broadband Pvt Ltd",
+    "seller_gstin": "36ANJCC2076M1ZK",
+    "buyer_name": "Mangal Electronics",
+    "buyer_gstin": "36NPAFJ0151R2Z0",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Broadband Nov 2026",
+        "hsn": "9984",
+        "qty": 1,
+        "uqc": "OTH",
+        "unit_price": 1160.0,
+        "taxable_value": 1160.0,
+        "rate_printed": "18",
+        "tax_printed": 208.8
+      }
+    ],
+    "totals": {
+      "taxable": 1160.0,
+      "igst": null,
+      "cgst": 104.4,
+      "sgst": 104.4,
+      "total": 1368.8
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

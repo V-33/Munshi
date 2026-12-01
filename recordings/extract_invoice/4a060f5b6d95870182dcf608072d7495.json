@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "PE/277",
+    "date": "2026-11-25",
+    "seller_name": "Pratyush Enterprises",
+    "seller_gstin": "27ENACB0988A3Z3",
+    "buyer_name": "Gokhale General Store",
+    "buyer_gstin": "27CPKPW6226Q2ZS",
+    "place_of_supply": "27",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Biscuits",
+        "hsn": "1905",
+        "qty": 52,
+        "uqc": "PAC",
+        "unit_price": 16.43,
+        "taxable_value": 854.36,
+        "rate_printed": "5",
+        "tax_printed": 42.72
+      },
+      {
+        "description": "Wheat flour (atta)",
+        "hsn": "1101",
+        "qty": 23,
+        "uqc": "KGS",
+        "unit_price": 37.27,
+        "taxable_value": 857.21,
+        "rate_printed": "5",
+        "tax_printed": 42.86
+      }
+    ],
+    "totals": {
+      "taxable": 1711.57,
+      "igst": null,
+      "cgst": 42.79,
+      "sgst": 42.79,
+      "total": 1797.15
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

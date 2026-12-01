@@ -1,4 +1,4 @@
-# Munshi eval results (replay mode)
+# Munshi eval results (off mode)
 
 | Metric | Value |
 |---|---|
@@ -14,7 +14,7 @@
 | Photos keyed in by a human per case | 3.45 |
 | Bank matching precision / recall | 100.0% / 100.0% |
 | Extraction field accuracy | date 100.0%, gstin 100.0%, hsn 100.0%, line_count 100.0%, number 100.0%, taxable_value 100.0% |
-| Seconds per case | 0.24 |
+| Seconds per case | 0.25 |
 | Model calls served | none (offline) |
 
 | Case | Exact | Verified | Touches | Missed escalations | Diff (first) |

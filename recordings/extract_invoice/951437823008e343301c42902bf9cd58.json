@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "INV/2627/0102",
+    "date": "2026-11-01",
+    "seller_name": "ThreadLane Apparel",
+    "seller_gstin": "36WNGFT8303E2ZW",
+    "buyer_name": "Balaji Pvt Ltd",
+    "buyer_gstin": "08HNUCQ9982J2Z7",
+    "place_of_supply": "08",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Toilet soap",
+        "hsn": "3401",
+        "qty": 9,
+        "uqc": "NOS",
+        "unit_price": 41.11,
+        "taxable_value": 369.99,
+        "rate_printed": "5",
+        "tax_printed": 18.5
+      },
+      {
+        "description": "T-shirts",
+        "hsn": "6109",
+        "qty": 5,
+        "uqc": "PCS",
+        "unit_price": 441.4,
+        "taxable_value": 2207.0,
+        "rate_printed": "5",
+        "tax_printed": 110.35
+      }
+    ],
+    "totals": {
+      "taxable": 2576.99,
+      "igst": 128.85,
+      "cgst": null,
+      "sgst": null,
+      "total": 2705.84
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

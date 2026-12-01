@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "data": {
+    "title": "invoice",
+    "number": "KT/3924",
+    "date": "2026-11-16",
+    "seller_name": "KAI TRADERS",
+    "seller_gstin": "32POVCB5942K3ZX",
+    "buyer_name": "Dar Electronics",
+    "buyer_gstin": "29QKRFM3371F2ZV",
+    "place_of_supply": "29",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Printers",
+        "hsn": "8443",
+        "qty": 11,
+        "uqc": "OTH",
+        "unit_price": 11213.3,
+        "taxable_value": 123346.3,
+        "rate_printed": "18",
+        "tax_printed": null
+      },
+      {
+        "description": "Computer parts and accessor",
+        "hsn": "8473",
+        "qty": 50,
+        "uqc": "OTH",
+        "unit_price": 2511.6,
+        "taxable_value": 125580.0,
+        "rate_printed": "18",
+        "tax_printed": null
+      },
+      {
+        "description": "Mobile phones",
+        "hsn": "8517",
+        "qty": 10,
+        "uqc": "OTH",
+        "unit_price": 12447.0,
+        "taxable_value": 124470.0,
+        "rate_printed": "18",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 373396.3,
+      "igst": 67211.33,
+      "cgst": null,
+      "sgst": null,
+      "total": 440607.63
+    },
+    "notes": null,
+    "confidence": 0.95
+  }
+}

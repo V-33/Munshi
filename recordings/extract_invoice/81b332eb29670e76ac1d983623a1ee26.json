@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "data": {
+    "title": "invoice",
+    "number": "S&/6340",
+    "date": "2026-11-14",
+    "seller_name": "SAI & SONS",
+    "seller_gstin": "27CCBCJ8492A3ZC",
+    "buyer_name": "Amble General Store",
+    "buyer_gstin": "29AAJPH0755J2ZH",
+    "place_of_supply": "29",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Potatoes",
+        "hsn": "0701",
+        "qty": 88,
+        "uqc": "OTH",
+        "unit_price": 20.71,
+        "taxable_value": 1822.48,
+        "rate_printed": "0",
+        "tax_printed": null
+      },
+      {
+        "description": "Biscuits",
+        "hsn": "1905",
+        "qty": 128,
+        "uqc": "OTH",
+        "unit_price": 14.31,
+        "taxable_value": 1831.68,
+        "rate_printed": "5",
+        "tax_printed": null
+      },
+      {
+        "description": "Rice",
+        "hsn": "1006",
+        "qty": 22,
+        "uqc": "OTH",
+        "unit_price": 79.83,
+        "taxable_value": 1756.26,
+        "rate_printed": "5",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 5410.42,
+      "igst": 179.39,
+      "cgst": null,
+      "sgst": null,
+      "total": 5589.81
+    },
+    "notes": null,
+    "confidence": 0.95
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "TC/4784",
+    "date": "2026-11-04",
+    "seller_name": "TARA CATERERS",
+    "seller_gstin": "36CXOCJ7711Z1ZW",
+    "buyer_name": "Mangal Electronics",
+    "buyer_gstin": "36NPAFJ0151R2Z0",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Staff lunch",
+        "hsn": "996331",
+        "qty": 1,
+        "uqc": null,
+        "unit_price": 741.81,
+        "taxable_value": 741.81,
+        "rate_printed": "5",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 741.81,
+      "igst": null,
+      "cgst": 18.55,
+      "sgst": 18.55,
+      "total": 778.91
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

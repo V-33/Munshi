@@ -159,10 +159,28 @@ class Case:
                 elif ans == "discard":
                     rec["status"] = "discarded"
 
+    def _repair_gstin_from_2b(self, rec):
+        """A model can misread one or two characters of a GSTIN. If GSTR-2B (filed by the supplier, so
+        authoritative) has exactly one document with this number whose GSTIN is within two characters of what we
+        read, use the 2B GSTIN and record why. Anything less certain is left for the usual checks."""
+        from rapidfuzz.distance import Levenshtein
+
+        d = rec["doc"]
+        read = (d.seller_gstin or "").upper()
+        if not read or (read, d.number.strip().upper()) in self.gstr2b:
+            return
+        cands = [ctin for (ctin, num) in self.gstr2b if num == d.number.strip().upper()
+                 and Levenshtein.distance(ctin, read) <= 2]
+        if len(cands) == 1 and not d.method.startswith("parser"):
+            rec["flags"].append(f"GSTIN read as {read}; corrected to {cands[0]} from GSTR-2B (same invoice number)")
+            d.seller_gstin = cands[0]
+
     def _check_doc(self, rec):
         """Per-document checks: rates from the table, printed tax, GSTINs, instructions, near-duplicates."""
         d, biz = rec["doc"], self.business
         ref = d.file
+        if rec["direction"] == "purchase":
+            self._repair_gstin_from_2b(rec)
         party_gstin = d.buyer_gstin if rec["direction"] == "sales" else d.seller_gstin
         pos = d.place_of_supply or (biz["state_code"] if rec["direction"] == "purchase" else None)
         supplier_state = biz["state_code"] if rec["direction"] == "sales" else (party_gstin or "")[:2] or pos
@@ -261,7 +279,8 @@ class Case:
                 continue
             acct, conf, why = categorise.categorise_bank_line(t)
             t.category, t.match_note = acct, why
-            if t.withdrawal > PAYMENT_ESCALATE_ABOVE and acct in ("Unidentified", "Purchases - no invoice", "Sundry expenses"):
+            # A model guess is not enough for a large payment with no invoice; only a clear rule (bank charges, ATM) is.
+            if t.withdrawal > PAYMENT_ESCALATE_ABOVE and not why.startswith("rule:"):
                 raised.add(f"payment_without_invoice:{t.ref}")
                 if docs_pending:
                     t.category = "Suspense"

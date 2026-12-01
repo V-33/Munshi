@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "BI/3438",
+    "date": "2026-11-04",
+    "seller_name": "Batta Industries",
+    "seller_gstin": "29DNYCR6370V1ZV",
+    "buyer_name": "Amble General Store",
+    "buyer_gstin": "29AAJPH0755J2ZH",
+    "place_of_supply": "29",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Sugar",
+        "hsn": "1701",
+        "qty": 68,
+        "uqc": "KGS",
+        "unit_price": 41.39,
+        "taxable_value": 2814.52,
+        "rate_printed": "5",
+        "tax_printed": 140.72
+      },
+      {
+        "description": "Rice",
+        "hsn": "1006",
+        "qty": 37,
+        "uqc": "KGS",
+        "unit_price": 76.82,
+        "taxable_value": 2842.34,
+        "rate_printed": "5",
+        "tax_printed": 142.12
+      }
+    ],
+    "totals": {
+      "taxable": 5656.86,
+      "igst": null,
+      "cgst": 141.42,
+      "sgst": 141.42,
+      "total": 5939.7
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

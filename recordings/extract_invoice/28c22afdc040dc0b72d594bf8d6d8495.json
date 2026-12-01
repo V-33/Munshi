@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "KP/6798",
+    "date": "2026-11-14",
+    "seller_name": "Kaveri Pvt Ltd",
+    "seller_gstin": "27XERPM2594W3ZD",
+    "buyer_name": "Gokhale General Store",
+    "buyer_gstin": "27CPKPW6226Q2ZS",
+    "place_of_supply": "27",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Shop rent Nov 2026",
+        "hsn": "997212",
+        "qty": 1,
+        "uqc": "OTH",
+        "unit_price": 31510.0,
+        "taxable_value": 31510.0,
+        "rate_printed": "18",
+        "tax_printed": 5671.8
+      }
+    ],
+    "totals": {
+      "taxable": 31510.0,
+      "igst": null,
+      "cgst": 2835.9,
+      "sgst": 2835.9,
+      "total": 37181.8
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

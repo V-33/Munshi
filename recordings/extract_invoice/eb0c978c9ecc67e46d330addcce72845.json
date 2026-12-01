@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "AE/1338",
+    "date": "2026-11-15",
+    "seller_name": "Annapurna Enterprises",
+    "seller_gstin": "09YOPCO8882D1ZA",
+    "buyer_name": "Edwin Electronics",
+    "buyer_gstin": "27MEZFB3405A3Z1",
+    "place_of_supply": "27",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Computer parts and accessori",
+        "hsn": "8473",
+        "qty": 47,
+        "uqc": "NOS",
+        "unit_price": 2358.0,
+        "taxable_value": 110826.0,
+        "rate_printed": "18",
+        "tax_printed": 19948.68
+      },
+      {
+        "description": "Laptops and computers",
+        "hsn": "8471",
+        "qty": 2,
+        "uqc": "NOS",
+        "unit_price": 42003.6,
+        "taxable_value": 84007.2,
+        "rate_printed": "18",
+        "tax_printed": 15121.3
+      },
+      {
+        "description": "Air conditioners",
+        "hsn": "8415",
+        "qty": 3,
+        "uqc": "NOS",
+        "unit_price": 28075.5,
+        "taxable_value": 84226.5,
+        "rate_printed": "18",
+        "tax_printed": 15160.77
+      }
+    ],
+    "totals": {
+      "taxable": 279059.7,
+      "igst": 50230.75,
+      "cgst": null,
+      "sgst": null,
+      "total": 329290.45
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

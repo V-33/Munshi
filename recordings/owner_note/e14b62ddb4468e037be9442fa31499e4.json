@@ -1,0 +1,8 @@
+{
+  "task": "owner_note",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "note": "## Dar Electronics: GST for 2026\u201111\n\nHi there! Here\u2019s a quick, friendly summary of your GST situation for this month.\n\n**You owe Rs 221,920.55 in GST** (IGST\u202f92,225.47, CGST\u202f64,847.54, SGST\u202f64,847.54).\n\nYou\u2019ve already used the following input tax credits:\n- IGST\u202f67,211.33\n- CGST\u202f91,518.01\n- SGST\u202f91,518.01\n\nThere\u2019s still Rs 44,012.46 of credit waiting for your suppliers to file their returns, so it can\u2019t be claimed yet.\n\n### Decisions made this month\n- Munshi could not read invoices/purchase_05.jpg with enough confidence. Please key in the invoice fields. **Enter the fields**\n- Munshi could not read invoices/purchase_09.jpg with enough confidence. Please key in the invoice fields. **Enter the fields**\n- Munshi could not read invoices/purchase_10.jpg with enough confidence. Please key in the invoice fields. **Enter the fields**\n- The GSTIN 29KZMCB3698B1ZD on invoices/purchase_01.pdf (Forum Marketing) is not valid (check digit should be O). Input tax credit cannot be claimed on it. **Book it without claiming GST credit**\n- Rs 11218.00 paid on 2026-11-18 ('UPI DR OM MAKETING') has no invoice. What was it? **Business purchase, no GST credit**\n\nThe GSTR\u20111 and GSTR\u20113B files are ready to upload. Please review them before filing; Munshi prepares the returns and a human signs off, but it does not file on your behalf.\n"
+  }
+}

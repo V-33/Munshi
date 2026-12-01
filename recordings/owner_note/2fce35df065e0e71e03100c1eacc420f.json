@@ -1,0 +1,8 @@
+{
+  "task": "owner_note",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "note": "## Amble General Store: GST for 2026-11\n\n**You owe Rs 0.00 in GST this month** (IGST 0.00, CGST 0.00, SGST 0.00).  \nInput tax credit used: IGST 1,076.07, CGST 4,281.74, SGST 4,281.74.  \nRs 4,095.39 of unused credit will carry forward to next month.\n\n### Decisions we need you to confirm\n- Munshi could not read `invoices/purchase_08.jpg` with enough confidence. Please key in the invoice fields. **Enter the fields**\n- Munshi could not read `invoices/purchase_12.jpg` with enough confidence. Please key in the invoice fields. **Enter the fields**\n- `invoices/IMG_wa_13_copy.pdf` is exactly the same as `invoices/purchase_13.pdf`. Discard the copy? **Discard the copy**\n\nThe GSTR\u20111 and GSTR\u20113B files are ready for you to review and upload. Munshi will prepare the returns, and a human will sign them off \u2013 we won\u2019t file them for you automatically."
+  }
+}

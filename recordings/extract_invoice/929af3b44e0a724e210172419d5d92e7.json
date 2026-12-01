@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "ZT/9351",
+    "date": "2026-11-25",
+    "seller_name": "Zarna Traders",
+    "seller_gstin": "36RLNPQ1837P3ZR",
+    "buyer_name": "Mangal Electronics",
+    "buyer_gstin": "36NPAFJ0151R2Z0",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Shop rent Nov 2026",
+        "hsn": "997212",
+        "qty": 1,
+        "uqc": "OTH",
+        "unit_price": null,
+        "taxable_value": 22610.0,
+        "rate_printed": "18",
+        "tax_printed": 4069.8
+      }
+    ],
+    "totals": {
+      "taxable": 22610.0,
+      "igst": null,
+      "cgst": 2034.9,
+      "sgst": 2034.9,
+      "total": 26679.8
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

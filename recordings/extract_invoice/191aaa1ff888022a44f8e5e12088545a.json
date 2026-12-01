@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "SA/9780",
+    "date": "2026-11-16",
+    "seller_name": "Sai Agencies",
+    "seller_gstin": "24YDNCI3128M3ZF",
+    "buyer_name": "Bandi Tech Solutions",
+    "buyer_gstin": "24CDEFC4916P3ZY",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Laptops and computers",
+        "hsn": "8471",
+        "qty": 2,
+        "uqc": "NOS",
+        "unit_price": 40167.9,
+        "taxable_value": 80335.8,
+        "rate_printed": "18",
+        "tax_printed": 14460.44
+      },
+      {
+        "description": "Computer parts and accessori",
+        "hsn": "8473",
+        "qty": 2,
+        "uqc": "NOS",
+        "unit_price": 1859.2,
+        "taxable_value": 3718.4,
+        "rate_printed": "18",
+        "tax_printed": 669.32
+      }
+    ],
+    "totals": {
+      "taxable": 84054.2,
+      "igst": null,
+      "cgst": 7564.88,
+      "sgst": 7564.88,
+      "total": 99183.96
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

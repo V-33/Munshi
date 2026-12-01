@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "INV/2627/0102",
+    "date": "2026-11-07",
+    "seller_name": "Ray Electronics",
+    "seller_gstin": "07GWOFI7216G3ZR",
+    "buyer_name": "Om Pvt Ltd",
+    "buyer_gstin": "36BFTCX5306I1ZI",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Maintenance and repair servi",
+        "hsn": "9987",
+        "qty": 1,
+        "uqc": "OTH",
+        "unit_price": null,
+        "taxable_value": 5200.0,
+        "rate_printed": "18",
+        "tax_printed": 936.0
+      }
+    ],
+    "totals": {
+      "taxable": 5200.0,
+      "igst": 936.0,
+      "cgst": null,
+      "sgst": null,
+      "total": 6136.0
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

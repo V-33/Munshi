@@ -1,0 +1,10 @@
+{
+  "task": "categorise_bank_txn",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "account": "Purchases - no invoice",
+    "confidence": 0.82,
+    "reason": "Payment to a caterer (Natarajan) suggests a purchase of catering services, and no invoice is available."
+  }
+}

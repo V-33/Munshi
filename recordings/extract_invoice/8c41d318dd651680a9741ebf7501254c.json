@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "INV/2627/0103",
+    "date": "2026-11-01",
+    "seller_name": "Buch Tech Solutions",
+    "seller_gstin": "29VBQFR4476Y3ZT",
+    "buyer_name": "Falguni Enterprises",
+    "buyer_gstin": "29KMNCT5004N2ZT",
+    "place_of_supply": "29",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Maintenance and repair servi",
+        "hsn": "9987",
+        "qty": 1,
+        "uqc": "OTH",
+        "unit_price": 1280.0,
+        "taxable_value": 1280.0,
+        "rate_printed": "18",
+        "tax_printed": 230.4
+      }
+    ],
+    "totals": {
+      "taxable": 1280.0,
+      "igst": null,
+      "cgst": 115.2,
+      "sgst": 115.2,
+      "total": 1510.4
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

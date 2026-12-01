@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "RI/6964",
+    "date": "2026-11-07",
+    "seller_name": "ROUT INDUSTRIES",
+    "seller_gstin": "36IQFCY7110E3ZA",
+    "buyer_name": "Mangal Electronics",
+    "buyer_gstin": "36NPAFJ0151R2Z0",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Laptops and computers",
+        "hsn": "8471",
+        "qty": 1,
+        "uqc": null,
+        "unit_price": 41327.0,
+        "taxable_value": 41327.0,
+        "rate_printed": "18",
+        "tax_printed": null
+      },
+      {
+        "description": "Computer parts and accessori",
+        "hsn": "8473",
+        "qty": 37,
+        "uqc": null,
+        "unit_price": 1940.1,
+        "taxable_value": 71783.7,
+        "rate_printed": "18",
+        "tax_printed": null
+      },
+      {
+        "description": "Air conditioners",
+        "hsn": "8415",
+        "qty": 3,
+        "uqc": null,
+        "unit_price": 23877.0,
+        "taxable_value": 71631.0,
+        "rate_printed": "18",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 184741.7,
+      "igst": null,
+      "cgst": 16626.75,
+      "sgst": 16626.75,
+      "total": 217995.2
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

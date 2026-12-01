@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "INV/2627/0102",
+    "date": "2026-11-15",
+    "seller_name": "Buch Tech Solutions",
+    "seller_gstin": "29VBQFR4476Y3ZT",
+    "buyer_name": "Bhandari Industries",
+    "buyer_gstin": "09IHXCQ5267R3ZB",
+    "place_of_supply": "09",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "IT design and development se",
+        "hsn": "998314",
+        "qty": 1,
+        "uqc": "OTH",
+        "unit_price": 61050.0,
+        "taxable_value": 61050.0,
+        "rate_printed": "18",
+        "tax_printed": 10989.0
+      },
+      {
+        "description": "Maintenance and repair servi",
+        "hsn": "9987",
+        "qty": 1,
+        "uqc": "OTH",
+        "unit_price": 3540.0,
+        "taxable_value": 3540.0,
+        "rate_printed": "18",
+        "tax_printed": 637.2
+      }
+    ],
+    "totals": {
+      "taxable": 64590.0,
+      "igst": 11626.2,
+      "cgst": null,
+      "sgst": null,
+      "total": 76216.2
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "data": {
+    "title": "invoice",
+    "number": "RI/6090",
+    "date": "2026-11-19",
+    "seller_name": "ROUT INDUSTRIES",
+    "seller_gstin": "36IQFCY7110E3ZA",
+    "buyer_name": "Mangal Electronics",
+    "buyer_gstin": "36NPAFJ0151R2Z0",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Air conditioners",
+        "hsn": "8415",
+        "qty": 3.0,
+        "uqc": "NOS",
+        "unit_price": 31657.3,
+        "taxable_value": 94971.9,
+        "rate_printed": "18",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 94971.9,
+      "igst": null,
+      "cgst": 8547.47,
+      "sgst": 8547.47,
+      "total": 112066.84
+    },
+    "notes": null,
+    "confidence": 0.95
+  }
+}

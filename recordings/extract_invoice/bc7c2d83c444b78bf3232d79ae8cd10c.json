@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "SM/9275",
+    "date": "2026-11-24",
+    "seller_name": "Shanker Marketing",
+    "seller_gstin": "29WVNCU2498C3Z0",
+    "buyer_name": "Amble General Store",
+    "buyer_gstin": "29AAJPH0755J2ZH",
+    "place_of_supply": "29",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Ghee and butter",
+        "hsn": "0405",
+        "qty": 3,
+        "uqc": "KGS",
+        "unit_price": 491.68,
+        "taxable_value": 1475.04,
+        "rate_printed": "5",
+        "tax_printed": 73.76
+      },
+      {
+        "description": "Wheat flour (atta)",
+        "hsn": "1101",
+        "qty": 44,
+        "uqc": "KGS",
+        "unit_price": 36.84,
+        "taxable_value": 1620.96,
+        "rate_printed": "5",
+        "tax_printed": 81.04
+      }
+    ],
+    "totals": {
+      "taxable": 3096.0,
+      "igst": null,
+      "cgst": 77.4,
+      "sgst": 77.4,
+      "total": 3250.8
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

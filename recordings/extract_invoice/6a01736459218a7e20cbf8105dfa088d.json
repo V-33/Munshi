@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "JW/6197",
+    "date": "2026-11-12",
+    "seller_name": "Joshua Wholesale",
+    "seller_gstin": "24CUUCV8004J1ZP",
+    "buyer_name": "Wable General Store",
+    "buyer_gstin": "24JPWPW8882K3Z8",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Hair oil and shampoo",
+        "hsn": "3305",
+        "qty": 24,
+        "uqc": "BTL",
+        "unit_price": 165.33,
+        "taxable_value": 3967.92,
+        "rate_printed": "5%",
+        "tax_printed": 198.4
+      }
+    ],
+    "totals": {
+      "taxable": 3967.92,
+      "igst": null,
+      "cgst": 99.2,
+      "sgst": 99.2,
+      "total": 4166.32
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "AT/2915",
+    "date": "2026-11-11",
+    "seller_name": "Aryan Traders",
+    "seller_gstin": "32QVPCC0079G1Z4",
+    "buyer_name": "KurtaCraft Apparel",
+    "buyer_gstin": "24SPPFX9707N3ZU",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Men's trousers",
+        "hsn": "6203",
+        "qty": 6,
+        "uqc": "PCS",
+        "unit_price": 379.8,
+        "taxable_value": 2278.8,
+        "rate_printed": "5",
+        "tax_printed": 113.94
+      },
+      {
+        "description": "Toilet soap",
+        "hsn": "3401",
+        "qty": 93,
+        "uqc": "NOS",
+        "unit_price": 26.61,
+        "taxable_value": 2474.73,
+        "rate_printed": "5",
+        "tax_printed": 123.74
+      },
+      {
+        "description": "T-shirts",
+        "hsn": "6109",
+        "qty": 8,
+        "uqc": "PCS",
+        "unit_price": 308.62,
+        "taxable_value": 2468.96,
+        "rate_printed": "5",
+        "tax_printed": 123.45
+      }
+    ],
+    "totals": {
+      "taxable": 7222.49,
+      "igst": 361.13,
+      "cgst": null,
+      "sgst": null,
+      "total": 7583.62
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

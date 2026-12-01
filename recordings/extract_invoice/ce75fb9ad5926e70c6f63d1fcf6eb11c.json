@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "UP/3230",
+    "date": "2026-11-24",
+    "seller_name": "Utkarsh Pvt Ltd",
+    "seller_gstin": "27DWRCO0817W2Z0",
+    "buyer_name": "Edwin Electronics",
+    "buyer_gstin": "27MEZFB3405A3Z1",
+    "place_of_supply": "27",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Television sets",
+        "hsn": "8528",
+        "qty": 24,
+        "uqc": "NOS",
+        "unit_price": 18365.7,
+        "taxable_value": 440776.8,
+        "rate_printed": "18",
+        "tax_printed": 79339.82
+      }
+    ],
+    "totals": {
+      "taxable": 440776.8,
+      "igst": null,
+      "cgst": 39669.91,
+      "sgst": 39669.91,
+      "total": 520116.62
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "SE/7344",
+    "date": "2026-11-16",
+    "seller_name": "Shree Enterprises",
+    "seller_gstin": "27ESSCV4002F1ZO",
+    "buyer_name": "Gokhale General Store",
+    "buyer_gstin": "27CPKPW6226Q2ZS",
+    "place_of_supply": "27",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Rice",
+        "hsn": "1006",
+        "qty": 12,
+        "uqc": "KGS",
+        "unit_price": 77.51,
+        "taxable_value": 930.12,
+        "rate_printed": "5",
+        "tax_printed": 46.5
+      },
+      {
+        "description": "Biscuits",
+        "hsn": "1905",
+        "qty": 128,
+        "uqc": "PAC",
+        "unit_price": 7.46,
+        "taxable_value": 954.88,
+        "rate_printed": "5",
+        "tax_printed": 47.74
+      },
+      {
+        "description": "Toilet soap",
+        "hsn": "3401",
+        "qty": 21,
+        "uqc": "NOS",
+        "unit_price": 43.75,
+        "taxable_value": 918.75,
+        "rate_printed": "5",
+        "tax_printed": 45.94
+      }
+    ],
+    "totals": {
+      "taxable": 2803.75,
+      "igst": null,
+      "cgst": 70.09,
+      "sgst": 70.09,
+      "total": 2943.93
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

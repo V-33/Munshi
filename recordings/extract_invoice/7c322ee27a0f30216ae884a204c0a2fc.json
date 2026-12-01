@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "data": {
+    "title": "invoice",
+    "number": "GI/119",
+    "date": "2026-11-15",
+    "seller_name": "Gaurang Industries",
+    "seller_gstin": "07BQRCL8815M2ZP",
+    "buyer_name": "CottonBox Apparel",
+    "buyer_gstin": "07UEUFU9749D2ZL",
+    "place_of_supply": "07",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "T-shirts",
+        "hsn": "6109",
+        "qty": 20,
+        "uqc": "PCS",
+        "unit_price": 499.39,
+        "taxable_value": 9987.8,
+        "rate_printed": "5%",
+        "tax_printed": 499.4
+      },
+      {
+        "description": "Men's trousers",
+        "hsn": "6203",
+        "qty": 12,
+        "uqc": "PCS",
+        "unit_price": 854.4,
+        "taxable_value": 10252.8,
+        "rate_printed": "5%",
+        "tax_printed": 512.64
+      }
+    ],
+    "totals": {
+      "taxable": 20240.6,
+      "igst": null,
+      "cgst": 506.02,
+      "sgst": 506.02,
+      "total": 21252.64
+    },
+    "notes": null,
+    "confidence": 1.0
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "data": {
+    "title": "invoice",
+    "number": "S&/7626",
+    "date": "2026-11-21",
+    "seller_name": "SAI & SONS",
+    "seller_gstin": "27CCBCJ8492A3ZC",
+    "buyer_name": "Amble General Store",
+    "buyer_gstin": "29AAJPH0755J2ZH",
+    "place_of_supply": "29",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Hair oil and shampoo",
+        "hsn": "3305",
+        "qty": 33,
+        "uqc": "OTH",
+        "unit_price": 130.38,
+        "taxable_value": 4302.54,
+        "rate_printed": "5",
+        "tax_printed": null
+      },
+      {
+        "description": "Biscuits",
+        "hsn": "1905",
+        "qty": 208,
+        "uqc": "OTH",
+        "unit_price": 20.68,
+        "taxable_value": 4301.44,
+        "rate_printed": "5",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 8603.98,
+      "igst": 430.2,
+      "cgst": null,
+      "sgst": null,
+      "total": 9034.18
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.95
+  }
+}

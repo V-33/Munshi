@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "INV/2627/0102",
+    "date": "2026-11-06",
+    "seller_name": "Bandi Tech Solutions",
+    "seller_gstin": "24CDEFC4916P3ZY",
+    "buyer_name": "Pall Pvt Ltd",
+    "buyer_gstin": "32WHMCK5373A3ZP",
+    "place_of_supply": "32",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Maintenance and repair servi",
+        "hsn": "9987",
+        "qty": 1,
+        "uqc": "OTH",
+        "unit_price": 3230.0,
+        "taxable_value": 3230.0,
+        "rate_printed": "18",
+        "tax_printed": 581.4
+      }
+    ],
+    "totals": {
+      "taxable": 3230.0,
+      "igst": 581.4,
+      "cgst": null,
+      "sgst": null,
+      "total": 3811.4
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

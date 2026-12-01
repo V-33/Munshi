@@ -1,0 +1,10 @@
+{
+  "task": "categorise_bank_txn",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "account": "Sundry expenses",
+    "confidence": 0.8,
+    "reason": "Marketing expense without invoice, fits generic sundry expense category"
+  }
+}

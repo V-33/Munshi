@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "DS/3778",
+    "date": "2026-11-18",
+    "seller_name": "Dugar Suppliers",
+    "seller_gstin": "29DLZCQ3063W3Z3",
+    "buyer_name": "Wable General Store",
+    "buyer_gstin": "24JPWPW8882K3Z8",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Potatoes",
+        "hsn": "0701",
+        "qty": 31,
+        "uqc": "KGS",
+        "unit_price": 24.86,
+        "taxable_value": 770.66,
+        "rate_printed": "0",
+        "tax_printed": 0.0
+      },
+      {
+        "description": "Dried pulses",
+        "hsn": "0713",
+        "qty": 7,
+        "uqc": "KGS",
+        "unit_price": 110.78,
+        "taxable_value": 775.46,
+        "rate_printed": "0",
+        "tax_printed": 0.0
+      },
+      {
+        "description": "Sugar",
+        "hsn": "1701",
+        "qty": 20,
+        "uqc": "KGS",
+        "unit_price": 37.4,
+        "taxable_value": 748.0,
+        "rate_printed": "5",
+        "tax_printed": 37.4
+      }
+    ],
+    "totals": {
+      "taxable": 2294.12,
+      "igst": 37.4,
+      "cgst": null,
+      "sgst": null,
+      "total": 2331.52
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

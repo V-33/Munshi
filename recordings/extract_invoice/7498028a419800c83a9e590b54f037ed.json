@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "INV/2627/0103",
+    "date": "2026-11-11",
+    "seller_name": "Edwin Electronics",
+    "seller_gstin": "27MEZFB3405A3Z1",
+    "buyer_name": "Ganga Pvt Ltd",
+    "buyer_gstin": "29IGMCG0371O1ZH",
+    "place_of_supply": "29",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Printers",
+        "hsn": "8443",
+        "qty": 8,
+        "uqc": "NOS",
+        "unit_price": 13270.0,
+        "taxable_value": 106160.0,
+        "rate_printed": "18",
+        "tax_printed": 19108.8
+      },
+      {
+        "description": "Laptops and computers",
+        "hsn": "8471",
+        "qty": 6,
+        "uqc": "NOS",
+        "unit_price": 50780.0,
+        "taxable_value": 304680.0,
+        "rate_printed": "18",
+        "tax_printed": 54842.4
+      }
+    ],
+    "totals": {
+      "taxable": 410840.0,
+      "igst": 73951.2,
+      "cgst": null,
+      "sgst": null,
+      "total": 484791.2
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "DM/1060",
+    "date": "2026-11-21",
+    "seller_name": "DEWAN MARKETING",
+    "seller_gstin": "32CKHCK5772Z3ZP",
+    "buyer_name": "ThreadLane Apparel",
+    "buyer_gstin": "36WNGFT8303E2ZW",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Hair oil and shampoo",
+        "hsn": "3305",
+        "qty": 206,
+        "uqc": null,
+        "unit_price": 75.25,
+        "taxable_value": 15501.5,
+        "rate_printed": "5",
+        "tax_printed": 775.08
+      }
+    ],
+    "totals": {
+      "taxable": 15501.5,
+      "igst": 775.08,
+      "cgst": null,
+      "sgst": null,
+      "total": 16276.58
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

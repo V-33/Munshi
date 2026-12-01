@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "PA/2888",
+    "date": "2026-11-19",
+    "seller_name": "Pai Agencies",
+    "seller_gstin": "33BNYCE8793Y1Z0",
+    "buyer_name": "CottonBox Apparel",
+    "buyer_gstin": "07UEUFU9749D2ZL",
+    "place_of_supply": "07",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Plastic packaging (boxes",
+        "hsn": "3923",
+        "qty": 505,
+        "uqc": "NOS",
+        "unit_price": 6.36,
+        "taxable_value": 3211.8,
+        "rate_printed": "18",
+        "tax_printed": 578.12
+      }
+    ],
+    "totals": {
+      "taxable": 3211.8,
+      "igst": 578.12,
+      "cgst": null,
+      "sgst": null,
+      "total": 3789.92
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

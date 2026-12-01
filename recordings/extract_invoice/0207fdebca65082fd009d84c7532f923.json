@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "CM/3256",
+    "date": "2026-11-01",
+    "seller_name": "Charita Marketing",
+    "seller_gstin": "27IAICK0780C2ZG",
+    "buyer_name": "Edwin Electronics",
+    "buyer_gstin": "27MEZFB3405A3Z1",
+    "place_of_supply": "27",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Mobile phones",
+        "hsn": "8517",
+        "qty": 5,
+        "uqc": "NOS",
+        "unit_price": 25038.0,
+        "taxable_value": 125190.0,
+        "rate_printed": "18",
+        "tax_printed": 22534.2
+      },
+      {
+        "description": "Air conditioners",
+        "hsn": "8415",
+        "qty": 4,
+        "uqc": "NOS",
+        "unit_price": 31212.0,
+        "taxable_value": 124848.0,
+        "rate_printed": "18",
+        "tax_printed": 22472.64
+      },
+      {
+        "description": "Television sets",
+        "hsn": "8528",
+        "qty": 4,
+        "uqc": "NOS",
+        "unit_price": 31518.0,
+        "taxable_value": 126072.0,
+        "rate_printed": "18",
+        "tax_printed": 22692.96
+      }
+    ],
+    "totals": {
+      "taxable": 376110.0,
+      "igst": null,
+      "cgst": 33849.9,
+      "sgst": 33849.9,
+      "total": 443809.8
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

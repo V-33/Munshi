@@ -1,0 +1,10 @@
+{
+  "task": "categorise_bank_txn",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "account": "Fuel",
+    "confidence": 0.95,
+    "reason": "Narration mentions FUELS indicating fuel expense"
+  }
+}

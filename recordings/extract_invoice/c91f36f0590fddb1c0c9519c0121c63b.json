@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "INV/2627/0102",
+    "date": "2026-11-28",
+    "seller_name": "Amble General Store",
+    "seller_gstin": "29AAJPH0755J2ZH",
+    "buyer_name": "Parsa Industries",
+    "buyer_gstin": "29TNGCJ0284M1ZU",
+    "place_of_supply": "29",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Fresh milk",
+        "hsn": "0401",
+        "qty": 25,
+        "uqc": "LTR",
+        "unit_price": 60.35,
+        "taxable_value": 1508.75,
+        "rate_printed": "0",
+        "tax_printed": 0.0
+      },
+      {
+        "description": "Aerated drinks with added su",
+        "hsn": "2202",
+        "qty": 18,
+        "uqc": "BTL",
+        "unit_price": 87.22,
+        "taxable_value": 1569.96,
+        "rate_printed": "40",
+        "tax_printed": 627.98
+      }
+    ],
+    "totals": {
+      "taxable": 3078.71,
+      "igst": null,
+      "cgst": 313.99,
+      "sgst": 313.99,
+      "total": 3706.69
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

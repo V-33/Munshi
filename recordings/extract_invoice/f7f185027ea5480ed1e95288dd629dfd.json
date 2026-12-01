@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "data": {
+    "title": "invoice",
+    "number": "CA/9896",
+    "date": "2026-11-02",
+    "seller_name": "Chopra Agencies",
+    "seller_gstin": "07KJFCG2907R1ZD",
+    "buyer_name": "Ray Electronics",
+    "buyer_gstin": "07GWOFI7216G3ZR",
+    "place_of_supply": "07",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Printers",
+        "hsn": "8443",
+        "qty": 32.0,
+        "uqc": "NOS",
+        "unit_price": 9885.3,
+        "taxable_value": 316329.6,
+        "rate_printed": "18",
+        "tax_printed": 56939.32
+      }
+    ],
+    "totals": {
+      "taxable": 316329.6,
+      "igst": null,
+      "cgst": 28469.66,
+      "sgst": 28469.66,
+      "total": 373268.92
+    },
+    "notes": null,
+    "confidence": 0.95
+  }
+}

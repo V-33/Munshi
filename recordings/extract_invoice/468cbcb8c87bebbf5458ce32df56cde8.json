@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "GP/5530",
+    "date": "2026-11-24",
+    "seller_name": "GANGA PVT LTD",
+    "seller_gstin": "24SKECV3216R3ZV",
+    "buyer_name": "Gokhale General Store",
+    "buyer_gstin": "27CPKPW6226Q2ZS",
+    "place_of_supply": "27",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Potatoes",
+        "hsn": "0701",
+        "qty": 26,
+        "uqc": null,
+        "unit_price": 22.58,
+        "taxable_value": 587.08,
+        "rate_printed": "0",
+        "tax_printed": null
+      },
+      {
+        "description": "Rice",
+        "hsn": "1006",
+        "qty": 10,
+        "uqc": null,
+        "unit_price": 60.93,
+        "taxable_value": 609.3,
+        "rate_printed": "5",
+        "tax_printed": null
+      },
+      {
+        "description": "Namkeen and bhujia",
+        "hsn": "2106",
+        "qty": 42,
+        "uqc": null,
+        "unit_price": 14.4,
+        "taxable_value": 604.8,
+        "rate_printed": "5",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 1801.18,
+      "igst": 60.71,
+      "cgst": null,
+      "sgst": null,
+      "total": 1861.89
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

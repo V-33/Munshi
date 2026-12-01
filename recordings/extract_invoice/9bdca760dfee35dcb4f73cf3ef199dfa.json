@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "data": {
+    "title": "invoice",
+    "number": "BE/8943",
+    "date": "2026-11-12",
+    "seller_name": "Balaji Enterprises",
+    "seller_gstin": "33JLKCC2874W2ZT",
+    "buyer_name": "Wable General Store",
+    "buyer_gstin": "24JPWPW8882K3Z8",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Tea",
+        "hsn": "0902",
+        "qty": 9.0,
+        "uqc": "KGS",
+        "unit_price": 413.92,
+        "taxable_value": 3725.28,
+        "rate_printed": "5",
+        "tax_printed": 186.26
+      }
+    ],
+    "totals": {
+      "taxable": 3725.28,
+      "igst": 186.26,
+      "cgst": null,
+      "sgst": null,
+      "total": 3911.54
+    },
+    "notes": null,
+    "confidence": 0.95
+  }
+}

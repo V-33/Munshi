@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "INV/2627/0104",
+    "date": "2026-11-04",
+    "seller_name": "Manne Tech Solutions",
+    "seller_gstin": "33CQCFG8462Z3ZD",
+    "buyer_name": "Kamala Wholesale",
+    "buyer_gstin": "36NWYCI1514M1ZF",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "IT design and development se",
+        "hsn": "998314",
+        "qty": 1,
+        "uqc": "OTH",
+        "unit_price": 41220.0,
+        "taxable_value": 41220.0,
+        "rate_printed": "18",
+        "tax_printed": 7419.6
+      },
+      {
+        "description": "Maintenance and repair servi",
+        "hsn": "9987",
+        "qty": 1,
+        "uqc": "OTH",
+        "unit_price": 4260.0,
+        "taxable_value": 4260.0,
+        "rate_printed": "18",
+        "tax_printed": 766.8
+      }
+    ],
+    "totals": {
+      "taxable": 45480.0,
+      "igst": 8186.4,
+      "cgst": null,
+      "sgst": null,
+      "total": 53666.4
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "data": {
+    "title": "invoice",
+    "number": "HF/4970",
+    "date": "2026-11-19",
+    "seller_name": "HIGHWAY FUELS",
+    "seller_gstin": "24ECLCZ9658C3ZK",
+    "buyer_name": "KurtaCraft Apparel",
+    "buyer_gstin": "24SPPFX9707N3ZU",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Diesel",
+        "hsn": "2710",
+        "qty": 24,
+        "uqc": "",
+        "unit_price": 88.5,
+        "taxable_value": 2124.0,
+        "rate_printed": "Non-GST",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 2124.0,
+      "igst": null,
+      "cgst": null,
+      "sgst": null,
+      "total": 2124.0
+    },
+    "notes": null,
+    "confidence": 0.95
+  }
+}

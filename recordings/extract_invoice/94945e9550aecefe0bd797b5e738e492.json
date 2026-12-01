@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "K&/8650",
+    "date": "2026-11-08",
+    "seller_name": "Kaveri & Sons",
+    "seller_gstin": "29XQRPK1559D1ZW",
+    "buyer_name": "Buch Tech Solutions",
+    "buyer_gstin": "29VBQFR4476Y3ZT",
+    "place_of_supply": "29",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Shop rent Nov 2026",
+        "hsn": "997212",
+        "qty": 1,
+        "uqc": "OTH",
+        "unit_price": null,
+        "taxable_value": "31,800.00",
+        "rate_printed": "18",
+        "tax_printed": "5,724.00"
+      }
+    ],
+    "totals": {
+      "taxable": "31,800.00",
+      "igst": null,
+      "cgst": "2,862.00",
+      "sgst": "2,862.00",
+      "total": "37,524.00"
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

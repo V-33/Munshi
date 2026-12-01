@@ -1,0 +1,10 @@
+{
+  "task": "categorise_bank_txn",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "account": "Professional fees",
+    "confidence": 0.6,
+    "reason": "Vendor name suggests a service agency, likely a professional fee expense"
+  }
+}

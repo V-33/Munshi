@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "JW/3623",
+    "date": "2026-11-11",
+    "seller_name": "Joshua Wholesale",
+    "seller_gstin": "24CUUCV8004J1ZP",
+    "buyer_name": "Wable General Store",
+    "buyer_gstin": "24JPWPW8882K3Z8",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Sugar",
+        "hsn": "1701",
+        "qty": 111,
+        "uqc": "KGS",
+        "unit_price": 40.03,
+        "taxable_value": 4443.33,
+        "rate_printed": "5",
+        "tax_printed": 222.16
+      }
+    ],
+    "totals": {
+      "taxable": 4443.33,
+      "igst": null,
+      "cgst": 111.08,
+      "sgst": 111.08,
+      "total": 4665.49
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

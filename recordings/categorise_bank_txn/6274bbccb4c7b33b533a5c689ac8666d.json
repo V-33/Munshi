@@ -1,0 +1,10 @@
+{
+  "task": "categorise_bank_txn",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "account": "Unidentified",
+    "confidence": 0.92,
+    "reason": "Narration only shows a NEFT debit to a name without any indication of purpose or invoice"
+  }
+}

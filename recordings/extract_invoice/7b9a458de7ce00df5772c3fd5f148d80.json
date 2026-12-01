@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "data": {
+    "title": "invoice",
+    "number": "S&/4853",
+    "date": "2026-11-13",
+    "seller_name": "SAI & SONS",
+    "seller_gstin": "27CCBCJ6492A3ZC",
+    "buyer_name": "Amble General Store",
+    "buyer_gstin": "29AAJPH0755J2ZH",
+    "place_of_supply": "29",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Toothpaste",
+        "hsn": "3306",
+        "qty": 83,
+        "uqc": "",
+        "unit_price": 44.49,
+        "taxable_value": 3692.67,
+        "rate_printed": "5%",
+        "tax_printed": null
+      },
+      {
+        "description": "Wheat flour (atta)",
+        "hsn": "1101",
+        "qty": 94,
+        "uqc": "",
+        "unit_price": 39.19,
+        "taxable_value": 3683.86,
+        "rate_printed": "5%",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 7376.53,
+      "igst": 368.82,
+      "cgst": null,
+      "sgst": null,
+      "total": 7745.35
+    },
+    "notes": null,
+    "confidence": 0.98
+  }
+}

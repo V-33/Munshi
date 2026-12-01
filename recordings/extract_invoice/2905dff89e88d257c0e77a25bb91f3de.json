@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "SD/3948",
+    "date": "2026-11-24",
+    "seller_name": "SAGAR DISTRIBUTORS",
+    "seller_gstin": "27XOGCI8888N1Z1",
+    "buyer_name": "Gokhale General Store",
+    "buyer_gstin": "27CPKPW6226Q2ZS",
+    "place_of_supply": "27",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Rice",
+        "hsn": "1006",
+        "qty": 19,
+        "uqc": null,
+        "unit_price": 60.07,
+        "taxable_value": 1141.33,
+        "rate_printed": "5",
+        "tax_printed": null
+      },
+      {
+        "description": "Sugar",
+        "hsn": "1701",
+        "qty": 30,
+        "uqc": null,
+        "unit_price": 37.97,
+        "taxable_value": 1139.1,
+        "rate_printed": "5",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 2280.43,
+      "igst": null,
+      "cgst": 57.01,
+      "sgst": 57.01,
+      "total": 2394.45
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

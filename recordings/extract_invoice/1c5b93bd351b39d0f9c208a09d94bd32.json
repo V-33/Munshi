@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "GP/8983",
+    "date": "2026-11-06",
+    "seller_name": "GANGA PVT LTD",
+    "seller_gstin": "24SKECV3216R3ZV",
+    "buyer_name": "Gokhale General Store",
+    "buyer_gstin": "27CPKPW6226Q2ZS",
+    "place_of_supply": "27",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Dried pulses",
+        "hsn": "0713",
+        "qty": 9,
+        "uqc": null,
+        "unit_price": 91.71,
+        "taxable_value": 825.39,
+        "rate_printed": "0",
+        "tax_printed": null
+      },
+      {
+        "description": "Toothpaste",
+        "hsn": "3306",
+        "qty": 17,
+        "uqc": null,
+        "unit_price": 47.32,
+        "taxable_value": 804.44,
+        "rate_printed": "5",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 1629.83,
+      "igst": 40.22,
+      "cgst": null,
+      "sgst": null,
+      "total": 1670.05
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

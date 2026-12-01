@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "NS/1344",
+    "date": "2026-11-06",
+    "seller_name": "NAYAK SUPPLIERS",
+    "seller_gstin": "27LGJCX3400V2ZX",
+    "buyer_name": "Gokhale General Store",
+    "buyer_gstin": "27CPKPW6226Q2ZS",
+    "place_of_supply": "27",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Plastic packaging (boxes",
+        "hsn": "3923",
+        "qty": 558,
+        "uqc": "",
+        "unit_price": 4.71,
+        "taxable_value": 2628.18,
+        "rate_printed": "18",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 2628.18,
+      "igst": null,
+      "cgst": 236.54,
+      "sgst": 236.54,
+      "total": 3101.26
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

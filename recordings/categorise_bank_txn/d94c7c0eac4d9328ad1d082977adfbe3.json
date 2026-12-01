@@ -1,0 +1,10 @@
+{
+  "task": "categorise_bank_txn",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "account": "Purchases",
+    "confidence": 0.73,
+    "reason": "Supplier name suggests a purchase, even though no invoice is present"
+  }
+}

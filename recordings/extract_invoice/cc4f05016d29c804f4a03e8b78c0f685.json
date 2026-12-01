@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "INV/2627/0102",
+    "date": "2026-11-17",
+    "seller_name": "Gokhale General Store",
+    "seller_gstin": "27CPKPW6226Q2ZS",
+    "buyer_name": "Ganga Distributors",
+    "buyer_gstin": "27ILTCG1444D2ZP",
+    "place_of_supply": "27",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Namkeen and bhujia",
+        "hsn": "2106",
+        "qty": 4,
+        "uqc": "PAC",
+        "unit_price": 38.54,
+        "taxable_value": 154.16,
+        "rate_printed": "5",
+        "tax_printed": 7.7
+      },
+      {
+        "description": "Dried pulses",
+        "hsn": "0713",
+        "qty": 25,
+        "uqc": "KGS",
+        "unit_price": 131.41,
+        "taxable_value": 3285.25,
+        "rate_printed": "0",
+        "tax_printed": 0.0
+      }
+    ],
+    "totals": {
+      "taxable": 3439.41,
+      "igst": null,
+      "cgst": 3.85,
+      "sgst": 3.85,
+      "total": 3447.11
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

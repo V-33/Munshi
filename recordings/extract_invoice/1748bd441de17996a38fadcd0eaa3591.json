@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "SP/414",
+    "date": "2026-11-23",
+    "seller_name": "Sarraf Pvt Ltd",
+    "seller_gstin": "24LLUCS9297F3Z0",
+    "buyer_name": "KurtaStory Apparel",
+    "buyer_gstin": "24KPXFT2649Q1ZZ",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Toilet soap",
+        "hsn": "3401",
+        "qty": 181,
+        "uqc": "NOS",
+        "unit_price": 34.67,
+        "taxable_value": 6275.27,
+        "rate_printed": "5",
+        "tax_printed": 313.76
+      },
+      {
+        "description": "Men's trousers",
+        "hsn": "6203",
+        "qty": 16,
+        "uqc": "PCS",
+        "unit_price": 370.14,
+        "taxable_value": 5922.24,
+        "rate_printed": "5",
+        "tax_printed": 296.12
+      },
+      {
+        "description": "Hair oil and shampoo",
+        "hsn": "3305",
+        "qty": 118,
+        "uqc": "BTL",
+        "unit_price": 53.0,
+        "taxable_value": 6254.0,
+        "rate_printed": "5",
+        "tax_printed": 312.7
+      }
+    ],
+    "totals": {
+      "taxable": 18451.51,
+      "igst": null,
+      "cgst": 461.29,
+      "sgst": 461.29,
+      "total": 19374.09
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

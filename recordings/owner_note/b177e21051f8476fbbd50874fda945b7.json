@@ -1,0 +1,8 @@
+{
+  "task": "owner_note",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "note": "## KurtaCraft Apparel \u2013 GST for November\u202f2026\n\n**You owe Rs\u202f0.00 in GST this month** (IGST\u202f0.00, CGST\u202f0.00, SGST\u202f0.00).  \nInput tax credit used: IGST\u202f924.32, CGST\u202f3,762.95, SGST\u202f3,762.95.  \nRs\u202f4,658.12 of unused credit will carry forward to next month.\n\n### Decisions made this month\n- Munshi could not read invoices/purchase_02.jpg with enough confidence. Please key in the invoice fields. **Enter the fields**\n- Munshi could not read invoices/purchase_12.jpg with enough confidence. Please key in the invoice fields. **Enter the fields**\n\nThe GSTR\u20111 and GSTR\u20113B files are ready to upload. Please take a moment to review them before filing. Munshi prepares the returns, and a human signs off \u2013 we don\u2019t file on your behalf."
+  }
+}

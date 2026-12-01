@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "CT/4635",
+    "date": "2026-11-05",
+    "seller_name": "Chakradev Traders",
+    "seller_gstin": "36XQACE2900O3ZF",
+    "buyer_name": "ThreadLane Apparel",
+    "buyer_gstin": "36WNGFT8303E2ZW",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Hair oil and shampoo",
+        "hsn": "3305",
+        "qty": 91,
+        "uqc": "BTL",
+        "unit_price": 69.58,
+        "taxable_value": 6331.78,
+        "rate_printed": "5",
+        "tax_printed": 316.58
+      }
+    ],
+    "totals": {
+      "taxable": 6331.78,
+      "igst": null,
+      "cgst": 158.29,
+      "sgst": 158.29,
+      "total": 6648.36
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

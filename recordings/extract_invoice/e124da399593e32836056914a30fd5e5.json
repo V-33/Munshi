@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "INV/2627/0101",
+    "date": "2026-11-05",
+    "seller_name": "Edwin Electronics",
+    "seller_gstin": "27MEZFB3405A3Z1",
+    "buyer_name": "Charles Distributors",
+    "buyer_gstin": "27JNVCQ7985T1ZM",
+    "place_of_supply": "27",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Mobile phones",
+        "hsn": "8517",
+        "qty": 3,
+        "uqc": "NOS",
+        "unit_price": 12420.0,
+        "taxable_value": 37260.0,
+        "rate_printed": "18",
+        "tax_printed": 6706.8
+      }
+    ],
+    "totals": {
+      "taxable": 37260.0,
+      "igst": null,
+      "cgst": 3353.4,
+      "sgst": 3353.4,
+      "total": 43966.8
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

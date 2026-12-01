@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "DD/1821",
+    "date": "2026-11-05",
+    "seller_name": "Dani Distributors",
+    "seller_gstin": "19FINCN3936Q2ZU",
+    "buyer_name": "Manne Tech Solutions",
+    "buyer_gstin": "33CQCFG8462Z3ZD",
+    "place_of_supply": "33",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Laptops and computers",
+        "hsn": "8471",
+        "qty": 2,
+        "uqc": "NOS",
+        "unit_price": 49044.2,
+        "taxable_value": 98088.4,
+        "rate_printed": "18",
+        "tax_printed": 17655.91
+      },
+      {
+        "description": "Computer parts and accessori",
+        "hsn": "8473",
+        "qty": 2,
+        "uqc": "NOS",
+        "unit_price": 1408.0,
+        "taxable_value": 2816.0,
+        "rate_printed": "18",
+        "tax_printed": 506.88
+      }
+    ],
+    "totals": {
+      "taxable": 100904.4,
+      "igst": 18162.79,
+      "cgst": null,
+      "sgst": null,
+      "total": 119067.19
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

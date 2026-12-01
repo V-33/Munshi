@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "QA/6968",
+    "date": "2026-11-05",
+    "seller_name": "QADIM AGENCIES",
+    "seller_gstin": "08HHACQ8273Z1ZJ",
+    "buyer_name": "Mangal Electronics",
+    "buyer_gstin": "36NPAFJ0151R2Z0",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Television sets",
+        "hsn": "8528",
+        "qty": 2,
+        "uqc": null,
+        "unit_price": 27190.8,
+        "taxable_value": 54381.6,
+        "rate_printed": "18",
+        "tax_printed": null
+      },
+      {
+        "description": "Laptops and computers",
+        "hsn": "8471",
+        "qty": 1,
+        "uqc": null,
+        "unit_price": 51506.4,
+        "taxable_value": 51506.4,
+        "rate_printed": "18",
+        "tax_printed": null
+      },
+      {
+        "description": "Printers",
+        "hsn": "8443",
+        "qty": 5,
+        "uqc": null,
+        "unit_price": 13182.4,
+        "taxable_value": 65912.0,
+        "rate_printed": "18",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 171800.0,
+      "igst": 30924.0,
+      "cgst": null,
+      "sgst": null,
+      "total": 202724.0
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

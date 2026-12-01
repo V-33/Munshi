@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "data": {
+    "title": "invoice",
+    "number": "HF/1666",
+    "date": "2026-11-14",
+    "seller_name": "HIGHWAY FUELS",
+    "seller_gstin": "07RGQCH5178B1ZL",
+    "buyer_name": "CottonBox Apparel",
+    "buyer_gstin": "07UEUFU9749D2ZL",
+    "place_of_supply": "07",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Diesel",
+        "hsn": "2710",
+        "qty": 14.0,
+        "uqc": "OTH",
+        "unit_price": 88.69,
+        "taxable_value": 1241.66,
+        "rate_printed": "NONGST",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 1241.66,
+      "igst": null,
+      "cgst": null,
+      "sgst": null,
+      "total": 1241.66
+    },
+    "notes": null,
+    "confidence": 0.95
+  }
+}

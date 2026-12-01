@@ -27,14 +27,14 @@
     "extraction_methods": {
       "parser": 243
     },
-    "seconds_per_case": 0.24,
+    "seconds_per_case": 0.25,
     "model_calls": {}
   },
   "cases": [
     {
       "case": "case-001-kirana",
       "status": "done",
-      "seconds": 0.32,
+      "seconds": 0.37,
       "diff": [],
       "exact_3b": true,
       "exact_1": true,
@@ -74,7 +74,7 @@
     {
       "case": "case-002-d2c_apparel",
       "status": "done",
-      "seconds": 0.19,
+      "seconds": 0.23,
       "diff": [],
       "exact_3b": true,
       "exact_1": true,
@@ -114,7 +114,7 @@
     {
       "case": "case-003-electronics",
       "status": "done",
-      "seconds": 0.19,
+      "seconds": 0.2,
       "diff": [],
       "exact_3b": true,
       "exact_1": true,
@@ -154,7 +154,7 @@
     {
       "case": "case-004-it_services",
       "status": "done",
-      "seconds": 0.34,
+      "seconds": 0.25,
       "diff": [],
       "exact_3b": true,
       "exact_1": true,
@@ -194,7 +194,7 @@
     {
       "case": "case-005-kirana",
       "status": "done",
-      "seconds": 0.41,
+      "seconds": 0.36,
       "diff": [],
       "exact_3b": true,
       "exact_1": true,
@@ -234,7 +234,7 @@
     {
       "case": "case-006-d2c_apparel",
       "status": "done",
-      "seconds": 0.23,
+      "seconds": 0.28,
       "diff": [],
       "exact_3b": true,
       "exact_1": true,
@@ -274,7 +274,7 @@
     {
       "case": "case-007-electronics",
       "status": "done",
-      "seconds": 0.24,
+      "seconds": 0.26,
       "diff": [],
       "exact_3b": true,
       "exact_1": true,
@@ -314,7 +314,7 @@
     {
       "case": "case-008-it_services",
       "status": "done",
-      "seconds": 0.17,
+      "seconds": 0.21,
       "diff": [],
       "exact_3b": true,
       "exact_1": true,
@@ -354,7 +354,7 @@
     {
       "case": "case-009-kirana",
       "status": "done",
-      "seconds": 0.28,
+      "seconds": 0.21,
       "diff": [],
       "exact_3b": true,
       "exact_1": true,
@@ -394,7 +394,7 @@
     {
       "case": "case-010-d2c_apparel",
       "status": "done",
-      "seconds": 0.37,
+      "seconds": 0.33,
       "diff": [],
       "exact_3b": true,
       "exact_1": true,
@@ -474,7 +474,7 @@
     {
       "case": "case-012-it_services",
       "status": "done",
-      "seconds": 0.24,
+      "seconds": 0.23,
       "diff": [],
       "exact_3b": true,
       "exact_1": true,
@@ -514,7 +514,7 @@
     {
       "case": "case-013-kirana",
       "status": "done",
-      "seconds": 0.29,
+      "seconds": 0.3,
       "diff": [],
       "exact_3b": true,
       "exact_1": true,
@@ -554,7 +554,7 @@
     {
       "case": "case-014-d2c_apparel",
       "status": "done",
-      "seconds": 0.23,
+      "seconds": 0.26,
       "diff": [],
       "exact_3b": true,
       "exact_1": true,
@@ -594,7 +594,7 @@
     {
       "case": "case-015-electronics",
       "status": "done",
-      "seconds": 0.19,
+      "seconds": 0.21,
       "diff": [],
       "exact_3b": true,
       "exact_1": true,
@@ -634,7 +634,7 @@
     {
       "case": "case-016-it_services",
       "status": "done",
-      "seconds": 0.19,
+      "seconds": 0.23,
       "diff": [],
       "exact_3b": true,
       "exact_1": true,
@@ -674,7 +674,7 @@
     {
       "case": "case-017-kirana",
       "status": "done",
-      "seconds": 0.21,
+      "seconds": 0.26,
       "diff": [],
       "exact_3b": true,
       "exact_1": true,
@@ -754,7 +754,7 @@
     {
       "case": "case-019-electronics",
       "status": "done",
-      "seconds": 0.18,
+      "seconds": 0.21,
       "diff": [],
       "exact_3b": true,
       "exact_1": true,
@@ -794,7 +794,7 @@
     {
       "case": "case-020-it_services",
       "status": "done",
-      "seconds": 0.18,
+      "seconds": 0.2,
       "diff": [],
       "exact_3b": true,
       "exact_1": true,

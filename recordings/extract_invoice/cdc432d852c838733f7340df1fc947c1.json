@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "GM/2256",
+    "date": "2026-11-18",
+    "seller_name": "GANGA MARKETING",
+    "seller_gstin": "08HBPCW0689K1Z8",
+    "buyer_name": "Gokhale General Store",
+    "buyer_gstin": "27CPKPW6226Q2ZS",
+    "place_of_supply": "27",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Potatoes",
+        "hsn": "0701",
+        "qty": 29,
+        "uqc": null,
+        "unit_price": 29.18,
+        "taxable_value": 846.22,
+        "rate_printed": "0",
+        "tax_printed": null
+      },
+      {
+        "description": "Fresh milk",
+        "hsn": "0401",
+        "qty": 17,
+        "uqc": null,
+        "unit_price": 49.35,
+        "taxable_value": 838.95,
+        "rate_printed": "0",
+        "tax_printed": null
+      },
+      {
+        "description": "Hair oil and shampoo",
+        "hsn": "3305",
+        "qty": 4,
+        "uqc": null,
+        "unit_price": 176.7,
+        "taxable_value": 706.8,
+        "rate_printed": "5",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 2391.97,
+      "igst": 35.34,
+      "cgst": null,
+      "sgst": null,
+      "total": 2427.31
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

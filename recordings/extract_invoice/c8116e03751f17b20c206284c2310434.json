@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "NF/298",
+    "date": "2026-11-08",
+    "seller_name": "NETLINK FIBRE PVT LTD",
+    "seller_gstin": "33OHNCE5711H1ZY",
+    "buyer_name": "Manne Tech Solutions",
+    "buyer_gstin": "33CQCFG8462Z3ZD",
+    "place_of_supply": "33",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Broadband Nov 2026 9984",
+        "hsn": null,
+        "qty": 1,
+        "uqc": null,
+        "unit_price": 1660.0,
+        "taxable_value": 1660.0,
+        "rate_printed": "18",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 1660.0,
+      "igst": null,
+      "cgst": 149.4,
+      "sgst": 149.4,
+      "total": 1958.8
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

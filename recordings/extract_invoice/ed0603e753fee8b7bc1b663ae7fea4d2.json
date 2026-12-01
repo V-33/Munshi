@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "data": {
+    "title": "invoice",
+    "number": "MD/4927",
+    "date": "2026-11-22",
+    "seller_name": "MANN DISTRIBUTORS",
+    "seller_gstin": "07ZPCCQ1666V2Z0",
+    "buyer_name": "Ray Electronics",
+    "buyer_gstin": "07GWOFI7216G3ZR",
+    "place_of_supply": "07",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Printers",
+        "hsn": "8443",
+        "qty": 14,
+        "uqc": "OTH",
+        "unit_price": 9732.5,
+        "taxable_value": 136255.0,
+        "rate_printed": "18",
+        "tax_printed": null
+      },
+      {
+        "description": "Computer parts and accessori",
+        "hsn": "8473",
+        "qty": 71,
+        "uqc": "OTH",
+        "unit_price": 1909.6,
+        "taxable_value": 135581.6,
+        "rate_printed": "18",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 271836.6,
+      "igst": null,
+      "cgst": 24465.29,
+      "sgst": 24465.29,
+      "total": 320767.18
+    },
+    "notes": null,
+    "confidence": 0.95
+  }
+}

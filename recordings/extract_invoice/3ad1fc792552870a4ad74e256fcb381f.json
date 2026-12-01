@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "credit_note",
+    "number": "CN/2627/0002",
+    "date": "2026-11-08",
+    "seller_name": "Gokhale General Store",
+    "seller_gstin": "27CPKPW6226Q2ZS",
+    "buyer_name": "Wakeeta Wholesale",
+    "buyer_gstin": "27YIFCW8596Y1ZG",
+    "place_of_supply": "27",
+    "original_number": "INV/2627/0101",
+    "lines": [
+      {
+        "description": "Toilet soap (return)",
+        "hsn": "3401",
+        "qty": 2,
+        "uqc": "NOS",
+        "unit_price": 42.08,
+        "taxable_value": 84.16,
+        "rate_printed": "5",
+        "tax_printed": 4.2
+      }
+    ],
+    "totals": {
+      "taxable": 84.16,
+      "igst": null,
+      "cgst": 2.1,
+      "sgst": 2.1,
+      "total": 88.36
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

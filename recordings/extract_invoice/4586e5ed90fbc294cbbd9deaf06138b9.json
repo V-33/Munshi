@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "INV/2627/0106",
+    "date": "2026-11-13",
+    "seller_name": "Manne Tech Solutions",
+    "seller_gstin": "33CQCFG8462Z3ZD",
+    "buyer_name": "Annapurna & Sons",
+    "buyer_gstin": "33XNJCA9040W1ZJ",
+    "place_of_supply": "33",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Maintenance and repair servi",
+        "hsn": "9987",
+        "qty": 1,
+        "uqc": "OTH",
+        "unit_price": 4300.0,
+        "taxable_value": 4300.0,
+        "rate_printed": "18",
+        "tax_printed": 774.0
+      }
+    ],
+    "totals": {
+      "taxable": 4300.0,
+      "igst": null,
+      "cgst": 387.0,
+      "sgst": 387.0,
+      "total": 5074.0
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

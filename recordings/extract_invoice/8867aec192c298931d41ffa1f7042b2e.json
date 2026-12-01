@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "SD/3697",
+    "date": "2026-11-24",
+    "seller_name": "SHREE DISTRIBUTORS",
+    "seller_gstin": "08JYBCA4161P2ZT",
+    "buyer_name": "ThreadCraft Apparel",
+    "buyer_gstin": "33FSGFU7277U3ZV",
+    "place_of_supply": "33",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Toilet soap",
+        "hsn": "3401",
+        "qty": 275,
+        "uqc": null,
+        "unit_price": 23.86,
+        "taxable_value": 6561.5,
+        "rate_printed": "5",
+        "tax_printed": null
+      },
+      {
+        "description": "Men's trousers",
+        "hsn": "6203",
+        "qty": 11,
+        "uqc": null,
+        "unit_price": 584.33,
+        "taxable_value": 6427.63,
+        "rate_printed": "5",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 12989.13,
+      "igst": 649.46,
+      "cgst": null,
+      "sgst": null,
+      "total": 13638.59
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "data": {
+    "title": "invoice",
+    "number": "INV/2627/0101",
+    "date": "2026-11-01",
+    "seller_name": "ThreadLane Apparel",
+    "seller_gstin": "36WNGFT8303E2ZW",
+    "buyer_name": "Bajaj Marketing",
+    "buyer_gstin": "36MGACB7021O2ZX",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Men's trousers",
+        "hsn": "6203",
+        "qty": 5,
+        "uqc": "PCS",
+        "unit_price": 1790.0,
+        "taxable_value": 8950.0,
+        "rate_printed": "5",
+        "tax_printed": 447.5
+      }
+    ],
+    "totals": {
+      "taxable": 8950.0,
+      "igst": null,
+      "cgst": 223.75,
+      "sgst": 223.75,
+      "total": 9397.5
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 1.0
+  }
+}
