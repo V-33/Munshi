@@ -64,8 +64,16 @@ export type CaseView = {
   bank_lines: number;
   bank_matched: number;
   files?: string[];
+  /** set when a background run crashed */
+  error?: string | null;
+  documents_detail?: DocRow[];
   /** replay only: shown when the reviewer's choice differs from the recorded run */
   notice?: string;
+};
+
+export type DocRow = {
+  key: string; status: string; kind: string | null; file: string | null; number: string | null; date: string | null;
+  party: string | null; taxable: number | string | null; total: number | string | null; method: string | null; flags: string[];
 };
 
 export type VerifyResult = { verified: boolean; checks: { check: string; passed: boolean; details?: unknown[] }[] };

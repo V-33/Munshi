@@ -38,7 +38,7 @@
       "source": {
         "file": "invoices/sales_03.pdf",
         "locator": "invoices/sales_03.pdf",
-        "sha256": "e05ed7d38b2257df27b5aeff6e7512e1edc1c591894dde07860060088c680016",
+        "sha256": "fbc9e461df5c17aeb86803d3b3d8a5a02f997f9a29a7a4c7b01150363aaa00fb",
         "method": "parser"
       }
     },
@@ -82,7 +82,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=13,14,15",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -110,7 +110,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=46",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -138,7 +138,7 @@
       "source": {
         "file": "invoices/purchase_03.pdf",
         "locator": "invoices/purchase_03.pdf",
-        "sha256": "426bdc0b0354c7074c45c4a7cf016e9cafaab0659c1f1f228daabe273ec729c8",
+        "sha256": "9cf8b1d7ebd324b3ab6dc0a5debabb7b7b9a8c7b0717187ce681fe0120bf19be",
         "method": "parser"
       },
       "in_gstr2b": true
@@ -175,7 +175,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=27,28",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -219,7 +219,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=54,55,56",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -247,7 +247,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=51",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -291,7 +291,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=6,7,8",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -319,7 +319,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=16",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -355,7 +355,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=20,21",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -391,7 +391,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=41,42",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -435,7 +435,7 @@
       "source": {
         "file": "invoices/purchase_04.pdf",
         "locator": "invoices/purchase_04.pdf",
-        "sha256": "e132c819a03edfbda6c680f7ef8a5e4a34517ff1bf85a1c46d5089fa9349626f",
+        "sha256": "badc56f64fc13f15e17c9d629d5458fbe52eb9bdc517be39d5bf53142b8ecf6d",
         "method": "parser"
       },
       "in_gstr2b": true
@@ -472,7 +472,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=44,45",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -508,7 +508,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=47,48",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -536,7 +536,7 @@
       "source": {
         "file": "invoices/sales_01.pdf",
         "locator": "invoices/sales_01.pdf",
-        "sha256": "456c9aecfbb6dc8916452b0005962705123f81b4fa32540bca332e11af5a3c84",
+        "sha256": "d4e1e3c36d4027b7f7c911d1328eeebe4ac25a1de4475317cd330989d9871da9",
         "method": "parser"
       }
     },
@@ -564,7 +564,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=43",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -600,7 +600,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=52,53",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -636,7 +636,7 @@
       "source": {
         "file": "invoices/sales_04.pdf",
         "locator": "invoices/sales_04.pdf",
-        "sha256": "b5ab2468a7b0cec9c93e095ecbfe71c1c962aaaf7c5084a0855366570093c950",
+        "sha256": "dd6cc81962ac17efcac9ba9c9ad5b496a8614ba8ca45298c2876d997a30f1748",
         "method": "parser"
       }
     },
@@ -680,7 +680,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=10,11,12",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -724,7 +724,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=17,18,19",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -768,7 +768,7 @@
       "source": {
         "file": "invoices/purchase_05.pdf",
         "locator": "invoices/purchase_05.pdf",
-        "sha256": "55beb284eef46b5d554fa08955bfda5c7ba7fb64841a28c9aa8d43d469bb71ec",
+        "sha256": "49922db21de45f7d052cfb5766dea0fe56a847bf132be250db1ef115933aaba2",
         "method": "parser"
       },
       "in_gstr2b": true
@@ -797,7 +797,7 @@
       "source": {
         "file": "invoices/sales_credit_note_01.pdf",
         "locator": "invoices/sales_credit_note_01.pdf",
-        "sha256": "7be9709c9c40b7d14691f55388d5361d6b53d2ba4fec260f980ed8509c4f570e",
+        "sha256": "cff5d7eb1680a1a1023db0e127ed3f6f0260633a16ca6f9a6d26ad933caa2a02",
         "method": "parser"
       },
       "original_number": "INV/2627/0104"
@@ -826,7 +826,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=2",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -854,7 +854,7 @@
       "source": {
         "file": "invoices/sales_02.pdf",
         "locator": "invoices/sales_02.pdf",
-        "sha256": "c0e10d705cff62f3a0f0881e01f4a38e1cb5235479a99eb7f13a91256e82ee0f",
+        "sha256": "4efe1ee6dff08ea99ea380c847f53b5a4fefde0f99d95e9571d9c888f411b822",
         "method": "parser"
       }
     },
@@ -898,7 +898,7 @@
       "source": {
         "file": "invoices/purchase_01.pdf",
         "locator": "invoices/purchase_01.pdf",
-        "sha256": "2ebf8730ff0d3e9905d56b6b2efcfebbe851bc4d132a66b36546b8806e30f5b6",
+        "sha256": "e8f96ae7bebb90a44bd2b600149b3a554d552e786bf6e05c7cd0f49b2bc986d7",
         "method": "parser"
       },
       "in_gstr2b": true
@@ -927,7 +927,7 @@
       "source": {
         "file": "invoices/purchase_07.pdf",
         "locator": "invoices/purchase_07.pdf",
-        "sha256": "11a5580eb14faf11a56f021debed8e9d6688828c81a7bdd3edca9384f1838945",
+        "sha256": "b801a1988579eec0bd8571d0abfdd67d179881afac89946334037b6d34885929",
         "method": "parser"
       },
       "in_gstr2b": true
@@ -957,7 +957,7 @@
       "source": {
         "file": "invoices/purchase_11.pdf",
         "locator": "invoices/purchase_11.pdf",
-        "sha256": "e911fa0dc876191887f1b8f17c9ba36295a3460abafbb9a2c69b9d94b3c858ab",
+        "sha256": "6f52b7750892eb95baab6a3e30adf7f6e92469e0380ea2ec4ae94a39ba545cf5",
         "method": "parser"
       },
       "in_gstr2b": true
@@ -986,7 +986,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=9",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -1014,7 +1014,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=50",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -1042,7 +1042,7 @@
       "source": {
         "file": "invoices/purchase_06.pdf",
         "locator": "invoices/purchase_06.pdf",
-        "sha256": "e289b1b8f150a0b0251cb21c6d1bcbe5dd9828265b2623e32d2bdb070cf72c70",
+        "sha256": "fa4c12429cfd8ce052e274294c2dbfbfb12ad89b8adb1a876593e7d4995b84a1",
         "method": "parser"
       },
       "in_gstr2b": true
@@ -1079,7 +1079,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=35,36",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -1107,7 +1107,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=61",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -1143,7 +1143,7 @@
       "source": {
         "file": "invoices/purchase_02.pdf",
         "locator": "invoices/purchase_02.pdf",
-        "sha256": "6d7355563d0b949ac9e648e6672bd78f67aca822996d2c29ee66019ae5654bb3",
+        "sha256": "043a165c99a9f95419a98a29c89329583f40eea052ee82fa8feea18e19b1babe",
         "method": "parser"
       },
       "in_gstr2b": true
@@ -1172,7 +1172,7 @@
       "source": {
         "file": "invoices/purchase_09.pdf",
         "locator": "invoices/purchase_09.pdf",
-        "sha256": "5640c570b12df131c12a6172757ed4d47f8c9f304d3cdaeb57b118f9f2588b47",
+        "sha256": "8387c3902c8d893219fc728925d0b1d2633cb56640420e1db5e471c0063e9df9",
         "method": "parser"
       },
       "in_gstr2b": true
@@ -1201,7 +1201,7 @@
       "source": {
         "file": "invoices/purchase_10.pdf",
         "locator": "invoices/purchase_10.pdf",
-        "sha256": "d8d89975ce2b757f992ade425866e33d361e858f7cb23d9cf68963a1ad7e6b2b",
+        "sha256": "e619806aca937fd66f9788ff6e92adcc350c3a611154cd8fe1f35f2e818d7bdf",
         "method": "parser"
       },
       "in_gstr2b": true
@@ -1246,7 +1246,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=3,4,5",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -1282,7 +1282,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=33,34",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -1310,7 +1310,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=49",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -1354,7 +1354,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=57,58,59",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -1427,7 +1427,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=30,31",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -1471,7 +1471,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=22,23,24",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -1499,7 +1499,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=29",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -1535,7 +1535,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=37,38",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -1571,7 +1571,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=25,26",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -1599,7 +1599,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=32",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -1627,7 +1627,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=60",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     },
@@ -1663,7 +1663,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=39,40",
-        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "sha256": "c68987d1c9233791aea781a86963159f17ebbd3ba53d7a6bb5b8d4dce38fbd31",
         "method": "register"
       }
     }

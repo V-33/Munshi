@@ -30,7 +30,7 @@
       "source": {
         "file": "invoices/purchase_05.pdf",
         "locator": "invoices/purchase_05.pdf",
-        "sha256": "46247ddd90a547893a37a6a3f78b9c4164f487f0d7b6edb48513518fbfc40a3f",
+        "sha256": "b5cf2fe7b7f7005ce95972725ab57f8b218b54bf5b722baf070f8a186bb3783a",
         "method": "parser"
       },
       "in_gstr2b": true
@@ -67,7 +67,7 @@
       "source": {
         "file": "invoices/sales_05.pdf",
         "locator": "invoices/sales_05.pdf",
-        "sha256": "109ad3b1a8cd18ad1a14dcc5bc8e643fd227738799c250040f6fdf5fc8cbb26f",
+        "sha256": "f432bb07020fca844c814c2ba8125c996e2453c5fdf49be7e5b850385ecc2d91",
         "method": "parser"
       }
     },
@@ -103,7 +103,7 @@
       "source": {
         "file": "invoices/purchase_01.pdf",
         "locator": "invoices/purchase_01.pdf",
-        "sha256": "9d632062ca6dde02ceeb34216a1e4d2c36ca310f8419bc46e9d183864a98b9ad",
+        "sha256": "11c043dbfcd7b7a05633409f16d7f979dd29e12eb41d70f474d3f431878e9f93",
         "method": "parser"
       },
       "in_gstr2b": true
@@ -132,7 +132,7 @@
       "source": {
         "file": "invoices/sales_02.pdf",
         "locator": "invoices/sales_02.pdf",
-        "sha256": "cd655041ffca72e2a536a3a4603d5abc85bdc577a59a6caf0879be752f2fbcf4",
+        "sha256": "bf6ef5d1970409eb8e68a35d37eb80fe11c3be8944af88e96293958f11acf6e1",
         "method": "parser"
       }
     },
@@ -190,7 +190,7 @@
       "source": {
         "file": "invoices/sales_01.pdf",
         "locator": "invoices/sales_01.pdf",
-        "sha256": "eba302241293957340af9b2fb4ae78f1f84d14ce0cfca72b332825d268903135",
+        "sha256": "3f9202ca3143bd0dafddacf554a8a42a6a8cba111c84a0cf0be2d7fcba3034a8",
         "method": "parser"
       }
     },
@@ -226,7 +226,7 @@
       "source": {
         "file": "invoices/purchase_02.pdf",
         "locator": "invoices/purchase_02.pdf",
-        "sha256": "9476a64579d2c48eb78ba81937667e9a2e1e0c1c0a867ed59bb2eb50192782e9",
+        "sha256": "3ba9a0ecc1d33f2de7c5365458f21e9ecda8767a79b5080f26d779d09f9538f4",
         "method": "parser"
       },
       "in_gstr2b": true
@@ -255,7 +255,7 @@
       "source": {
         "file": "invoices/purchase_07.pdf",
         "locator": "invoices/purchase_07.pdf",
-        "sha256": "dd83610f827b6dfcfb962c2ed6839dcdfff4b4d5703ed772b36884edd67b2612",
+        "sha256": "735b4cbd7bd062855b69246a27f8e744eecb348b0bb8540ced67da6a673aeb9d",
         "method": "parser"
       },
       "in_gstr2b": true
@@ -284,7 +284,7 @@
       "source": {
         "file": "invoices/sales_04.pdf",
         "locator": "invoices/sales_04.pdf",
-        "sha256": "9c31994909f6373b28843f82ae8fcf0544a3e7f574e5d33e65993dbc90980da0",
+        "sha256": "c797a665026da610737a4ad4e147ffbccdbfb40b15536d799edd1c6dfd31ea82",
         "method": "parser"
       }
     },
@@ -341,7 +341,7 @@
       "source": {
         "file": "invoices/purchase_06.pdf",
         "locator": "invoices/purchase_06.pdf",
-        "sha256": "dd626e4435862ce408cb01db3b7d46b2be721f0b92b9d540fefd37008dbab2eb",
+        "sha256": "471c69377a745578c0f2aa98b968f4d1cdb7806ac88ccfba43512ca2dc05ca81",
         "method": "parser"
       },
       "in_gstr2b": true
@@ -370,7 +370,7 @@
       "source": {
         "file": "invoices/sales_03.pdf",
         "locator": "invoices/sales_03.pdf",
-        "sha256": "e0f2c610c39103ace594fa5ae22a3eab0b9c2006abb86e4c9ab0e96089f3033d",
+        "sha256": "d3a709f87ca5219fa895ddb82c56cf3339f369cc4704e6403c0fadfc469577d6",
         "method": "parser"
       }
     },
@@ -406,7 +406,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=2,3",
-        "sha256": "e9fd328d02136efd52850b52654a0df88e126954c6882e4a577e635202ada7e7",
+        "sha256": "115a30b8298d746f20614244e8b551e415dfb3860924e10ca55aaa627e2973fc",
         "method": "register"
       }
     },
@@ -434,7 +434,7 @@
       "source": {
         "file": "sales_register.csv",
         "locator": "sales_register.csv#rows=4",
-        "sha256": "e9fd328d02136efd52850b52654a0df88e126954c6882e4a577e635202ada7e7",
+        "sha256": "115a30b8298d746f20614244e8b551e415dfb3860924e10ca55aaa627e2973fc",
         "method": "register"
       }
     },

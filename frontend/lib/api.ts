@@ -21,6 +21,7 @@ export async function api<T>(path: string, init?: RequestInit): Promise<T> {
     const text = await r.text();
     let msg = text || r.statusText;
     try { msg = JSON.parse(text).detail ?? msg; } catch { /* plain text */ }
+    if (r.status === 409) msg = "The agents are still working on this case. Try again in a moment.";
     throw new Error(typeof msg === "string" ? msg : JSON.stringify(msg));
   }
   return r.json();

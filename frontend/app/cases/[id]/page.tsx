@@ -6,6 +6,7 @@ import { useCase, useReveal } from "@/lib/useCase";
 import { itemLabel } from "@/lib/steps";
 import { periodLabel, rupees } from "@/lib/format";
 import { EventLog, ModelCalls, Pipeline } from "@/components/Timeline";
+import { Documents } from "@/components/Documents";
 import { Downloads, OwnerNote, PnL, ResultHero, VerifyPanel } from "@/components/Deliverables";
 
 const STATUS: Record<string, [string, string]> = {
@@ -92,6 +93,13 @@ export default function CasePage({ params }: { params: { id: string } }) {
         </section>
       )}
 
+      {c.error && (
+        <section className="rounded-xl border border-flag-200 bg-flag-50 p-5">
+          <h2 className="font-semibold text-flag-700">The run stopped with an error</h2>
+          <p className="num mt-1 whitespace-pre-wrap text-xs">{c.error}</p>
+        </section>
+      )}
+
       {done && c.summary && <div className="animate-rise"><ResultHero c={c} /></div>}
 
       <div className="grid gap-6 lg:grid-cols-[1fr_1.15fr]">
@@ -142,6 +150,8 @@ export default function CasePage({ params }: { params: { id: string } }) {
           <section className="card animate-rise"><p className="eyebrow mb-3">Profit and loss, {periodLabel(c.business.period)}</p><PnL c={c} /></section>
         </div>
       )}
+
+      {!running && <Documents c={c} />}
 
       {resolved.length > 0 && !running && (
         <section className="card">
