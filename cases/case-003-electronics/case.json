@@ -1,0 +1,7 @@
+{
+  "case_id": "case-003-electronics",
+  "seed": 539572183,
+  "archetype": "electronics",
+  "mess": 1.0,
+  "generator": "datagen v1"
+}

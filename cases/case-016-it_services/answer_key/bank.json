@@ -1,0 +1,117 @@
+[
+  {
+    "ref": "U3771498401",
+    "category": "Internet and phone",
+    "docs": [
+      "NF/8533"
+    ]
+  },
+  {
+    "ref": "N3287287579",
+    "category": "Purchases",
+    "docs": [
+      "BI/8356"
+    ]
+  },
+  {
+    "ref": "N3954297014",
+    "category": "Receipt from customer",
+    "docs": [
+      "INV/2627/0102"
+    ]
+  },
+  {
+    "ref": "N2931155123",
+    "category": "Purchases",
+    "docs": [
+      "BI/8356"
+    ]
+  },
+  {
+    "ref": "N9913117097",
+    "category": "Receipt from customer",
+    "docs": [
+      "INV/2627/0101"
+    ]
+  },
+  {
+    "ref": "U5945788326",
+    "category": "Purchases - no invoice",
+    "docs": []
+  },
+  {
+    "ref": "N9086064977",
+    "category": "Purchases",
+    "docs": [
+      "H&/8641"
+    ]
+  },
+  {
+    "ref": "N0008597404",
+    "category": "Purchases",
+    "docs": [
+      "SA/9780"
+    ]
+  },
+  {
+    "ref": "N4983729680",
+    "category": "Receipt from customer",
+    "docs": [
+      "INV/2627/0101"
+    ]
+  },
+  {
+    "ref": "N6017926301",
+    "category": "Purchases",
+    "docs": [
+      "KD/6455"
+    ]
+  },
+  {
+    "ref": "N1471014759",
+    "category": "Receipt from customer",
+    "docs": [
+      "INV/2627/0103"
+    ]
+  },
+  {
+    "ref": "N1998887944",
+    "category": "Rent",
+    "docs": [
+      "RP/998"
+    ]
+  },
+  {
+    "ref": "U6266931786",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0001"
+    ]
+  },
+  {
+    "ref": "N7628640647",
+    "category": "Purchases",
+    "docs": [
+      "KD/2302"
+    ]
+  },
+  {
+    "ref": "U5888555931",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0002"
+    ]
+  },
+  {
+    "ref": "N9288639222",
+    "category": "Purchases",
+    "docs": [
+      "KD/2302"
+    ]
+  },
+  {
+    "ref": "U4230320951",
+    "category": "Bank charges",
+    "docs": []
+  }
+]

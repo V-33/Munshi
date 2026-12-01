@@ -1,0 +1,153 @@
+{
+  "gstin": "36MMTFQ2094D3ZV",
+  "ret_period": "112026",
+  "sup_details": {
+    "osup_det": {
+      "txval": 2875458.95,
+      "iamt": 172557.0,
+      "camt": 172512.81,
+      "samt": 172512.81,
+      "csamt": 0.0
+    },
+    "osup_zero": {
+      "txval": 0.0,
+      "iamt": 0.0,
+      "csamt": 0.0
+    },
+    "osup_nil_exmp": {
+      "txval": 0.0
+    },
+    "isup_rev": {
+      "txval": 0.0,
+      "iamt": 0.0,
+      "camt": 0.0,
+      "samt": 0.0,
+      "csamt": 0.0
+    },
+    "osup_nongst": {
+      "txval": 0.0
+    }
+  },
+  "inter_sup": {
+    "unreg_details": [
+      {
+        "pos": "07",
+        "txval": 227010.0,
+        "iamt": 40861.8
+      },
+      {
+        "pos": "09",
+        "txval": 71460.0,
+        "iamt": 12862.8
+      },
+      {
+        "pos": "19",
+        "txval": 250640.0,
+        "iamt": 45115.2
+      },
+      {
+        "pos": "27",
+        "txval": 130870.0,
+        "iamt": 23556.6
+      },
+      {
+        "pos": "33",
+        "txval": 168030.0,
+        "iamt": 30245.4
+      }
+    ],
+    "comp_details": [],
+    "uin_details": []
+  },
+  "itc_elg": {
+    "itc_avl": [
+      {
+        "ty": "IMPG",
+        "iamt": 0.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0.0
+      },
+      {
+        "ty": "IMPS",
+        "iamt": 0.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0.0
+      },
+      {
+        "ty": "ISRC",
+        "iamt": 0.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0.0
+      },
+      {
+        "ty": "ISD",
+        "iamt": 0.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0.0
+      },
+      {
+        "ty": "OTH",
+        "iamt": 35486.64,
+        "camt": 90932.63,
+        "samt": 90932.63,
+        "csamt": 0.0
+      }
+    ],
+    "itc_rev": [
+      {
+        "ty": "RUL",
+        "iamt": 0.0,
+        "camt": 17.59,
+        "samt": 17.59,
+        "csamt": 0.0
+      },
+      {
+        "ty": "OTH",
+        "iamt": 0.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0.0
+      }
+    ],
+    "itc_net": {
+      "iamt": 35486.64,
+      "camt": 90915.04,
+      "samt": 90915.04,
+      "csamt": 0.0
+    },
+    "itc_inelg": [
+      {
+        "ty": "RUL",
+        "iamt": 0.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0.0
+      },
+      {
+        "ty": "OTH",
+        "iamt": 0.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0.0
+      }
+    ]
+  },
+  "inward_sup": {
+    "isup_details": [
+      {
+        "ty": "GST",
+        "inter": 0.0,
+        "intra": 0.0
+      },
+      {
+        "ty": "NONGST",
+        "inter": 0.0,
+        "intra": 3531.84
+      }
+    ]
+  }
+}

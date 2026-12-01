@@ -1,0 +1,318 @@
+{
+  "data": {
+    "gstin": "07UEUFU9749D2ZL",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "07BQRCL8815M2ZP",
+          "trdnm": "Gaurang Industries",
+          "inv": [
+            {
+              "inum": "GI/119",
+              "typ": "R",
+              "dt": "15-11-2026",
+              "val": 21252.64,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 20240.6,
+                  "igst": 0.0,
+                  "cgst": 506.02,
+                  "sgst": 506.02,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "GI/2318",
+              "typ": "R",
+              "dt": "05-11-2026",
+              "val": 20526.68,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 19549.22,
+                  "igst": 0.0,
+                  "cgst": 488.73,
+                  "sgst": 488.73,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33BNYCE8793Y1Z0",
+          "trdnm": "Pai Agencies",
+          "inv": [
+            {
+              "inum": "PA/9888",
+              "typ": "R",
+              "dt": "15-11-2026",
+              "val": 19989.52,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 19037.63,
+                  "igst": 951.89,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "PA/4942",
+              "typ": "R",
+              "dt": "25-11-2026",
+              "val": 9861.94,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 9392.32,
+                  "igst": 469.62,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "PA/2888",
+              "typ": "R",
+              "dt": "19-11-2026",
+              "val": 3789.92,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 3211.8,
+                  "igst": 578.12,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "07SAOCC1914H3Z5",
+          "trdnm": "Kulkarni Wholesale",
+          "inv": [
+            {
+              "inum": "KW/4540",
+              "typ": "R",
+              "dt": "14-11-2026",
+              "val": 9980.56,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 9505.3,
+                  "igst": 0.0,
+                  "cgst": 237.63,
+                  "sgst": 237.63,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "32GEUCD4984P1ZA",
+          "trdnm": "Balaji Distributors",
+          "inv": [
+            {
+              "inum": "BD/9234",
+              "typ": "R",
+              "dt": "02-11-2026",
+              "val": 8985.38,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 8557.5,
+                  "igst": 427.88,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "07MFICU4524T3ZW",
+          "trdnm": "Kaur Suppliers",
+          "inv": [
+            {
+              "inum": "KS/2920",
+              "typ": "R",
+              "dt": "03-11-2026",
+              "val": 15302.67,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 14573.97,
+                  "igst": 0.0,
+                  "cgst": 364.35,
+                  "sgst": 364.35,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "07YXIPU4899J1ZS",
+          "trdnm": "Ganga Suppliers",
+          "inv": [
+            {
+              "inum": "GS/4404",
+              "typ": "R",
+              "dt": "07-11-2026",
+              "val": 49477.4,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 41930.0,
+                  "igst": 0.0,
+                  "cgst": 3773.7,
+                  "sgst": 3773.7,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "07WBICA1553J1Z1",
+          "trdnm": "Netlink Fibre Pvt Ltd",
+          "inv": [
+            {
+              "inum": "NF/6454",
+              "typ": "R",
+              "dt": "12-11-2026",
+              "val": 2419.0,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2050.0,
+                  "igst": 0.0,
+                  "cgst": 184.5,
+                  "sgst": 184.5,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "07CFZCD0474L2ZM",
+          "trdnm": "Mutti Caterers",
+          "inv": [
+            {
+              "inum": "MC/444",
+              "typ": "R",
+              "dt": "09-11-2026",
+              "val": 1669.5,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1590.0,
+                  "igst": 0.0,
+                  "cgst": 39.75,
+                  "sgst": 39.75,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": [
+        {
+          "ctin": "07MFICU4524T3ZW",
+          "trdnm": "Kaur Suppliers",
+          "nt": [
+            {
+              "ntnum": "CN-42",
+              "typ": "C",
+              "dt": "28-11-2026",
+              "val": 1251.47,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1191.87,
+                  "igst": 0.0,
+                  "cgst": 29.8,
+                  "sgst": 29.8,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

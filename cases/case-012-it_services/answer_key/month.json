@@ -1,0 +1,492 @@
+{
+  "business": {
+    "name": "Manne Tech Solutions",
+    "gstin": "33CQCFG8462Z3ZD",
+    "state_code": "33",
+    "archetype": "it_services"
+  },
+  "period": "2026-11",
+  "documents": [
+    {
+      "doc_id": "S-INV/2627/0101",
+      "kind": "sales_invoice",
+      "number": "INV/2627/0101",
+      "date": "2026-11-03",
+      "counterparty": {
+        "name": "Annapurna Pvt Ltd",
+        "gstin": "33SEHCY8740W3ZE",
+        "state_code": "33"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "IT design and development se",
+          "hsn": "998314",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "41640.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/sales_01.pdf"
+      }
+    },
+    {
+      "doc_id": "S-INV/2627/0104",
+      "kind": "sales_invoice",
+      "number": "INV/2627/0104",
+      "date": "2026-11-04",
+      "counterparty": {
+        "name": "Kamala Wholesale",
+        "gstin": "36NWYCI1514M1ZF",
+        "state_code": "36"
+      },
+      "place_of_supply": "36",
+      "lines": [
+        {
+          "description": "IT design and development se",
+          "hsn": "998314",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "41220.00"
+        },
+        {
+          "description": "Maintenance and repair servi",
+          "hsn": "9987",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "4260.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/sales_04.pdf"
+      }
+    },
+    {
+      "doc_id": "P-01",
+      "kind": "purchase_invoice",
+      "number": "DD/1821",
+      "date": "2026-11-05",
+      "counterparty": {
+        "name": "Dani Distributors",
+        "gstin": "19FINCN3936Q2ZU",
+        "state_code": "19"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "Laptops and computers",
+          "hsn": "8471",
+          "qty": 2.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "98088.40"
+        },
+        {
+          "description": "Computer parts and accessori",
+          "hsn": "8473",
+          "qty": 2.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "2816.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_01.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "S-B-0001",
+      "kind": "sales_invoice",
+      "number": "B-0001",
+      "date": "2026-11-05",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "33"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "IT design and development se",
+          "hsn": "998314",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "146580.00"
+        },
+        {
+          "description": "Maintenance and repair servi",
+          "hsn": "9987",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "5180.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "doc_id": "P-06",
+      "kind": "purchase_invoice",
+      "number": "NF/298",
+      "date": "2026-11-08",
+      "counterparty": {
+        "name": "Netlink Fibre Pvt Ltd",
+        "gstin": "33OHNCE5711H1ZY",
+        "state_code": "33"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "Broadband Nov 2026",
+          "hsn": "9984",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "1660.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_06.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "S-B-0002",
+      "kind": "sales_invoice",
+      "number": "B-0002",
+      "date": "2026-11-12",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "33"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "IT design and development se",
+          "hsn": "998314",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "25190.00"
+        },
+        {
+          "description": "Maintenance and repair servi",
+          "hsn": "9987",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "5320.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "doc_id": "P-05",
+      "kind": "purchase_invoice",
+      "number": "TW/8558",
+      "date": "2026-11-13",
+      "counterparty": {
+        "name": "Thaman Wholesale",
+        "gstin": "33ZIBPZ9757P2ZG",
+        "state_code": "33"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "Shop rent Nov 2026",
+          "hsn": "997212",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "24170.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_05.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "S-INV/2627/0106",
+      "kind": "sales_invoice",
+      "number": "INV/2627/0106",
+      "date": "2026-11-13",
+      "counterparty": {
+        "name": "Annapurna & Sons",
+        "gstin": "33XNJCA9040W1ZJ",
+        "state_code": "33"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "Maintenance and repair servi",
+          "hsn": "9987",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "4300.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/sales_06.pdf"
+      }
+    },
+    {
+      "doc_id": "P-03",
+      "kind": "purchase_invoice",
+      "number": "GP/3079",
+      "date": "2026-11-14",
+      "counterparty": {
+        "name": "Ganga Pvt Ltd",
+        "gstin": "33TFXCV9567L1ZB",
+        "state_code": "33"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "Laptops and computers",
+          "hsn": "8471",
+          "qty": 2.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "77571.80"
+        },
+        {
+          "description": "Computer parts and accessori",
+          "hsn": "8473",
+          "qty": 1.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "2661.10"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_03.jpg"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "S-INV/2627/0103",
+      "kind": "sales_invoice",
+      "number": "INV/2627/0103",
+      "date": "2026-11-14",
+      "counterparty": {
+        "name": "Navkar Industries",
+        "gstin": "29FLCCC4927T1Z3",
+        "state_code": "29"
+      },
+      "place_of_supply": "29",
+      "lines": [
+        {
+          "description": "IT design and development se",
+          "hsn": "998314",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "123600.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/sales_03.pdf"
+      }
+    },
+    {
+      "doc_id": "P-02",
+      "kind": "purchase_invoice",
+      "number": "DD/5328",
+      "date": "2026-11-15",
+      "counterparty": {
+        "name": "Dani Distributors",
+        "gstin": "19FINCN3936Q2ZU",
+        "state_code": "19"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "Laptops and computers",
+          "hsn": "8471",
+          "qty": 1.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "33304.00"
+        },
+        {
+          "description": "Computer parts and accessori",
+          "hsn": "8473",
+          "qty": 2.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "4746.60"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_02.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "P-08",
+      "kind": "purchase_invoice",
+      "number": "CF/6711",
+      "date": "2026-11-18",
+      "counterparty": {
+        "name": "City Fuels",
+        "gstin": "33SWCCZ0781H1ZL",
+        "state_code": "33"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "Diesel",
+          "hsn": "2710",
+          "qty": 35.0,
+          "uqc": "LTR",
+          "rate": "NONGST",
+          "taxable_value": "3204.60"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_08.jpg"
+      },
+      "in_gstr2b": false
+    },
+    {
+      "doc_id": "P-07",
+      "kind": "purchase_invoice",
+      "number": "BC/5743",
+      "date": "2026-11-20",
+      "counterparty": {
+        "name": "Bala Caterers",
+        "gstin": "33ZFICS4516K2Z9",
+        "state_code": "33"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "Staff lunch",
+          "hsn": "996331",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "5",
+          "taxable_value": "832.85",
+          "itc_blocked": true
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_07.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "P-04",
+      "kind": "purchase_invoice",
+      "number": "ME/7575",
+      "date": "2026-11-21",
+      "counterparty": {
+        "name": "Madan Enterprises",
+        "gstin": "33QBICS5999S3ZK",
+        "state_code": "33"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "Laptops and computers",
+          "hsn": "8471",
+          "qty": 2.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "58222.00"
+        },
+        {
+          "description": "Computer parts and accessori",
+          "hsn": "8473",
+          "qty": 1.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "2065.50"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_04.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "S-INV/2627/0102",
+      "kind": "sales_invoice",
+      "number": "INV/2627/0102",
+      "date": "2026-11-23",
+      "counterparty": {
+        "name": "Kamala Wholesale",
+        "gstin": "36NWYCI1514M1ZF",
+        "state_code": "36"
+      },
+      "place_of_supply": "36",
+      "lines": [
+        {
+          "description": "Maintenance and repair servi",
+          "hsn": "9987",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "1250.00"
+        },
+        {
+          "description": "IT design and development se",
+          "hsn": "998314",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "113040.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/sales_02.pdf"
+      }
+    },
+    {
+      "doc_id": "S-INV/2627/0105",
+      "kind": "sales_invoice",
+      "number": "INV/2627/0105",
+      "date": "2026-11-27",
+      "counterparty": {
+        "name": "Navkar Industries",
+        "gstin": "29FLCCC4927T1Z3",
+        "state_code": "29"
+      },
+      "place_of_supply": "29",
+      "lines": [
+        {
+          "description": "Maintenance and repair servi",
+          "hsn": "9987",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "1830.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/sales_05.pdf"
+      }
+    }
+  ]
+}

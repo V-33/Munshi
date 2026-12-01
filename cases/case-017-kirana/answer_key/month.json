@@ -1,0 +1,2931 @@
+{
+  "business": {
+    "name": "Dhaliwal General Store",
+    "gstin": "27BUOPY5235O2ZI",
+    "state_code": "27",
+    "archetype": "kirana"
+  },
+  "period": "2026-11",
+  "documents": [
+    {
+      "doc_id": "P-13",
+      "kind": "purchase_invoice",
+      "number": "JI/4855",
+      "date": "2026-11-01",
+      "counterparty": {
+        "name": "Jain Industries",
+        "gstin": "27AICPD9528H3Z6",
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Shop rent Nov 2026",
+          "hsn": "997212",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "39450.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_13.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "S-B-0003",
+      "kind": "sales_invoice",
+      "number": "B-0003",
+      "date": "2026-11-01",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Aerated drinks with added su",
+          "hsn": "2202",
+          "qty": 6.0,
+          "uqc": "BTL",
+          "rate": "40",
+          "taxable_value": "382.08"
+        },
+        {
+          "description": "Dried pulses",
+          "hsn": "0713",
+          "qty": 5.0,
+          "uqc": "KGS",
+          "rate": "0",
+          "taxable_value": "652.80"
+        },
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 1.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "115.08"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          6,
+          7,
+          8
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0024",
+      "kind": "sales_invoice",
+      "number": "B-0024",
+      "date": "2026-11-01",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Tea",
+          "hsn": "0902",
+          "qty": 4.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "1812.08"
+        },
+        {
+          "description": "Dried pulses",
+          "hsn": "0713",
+          "qty": 4.0,
+          "uqc": "KGS",
+          "rate": "0",
+          "taxable_value": "540.92"
+        },
+        {
+          "description": "Fresh milk",
+          "hsn": "0401",
+          "qty": 4.0,
+          "uqc": "LTR",
+          "rate": "0",
+          "taxable_value": "222.92"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          46,
+          47,
+          48
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0061",
+      "kind": "sales_invoice",
+      "number": "B-0061",
+      "date": "2026-11-01",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 2.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "61.14"
+        },
+        {
+          "description": "Dried pulses",
+          "hsn": "0713",
+          "qty": 2.0,
+          "uqc": "KGS",
+          "rate": "0",
+          "taxable_value": "194.76"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          115,
+          116
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0018",
+      "kind": "sales_invoice",
+      "number": "B-0018",
+      "date": "2026-11-02",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Sugar",
+          "hsn": "1701",
+          "qty": 4.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "189.20"
+        },
+        {
+          "description": "Fresh milk",
+          "hsn": "0401",
+          "qty": 4.0,
+          "uqc": "LTR",
+          "rate": "0",
+          "taxable_value": "252.28"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          35,
+          36
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0033",
+      "kind": "sales_invoice",
+      "number": "B-0033",
+      "date": "2026-11-02",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Biscuits",
+          "hsn": "1905",
+          "qty": 6.0,
+          "uqc": "PAC",
+          "rate": "5",
+          "taxable_value": "112.44"
+        },
+        {
+          "description": "Toothpaste",
+          "hsn": "3306",
+          "qty": 1.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "52.40"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          65,
+          66
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0058",
+      "kind": "sales_invoice",
+      "number": "B-0058",
+      "date": "2026-11-02",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Biscuits",
+          "hsn": "1905",
+          "qty": 3.0,
+          "uqc": "PAC",
+          "rate": "5",
+          "taxable_value": "91.20"
+        },
+        {
+          "description": "Namkeen and bhujia",
+          "hsn": "2106",
+          "qty": 5.0,
+          "uqc": "PAC",
+          "rate": "5",
+          "taxable_value": "228.30"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          109,
+          110
+        ]
+      }
+    },
+    {
+      "doc_id": "P-08",
+      "kind": "purchase_invoice",
+      "number": "LA/5864",
+      "date": "2026-11-03",
+      "counterparty": {
+        "name": "Leena Agencies",
+        "gstin": "27WINCD1595J1Z2",
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Rice",
+          "hsn": "1006",
+          "qty": 36.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "2609.28"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_08.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "S-B-0022",
+      "kind": "sales_invoice",
+      "number": "B-0022",
+      "date": "2026-11-03",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Ghee and butter",
+          "hsn": "0405",
+          "qty": 1.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "573.20"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          42
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0029",
+      "kind": "sales_invoice",
+      "number": "B-0029",
+      "date": "2026-11-03",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Wheat flour (atta)",
+          "hsn": "1101",
+          "qty": 2.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "94.02"
+        },
+        {
+          "description": "Toothpaste",
+          "hsn": "3306",
+          "qty": 4.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "261.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          58,
+          59
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0041",
+      "kind": "sales_invoice",
+      "number": "B-0041",
+      "date": "2026-11-03",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 3.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "184.65"
+        },
+        {
+          "description": "Toothpaste",
+          "hsn": "3306",
+          "qty": 6.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "378.90"
+        },
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 5.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "628.90"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          81,
+          82,
+          83
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0060",
+      "kind": "sales_invoice",
+      "number": "B-0060",
+      "date": "2026-11-03",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Wheat flour (atta)",
+          "hsn": "1101",
+          "qty": 2.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "78.42"
+        },
+        {
+          "description": "Ghee and butter",
+          "hsn": "0405",
+          "qty": 5.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "2663.65"
+        },
+        {
+          "description": "Fresh milk",
+          "hsn": "0401",
+          "qty": 3.0,
+          "uqc": "LTR",
+          "rate": "0",
+          "taxable_value": "187.08"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          112,
+          113,
+          114
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0014",
+      "kind": "sales_invoice",
+      "number": "B-0014",
+      "date": "2026-11-04",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Tea",
+          "hsn": "0902",
+          "qty": 3.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "1391.46"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          29
+        ]
+      }
+    },
+    {
+      "doc_id": "P-07",
+      "kind": "purchase_invoice",
+      "number": "OP/8406",
+      "date": "2026-11-05",
+      "counterparty": {
+        "name": "Om Pvt Ltd",
+        "gstin": "27VIKCM7238I1ZZ",
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Potatoes",
+          "hsn": "0701",
+          "qty": 120.0,
+          "uqc": "KGS",
+          "rate": "0",
+          "taxable_value": "2887.20"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_07.jpg"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "P-11",
+      "kind": "purchase_invoice",
+      "number": "SE/742",
+      "date": "2026-11-05",
+      "counterparty": {
+        "name": "Sai Enterprises",
+        "gstin": "27WSYCC9724D2ZH",
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Aerated drinks with added su",
+          "hsn": "2202",
+          "qty": 62.0,
+          "uqc": "BTL",
+          "rate": "40",
+          "taxable_value": "4221.58"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_11.jpg"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "P-16",
+      "kind": "purchase_invoice",
+      "number": "BC/621",
+      "date": "2026-11-05",
+      "counterparty": {
+        "name": "Basu Caterers",
+        "gstin": "27FGTCI0569C1ZW",
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Staff lunch",
+          "hsn": "996331",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "5",
+          "taxable_value": "1260.00",
+          "itc_blocked": true
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_16.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "S-B-0006",
+      "kind": "sales_invoice",
+      "number": "B-0006",
+      "date": "2026-11-05",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Potatoes",
+          "hsn": "0701",
+          "qty": 6.0,
+          "uqc": "KGS",
+          "rate": "0",
+          "taxable_value": "202.20"
+        },
+        {
+          "description": "Sugar",
+          "hsn": "1701",
+          "qty": 4.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "173.60"
+        },
+        {
+          "description": "Ghee and butter",
+          "hsn": "0405",
+          "qty": 5.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "3014.30"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          13,
+          14,
+          15
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0008",
+      "kind": "sales_invoice",
+      "number": "B-0008",
+      "date": "2026-11-05",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Fresh milk",
+          "hsn": "0401",
+          "qty": 1.0,
+          "uqc": "LTR",
+          "rate": "0",
+          "taxable_value": "59.23"
+        },
+        {
+          "description": "Biscuits",
+          "hsn": "1905",
+          "qty": 2.0,
+          "uqc": "PAC",
+          "rate": "5",
+          "taxable_value": "48.18"
+        },
+        {
+          "description": "Potatoes",
+          "hsn": "0701",
+          "qty": 2.0,
+          "uqc": "KGS",
+          "rate": "0",
+          "taxable_value": "59.70"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          17,
+          18,
+          19
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0047",
+      "kind": "sales_invoice",
+      "number": "B-0047",
+      "date": "2026-11-05",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Dried pulses",
+          "hsn": "0713",
+          "qty": 4.0,
+          "uqc": "KGS",
+          "rate": "0",
+          "taxable_value": "467.16"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          94
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0053",
+      "kind": "sales_invoice",
+      "number": "B-0053",
+      "date": "2026-11-05",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Tea",
+          "hsn": "0902",
+          "qty": 5.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "2414.05"
+        },
+        {
+          "description": "Fresh milk",
+          "hsn": "0401",
+          "qty": 5.0,
+          "uqc": "LTR",
+          "rate": "0",
+          "taxable_value": "309.90"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          103,
+          104
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0028",
+      "kind": "sales_invoice",
+      "number": "B-0028",
+      "date": "2026-11-06",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Wheat flour (atta)",
+          "hsn": "1101",
+          "qty": 1.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "45.51"
+        },
+        {
+          "description": "Tea",
+          "hsn": "0902",
+          "qty": 2.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "1023.74"
+        },
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 2.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "395.16"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          55,
+          56,
+          57
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0063",
+      "kind": "sales_invoice",
+      "number": "B-0063",
+      "date": "2026-11-06",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Sugar",
+          "hsn": "1701",
+          "qty": 5.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "209.30"
+        },
+        {
+          "description": "Rice",
+          "hsn": "1006",
+          "qty": 4.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "262.76"
+        },
+        {
+          "description": "Namkeen and bhujia",
+          "hsn": "2106",
+          "qty": 6.0,
+          "uqc": "PAC",
+          "rate": "5",
+          "taxable_value": "354.48"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          119,
+          120,
+          121
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0064",
+      "kind": "sales_invoice",
+      "number": "B-0064",
+      "date": "2026-11-06",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Rice",
+          "hsn": "1006",
+          "qty": 3.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "266.88"
+        },
+        {
+          "description": "Aerated drinks with added su",
+          "hsn": "2202",
+          "qty": 2.0,
+          "uqc": "BTL",
+          "rate": "40",
+          "taxable_value": "70.50"
+        },
+        {
+          "description": "Sugar",
+          "hsn": "1701",
+          "qty": 2.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "93.82"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          122,
+          123,
+          124
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0059",
+      "kind": "sales_invoice",
+      "number": "B-0059",
+      "date": "2026-11-07",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Biscuits",
+          "hsn": "1905",
+          "qty": 4.0,
+          "uqc": "PAC",
+          "rate": "5",
+          "taxable_value": "125.60"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          111
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0062",
+      "kind": "sales_invoice",
+      "number": "B-0062",
+      "date": "2026-11-07",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Biscuits",
+          "hsn": "1905",
+          "qty": 3.0,
+          "uqc": "PAC",
+          "rate": "5",
+          "taxable_value": "29.49"
+        },
+        {
+          "description": "Tea",
+          "hsn": "0902",
+          "qty": 5.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "2115.75"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          117,
+          118
+        ]
+      }
+    },
+    {
+      "doc_id": "P-02",
+      "kind": "purchase_invoice",
+      "number": "LA/2419",
+      "date": "2026-11-08",
+      "counterparty": {
+        "name": "Leena Agencies",
+        "gstin": "27WINCD1595J1Z2",
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Aerated drinks with added su",
+          "hsn": "2202",
+          "qty": 56.0,
+          "uqc": "BTL",
+          "rate": "40",
+          "taxable_value": "2546.32"
+        },
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 14.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "2472.96"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_02.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "P-04",
+      "kind": "purchase_invoice",
+      "number": "OP/6929",
+      "date": "2026-11-08",
+      "counterparty": {
+        "name": "Om Pvt Ltd",
+        "gstin": "27VIKCM7238I1ZZ",
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Sugar",
+          "hsn": "1701",
+          "qty": 46.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "1684.06"
+        },
+        {
+          "description": "Biscuits",
+          "hsn": "1905",
+          "qty": 123.0,
+          "uqc": "PAC",
+          "rate": "5",
+          "taxable_value": "1681.41"
+        },
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 36.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "1650.60"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_04.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "P-15",
+      "kind": "purchase_invoice",
+      "number": "P&/5469",
+      "date": "2026-11-08",
+      "counterparty": {
+        "name": "Pradhan & Sons",
+        "gstin": "09HGBCV9849Y2Z6",
+        "state_code": "09"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Plastic packaging (boxes",
+          "hsn": "3923",
+          "qty": 405.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "2871.45"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_15.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "S-B-0038",
+      "kind": "sales_invoice",
+      "number": "B-0038",
+      "date": "2026-11-08",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Ghee and butter",
+          "hsn": "0405",
+          "qty": 6.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "3781.44"
+        },
+        {
+          "description": "Tea",
+          "hsn": "0902",
+          "qty": 1.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "411.63"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          75,
+          76
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0031",
+      "kind": "sales_invoice",
+      "number": "B-0031",
+      "date": "2026-11-09",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Ghee and butter",
+          "hsn": "0405",
+          "qty": 6.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "3696.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          62
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0040",
+      "kind": "sales_invoice",
+      "number": "B-0040",
+      "date": "2026-11-09",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Dried pulses",
+          "hsn": "0713",
+          "qty": 6.0,
+          "uqc": "KGS",
+          "rate": "0",
+          "taxable_value": "597.18"
+        },
+        {
+          "description": "Ghee and butter",
+          "hsn": "0405",
+          "qty": 4.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "2143.24"
+        },
+        {
+          "description": "Toothpaste",
+          "hsn": "3306",
+          "qty": 3.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "214.44"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          78,
+          79,
+          80
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0043",
+      "kind": "sales_invoice",
+      "number": "B-0043",
+      "date": "2026-11-09",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Namkeen and bhujia",
+          "hsn": "2106",
+          "qty": 5.0,
+          "uqc": "PAC",
+          "rate": "5",
+          "taxable_value": "282.35"
+        },
+        {
+          "description": "Toothpaste",
+          "hsn": "3306",
+          "qty": 2.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "190.64"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          86,
+          87
+        ]
+      }
+    },
+    {
+      "doc_id": "P-12",
+      "kind": "purchase_invoice",
+      "number": "CT/9949",
+      "date": "2026-11-10",
+      "counterparty": {
+        "name": "Chaudry Traders",
+        "gstin": "33ULECI6327A2ZV",
+        "state_code": "33"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Rice",
+          "hsn": "1006",
+          "qty": 45.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "3175.20"
+        },
+        {
+          "description": "Fresh milk",
+          "hsn": "0401",
+          "qty": 67.0,
+          "uqc": "LTR",
+          "rate": "0",
+          "taxable_value": "3228.73"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_12.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "S-B-0016",
+      "kind": "sales_invoice",
+      "number": "B-0016",
+      "date": "2026-11-10",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Dried pulses",
+          "hsn": "0713",
+          "qty": 1.0,
+          "uqc": "KGS",
+          "rate": "0",
+          "taxable_value": "108.91"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          31
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0034",
+      "kind": "sales_invoice",
+      "number": "B-0034",
+      "date": "2026-11-10",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Wheat flour (atta)",
+          "hsn": "1101",
+          "qty": 3.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "147.30"
+        },
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 4.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "135.60"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          67,
+          68
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0039",
+      "kind": "sales_invoice",
+      "number": "B-0039",
+      "date": "2026-11-11",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 6.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "1059.66"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          77
+        ]
+      }
+    },
+    {
+      "doc_id": "S-INV/2627/0102",
+      "kind": "sales_invoice",
+      "number": "INV/2627/0102",
+      "date": "2026-11-11",
+      "counterparty": {
+        "name": "Sangha Suppliers",
+        "gstin": "27OKACS7722V2ZI",
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Namkeen and bhujia",
+          "hsn": "2106",
+          "qty": 10.0,
+          "uqc": "PAC",
+          "rate": "5",
+          "taxable_value": "349.90"
+        }
+      ],
+      "source": {
+        "file": "invoices/sales_02.pdf"
+      }
+    },
+    {
+      "doc_id": "S-B-0023",
+      "kind": "sales_invoice",
+      "number": "B-0023",
+      "date": "2026-11-12",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Fresh milk",
+          "hsn": "0401",
+          "qty": 1.0,
+          "uqc": "LTR",
+          "rate": "0",
+          "taxable_value": "64.57"
+        },
+        {
+          "description": "Tea",
+          "hsn": "0902",
+          "qty": 4.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "1543.72"
+        },
+        {
+          "description": "Rice",
+          "hsn": "1006",
+          "qty": 6.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "461.82"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          43,
+          44,
+          45
+        ]
+      }
+    },
+    {
+      "doc_id": "S-INV/2627/0101",
+      "kind": "sales_invoice",
+      "number": "INV/2627/0101",
+      "date": "2026-11-12",
+      "counterparty": {
+        "name": "Ganga Pvt Ltd",
+        "gstin": "09CDICR0733J3ZY",
+        "state_code": "09"
+      },
+      "place_of_supply": "09",
+      "lines": [
+        {
+          "description": "Biscuits",
+          "hsn": "1905",
+          "qty": 25.0,
+          "uqc": "PAC",
+          "rate": "5",
+          "taxable_value": "697.50"
+        },
+        {
+          "description": "Toothpaste",
+          "hsn": "3306",
+          "qty": 30.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "3280.80"
+        }
+      ],
+      "source": {
+        "file": "invoices/sales_01.pdf"
+      }
+    },
+    {
+      "doc_id": "P-01",
+      "kind": "purchase_invoice",
+      "number": "SE/5296",
+      "date": "2026-11-13",
+      "counterparty": {
+        "name": "Sai Enterprises",
+        "gstin": "27WSYCC9724D2ZH",
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Sugar",
+          "hsn": "1701",
+          "qty": 29.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "925.68"
+        },
+        {
+          "description": "Namkeen and bhujia",
+          "hsn": "2106",
+          "qty": 19.0,
+          "uqc": "PAC",
+          "rate": "5",
+          "taxable_value": "891.48"
+        },
+        {
+          "description": "Ghee and butter",
+          "hsn": "0405",
+          "qty": 1.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "501.13"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_01.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "S-B-0020",
+      "kind": "sales_invoice",
+      "number": "B-0020",
+      "date": "2026-11-13",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Rice",
+          "hsn": "1006",
+          "qty": 1.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "75.31"
+        },
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 4.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "860.60"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          39,
+          40
+        ]
+      }
+    },
+    {
+      "doc_id": "P-10",
+      "kind": "purchase_invoice",
+      "number": "OP/2269",
+      "date": "2026-11-14",
+      "counterparty": {
+        "name": "Om Pvt Ltd",
+        "gstin": "27VIKCM7238I1ZZ",
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Biscuits",
+          "hsn": "1905",
+          "qty": 63.0,
+          "uqc": "PAC",
+          "rate": "5",
+          "taxable_value": "1765.89"
+        },
+        {
+          "description": "Rice",
+          "hsn": "1006",
+          "qty": 24.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "1771.68"
+        },
+        {
+          "description": "Wheat flour (atta)",
+          "hsn": "1101",
+          "qty": 40.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "1744.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_10.jpg"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "S-B-0005",
+      "kind": "sales_invoice",
+      "number": "B-0005",
+      "date": "2026-11-14",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Toothpaste",
+          "hsn": "3306",
+          "qty": 4.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "269.40"
+        },
+        {
+          "description": "Rice",
+          "hsn": "1006",
+          "qty": 4.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "275.72"
+        },
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 6.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "819.30"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          10,
+          11,
+          12
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0030",
+      "kind": "sales_invoice",
+      "number": "B-0030",
+      "date": "2026-11-15",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Ghee and butter",
+          "hsn": "0405",
+          "qty": 5.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "3004.00"
+        },
+        {
+          "description": "Sugar",
+          "hsn": "1701",
+          "qty": 6.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "267.42"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          60,
+          61
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0037",
+      "kind": "sales_invoice",
+      "number": "B-0037",
+      "date": "2026-11-15",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Dried pulses",
+          "hsn": "0713",
+          "qty": 1.0,
+          "uqc": "KGS",
+          "rate": "0",
+          "taxable_value": "108.68"
+        },
+        {
+          "description": "Toothpaste",
+          "hsn": "3306",
+          "qty": 3.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "330.00"
+        },
+        {
+          "description": "Biscuits",
+          "hsn": "1905",
+          "qty": 2.0,
+          "uqc": "PAC",
+          "rate": "5",
+          "taxable_value": "65.68"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          72,
+          73,
+          74
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0046",
+      "kind": "sales_invoice",
+      "number": "B-0046",
+      "date": "2026-11-15",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 1.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "121.78"
+        },
+        {
+          "description": "Ghee and butter",
+          "hsn": "0405",
+          "qty": 1.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "540.17"
+        },
+        {
+          "description": "Tea",
+          "hsn": "0902",
+          "qty": 5.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "2254.65"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          91,
+          92,
+          93
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0056",
+      "kind": "sales_invoice",
+      "number": "B-0056",
+      "date": "2026-11-15",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Aerated drinks with added su",
+          "hsn": "2202",
+          "qty": 3.0,
+          "uqc": "BTL",
+          "rate": "40",
+          "taxable_value": "172.68"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          107
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0013",
+      "kind": "sales_invoice",
+      "number": "B-0013",
+      "date": "2026-11-17",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Aerated drinks with added su",
+          "hsn": "2202",
+          "qty": 5.0,
+          "uqc": "BTL",
+          "rate": "40",
+          "taxable_value": "320.75"
+        },
+        {
+          "description": "Fresh milk",
+          "hsn": "0401",
+          "qty": 2.0,
+          "uqc": "LTR",
+          "rate": "0",
+          "taxable_value": "115.92"
+        },
+        {
+          "description": "Sugar",
+          "hsn": "1701",
+          "qty": 1.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "43.83"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          26,
+          27,
+          28
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0035",
+      "kind": "sales_invoice",
+      "number": "B-0035",
+      "date": "2026-11-17",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Namkeen and bhujia",
+          "hsn": "2106",
+          "qty": 4.0,
+          "uqc": "PAC",
+          "rate": "5",
+          "taxable_value": "207.80"
+        },
+        {
+          "description": "Ghee and butter",
+          "hsn": "0405",
+          "qty": 5.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "3125.25"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          69,
+          70
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0048",
+      "kind": "sales_invoice",
+      "number": "B-0048",
+      "date": "2026-11-17",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 6.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "203.76"
+        },
+        {
+          "description": "Aerated drinks with added su",
+          "hsn": "2202",
+          "qty": 1.0,
+          "uqc": "BTL",
+          "rate": "40",
+          "taxable_value": "68.54"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          95,
+          96
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0049",
+      "kind": "sales_invoice",
+      "number": "B-0049",
+      "date": "2026-11-17",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Wheat flour (atta)",
+          "hsn": "1101",
+          "qty": 4.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "176.48"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          97
+        ]
+      }
+    },
+    {
+      "doc_id": "P-09",
+      "kind": "purchase_invoice",
+      "number": "SE/6768",
+      "date": "2026-11-18",
+      "counterparty": {
+        "name": "Sai Enterprises",
+        "gstin": "27WSYCC9724D2ZH",
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Dried pulses",
+          "hsn": "0713",
+          "qty": 21.0,
+          "uqc": "KGS",
+          "rate": "0",
+          "taxable_value": "1640.10"
+        },
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 43.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "1632.28"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_09.jpg"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "P-03",
+      "kind": "purchase_invoice",
+      "number": "P&/9254",
+      "date": "2026-11-19",
+      "counterparty": {
+        "name": "Pradhan & Sons",
+        "gstin": "09HGBCV9849Y2Z6",
+        "state_code": "09"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Sugar",
+          "hsn": "1701",
+          "qty": 135.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "4965.30"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_03.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "P-05",
+      "kind": "purchase_invoice",
+      "number": "CT/6641",
+      "date": "2026-11-19",
+      "counterparty": {
+        "name": "Chaudry Traders",
+        "gstin": "33ULECI6327A2ZV",
+        "state_code": "33"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Potatoes",
+          "hsn": "0701",
+          "qty": 73.0,
+          "uqc": "KGS",
+          "rate": "0",
+          "taxable_value": "1962.24"
+        },
+        {
+          "description": "Dried pulses",
+          "hsn": "0713",
+          "qty": 22.0,
+          "uqc": "KGS",
+          "rate": "0",
+          "taxable_value": "1915.98"
+        },
+        {
+          "description": "Aerated drinks with added su",
+          "hsn": "2202",
+          "qty": 60.0,
+          "uqc": "BTL",
+          "rate": "40",
+          "taxable_value": "1961.40"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_05.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "P-17",
+      "kind": "purchase_invoice",
+      "number": "RR/3203",
+      "date": "2026-11-19",
+      "counterparty": {
+        "name": "Ring Road Fuels",
+        "gstin": "27JPGCJ0644B3ZT",
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Diesel",
+          "hsn": "2710",
+          "qty": 32.0,
+          "uqc": "LTR",
+          "rate": "NONGST",
+          "taxable_value": "2914.88"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_17.jpg"
+      },
+      "in_gstr2b": false
+    },
+    {
+      "doc_id": "S-B-0001",
+      "kind": "sales_invoice",
+      "number": "B-0001",
+      "date": "2026-11-19",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Ghee and butter",
+          "hsn": "0405",
+          "qty": 2.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "1194.86"
+        },
+        {
+          "description": "Wheat flour (atta)",
+          "hsn": "1101",
+          "qty": 3.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "126.24"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0004",
+      "kind": "sales_invoice",
+      "number": "B-0004",
+      "date": "2026-11-19",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 6.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "1307.52"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          9
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0036",
+      "kind": "sales_invoice",
+      "number": "B-0036",
+      "date": "2026-11-19",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 3.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "479.88"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          71
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0045",
+      "kind": "sales_invoice",
+      "number": "B-0045",
+      "date": "2026-11-19",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Biscuits",
+          "hsn": "1905",
+          "qty": 1.0,
+          "uqc": "PAC",
+          "rate": "5",
+          "taxable_value": "17.56"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          90
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0015",
+      "kind": "sales_invoice",
+      "number": "B-0015",
+      "date": "2026-11-20",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Biscuits",
+          "hsn": "1905",
+          "qty": 1.0,
+          "uqc": "PAC",
+          "rate": "5",
+          "taxable_value": "21.39"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          30
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0019",
+      "kind": "sales_invoice",
+      "number": "B-0019",
+      "date": "2026-11-20",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Sugar",
+          "hsn": "1701",
+          "qty": 1.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "43.71"
+        },
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 2.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "57.66"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          37,
+          38
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0021",
+      "kind": "sales_invoice",
+      "number": "B-0021",
+      "date": "2026-11-20",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Potatoes",
+          "hsn": "0701",
+          "qty": 6.0,
+          "uqc": "KGS",
+          "rate": "0",
+          "taxable_value": "182.64"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          41
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0057",
+      "kind": "sales_invoice",
+      "number": "B-0057",
+      "date": "2026-11-21",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 3.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "159.48"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          108
+        ]
+      }
+    },
+    {
+      "doc_id": "P-06",
+      "kind": "purchase_invoice",
+      "number": "OP/2739",
+      "date": "2026-11-22",
+      "counterparty": {
+        "name": "Om Pvt Ltd",
+        "gstin": "27VIKCM7238I1ZZ",
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Ghee and butter",
+          "hsn": "0405",
+          "qty": 6.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "2714.76"
+        },
+        {
+          "description": "Wheat flour (atta)",
+          "hsn": "1101",
+          "qty": 68.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "2768.96"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_06.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "S-B-0027",
+      "kind": "sales_invoice",
+      "number": "B-0027",
+      "date": "2026-11-22",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Sugar",
+          "hsn": "1701",
+          "qty": 4.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "181.68"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          54
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0054",
+      "kind": "sales_invoice",
+      "number": "B-0054",
+      "date": "2026-11-22",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 4.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "123.04"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          105
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0055",
+      "kind": "sales_invoice",
+      "number": "B-0055",
+      "date": "2026-11-22",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 2.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "245.12"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          106
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0025",
+      "kind": "sales_invoice",
+      "number": "B-0025",
+      "date": "2026-11-23",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Toothpaste",
+          "hsn": "3306",
+          "qty": 3.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "166.95"
+        },
+        {
+          "description": "Rice",
+          "hsn": "1006",
+          "qty": 5.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "417.45"
+        },
+        {
+          "description": "Aerated drinks with added su",
+          "hsn": "2202",
+          "qty": 2.0,
+          "uqc": "BTL",
+          "rate": "40",
+          "taxable_value": "76.62"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          49,
+          50,
+          51
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0032",
+      "kind": "sales_invoice",
+      "number": "B-0032",
+      "date": "2026-11-23",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Tea",
+          "hsn": "0902",
+          "qty": 5.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "2024.15"
+        },
+        {
+          "description": "Toothpaste",
+          "hsn": "3306",
+          "qty": 6.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "290.52"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          63,
+          64
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0042",
+      "kind": "sales_invoice",
+      "number": "B-0042",
+      "date": "2026-11-24",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Sugar",
+          "hsn": "1701",
+          "qty": 6.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "258.42"
+        },
+        {
+          "description": "Tea",
+          "hsn": "0902",
+          "qty": 5.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "2435.80"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          84,
+          85
+        ]
+      }
+    },
+    {
+      "doc_id": "P-14",
+      "kind": "purchase_invoice",
+      "number": "NF/4566",
+      "date": "2026-11-25",
+      "counterparty": {
+        "name": "Netlink Fibre Pvt Ltd",
+        "gstin": "27HHACV4033V3Z2",
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Broadband Nov 2026",
+          "hsn": "9984",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "2360.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_14.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "S-B-0011",
+      "kind": "sales_invoice",
+      "number": "B-0011",
+      "date": "2026-11-25",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 6.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "220.92"
+        },
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 2.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "282.46"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          22,
+          23
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0026",
+      "kind": "sales_invoice",
+      "number": "B-0026",
+      "date": "2026-11-25",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Wheat flour (atta)",
+          "hsn": "1101",
+          "qty": 1.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "38.11"
+        },
+        {
+          "description": "Toothpaste",
+          "hsn": "3306",
+          "qty": 2.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "110.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          52,
+          53
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0007",
+      "kind": "sales_invoice",
+      "number": "B-0007",
+      "date": "2026-11-26",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Namkeen and bhujia",
+          "hsn": "2106",
+          "qty": 1.0,
+          "uqc": "PAC",
+          "rate": "5",
+          "taxable_value": "27.28"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          16
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0010",
+      "kind": "sales_invoice",
+      "number": "B-0010",
+      "date": "2026-11-26",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 2.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "282.50"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          21
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0050",
+      "kind": "sales_invoice",
+      "number": "B-0050",
+      "date": "2026-11-28",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Fresh milk",
+          "hsn": "0401",
+          "qty": 1.0,
+          "uqc": "LTR",
+          "rate": "0",
+          "taxable_value": "58.48"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          98
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0051",
+      "kind": "sales_invoice",
+      "number": "B-0051",
+      "date": "2026-11-28",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 5.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "263.75"
+        },
+        {
+          "description": "Biscuits",
+          "hsn": "1905",
+          "qty": 6.0,
+          "uqc": "PAC",
+          "rate": "5",
+          "taxable_value": "174.30"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          99,
+          100
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0002",
+      "kind": "sales_invoice",
+      "number": "B-0002",
+      "date": "2026-11-29",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Biscuits",
+          "hsn": "1905",
+          "qty": 5.0,
+          "uqc": "PAC",
+          "rate": "5",
+          "taxable_value": "169.45"
+        },
+        {
+          "description": "Ghee and butter",
+          "hsn": "0405",
+          "qty": 2.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "1226.64"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0009",
+      "kind": "sales_invoice",
+      "number": "B-0009",
+      "date": "2026-11-29",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Sugar",
+          "hsn": "1701",
+          "qty": 5.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "233.65"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          20
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0012",
+      "kind": "sales_invoice",
+      "number": "B-0012",
+      "date": "2026-11-30",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Namkeen and bhujia",
+          "hsn": "2106",
+          "qty": 6.0,
+          "uqc": "PAC",
+          "rate": "5",
+          "taxable_value": "181.86"
+        },
+        {
+          "description": "Biscuits",
+          "hsn": "1905",
+          "qty": 1.0,
+          "uqc": "PAC",
+          "rate": "5",
+          "taxable_value": "9.71"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          24,
+          25
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0017",
+      "kind": "sales_invoice",
+      "number": "B-0017",
+      "date": "2026-11-30",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Rice",
+          "hsn": "1006",
+          "qty": 5.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "312.15"
+        },
+        {
+          "description": "Fresh milk",
+          "hsn": "0401",
+          "qty": 1.0,
+          "uqc": "LTR",
+          "rate": "0",
+          "taxable_value": "66.19"
+        },
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 4.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "244.28"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0044",
+      "kind": "sales_invoice",
+      "number": "B-0044",
+      "date": "2026-11-30",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Aerated drinks with added su",
+          "hsn": "2202",
+          "qty": 5.0,
+          "uqc": "BTL",
+          "rate": "40",
+          "taxable_value": "243.55"
+        },
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 1.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "49.08"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0052",
+      "kind": "sales_invoice",
+      "number": "B-0052",
+      "date": "2026-11-30",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Rice",
+          "hsn": "1006",
+          "qty": 1.0,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "59.27"
+        },
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 1.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "29.94"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          101,
+          102
+        ]
+      }
+    }
+  ]
+}

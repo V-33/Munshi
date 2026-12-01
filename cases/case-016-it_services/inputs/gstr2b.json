@@ -1,0 +1,201 @@
+{
+  "data": {
+    "gstin": "24CDEFC4916P3ZY",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "24YDNCI3128M3ZF",
+          "trdnm": "Sai Agencies",
+          "inv": [
+            {
+              "inum": "SA/9780",
+              "typ": "R",
+              "dt": "16-11-2026",
+              "val": 99183.96,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 84054.2,
+                  "igst": 0.0,
+                  "cgst": 7564.88,
+                  "sgst": 7564.88,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24XQMCW6503F2ZR",
+          "trdnm": "Harrison & Sons",
+          "inv": [
+            {
+              "inum": "H&/8641",
+              "typ": "R",
+              "dt": "14-11-2026",
+              "val": 87561.42,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 74204.6,
+                  "igst": 0.0,
+                  "cgst": 6678.41,
+                  "sgst": 6678.41,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24IMBCH7649L2ZA",
+          "trdnm": "Karnik Distributors",
+          "inv": [
+            {
+              "inum": "KD/2302",
+              "typ": "R",
+              "dt": "26-11-2026",
+              "val": 123230.94,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 104433.0,
+                  "igst": 0.0,
+                  "cgst": 9398.97,
+                  "sgst": 9398.97,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29EDKCG2025A3ZP",
+          "trdnm": "Bhardwaj Industries",
+          "inv": [
+            {
+              "inum": "BI/8356",
+              "typ": "R",
+              "dt": "07-11-2026",
+              "val": 98824.52,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 83749.6,
+                  "igst": 15074.92,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24MPMPE7423R1Z2",
+          "trdnm": "Rege Pvt Ltd",
+          "inv": [
+            {
+              "inum": "RP/998",
+              "typ": "R",
+              "dt": "21-11-2026",
+              "val": 32827.6,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 27820.0,
+                  "igst": 0.0,
+                  "cgst": 2503.8,
+                  "sgst": 2503.8,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24LGRCZ8218C3ZD",
+          "trdnm": "Netlink Fibre Pvt Ltd",
+          "inv": [
+            {
+              "inum": "NF/8533",
+              "typ": "R",
+              "dt": "07-11-2026",
+              "val": 2702.2,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2290.0,
+                  "igst": 0.0,
+                  "cgst": 206.1,
+                  "sgst": 206.1,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": [
+        {
+          "ctin": "24IMBCH7649L2ZA",
+          "trdnm": "Karnik Distributors",
+          "nt": [
+            {
+              "ntnum": "CN-71",
+              "typ": "C",
+              "dt": "28-11-2026",
+              "val": 2850.88,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2416.0,
+                  "igst": 0.0,
+                  "cgst": 217.44,
+                  "sgst": 217.44,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "data": {
+    "gstin": "24PHAFU9588W2Z0",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "33BQNCI0576H2ZI",
+          "trdnm": "Ganesh Marketing",
+          "inv": [
+            {
+              "inum": "GM/7544",
+              "typ": "R",
+              "dt": "03-11-2026",
+              "val": 62895.88,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 53301.6,
+                  "igst": 9594.28,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "GM/9388",
+              "typ": "R",
+              "dt": "13-11-2026",
+              "val": 38874.87,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 32944.8,
+                  "igst": 5930.07,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "GM/5134",
+              "typ": "R",
+              "dt": "15-11-2026",
+              "val": 77253.73,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 65469.26,
+                  "igst": 11784.47,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24TRKPW2301Z1ZC",
+          "trdnm": "Navkar Distributors",
+          "inv": [
+            {
+              "inum": "ND/1198",
+              "typ": "R",
+              "dt": "17-11-2026",
+              "val": 37689.2,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 31940.0,
+                  "igst": 0.0,
+                  "cgst": 2874.6,
+                  "sgst": 2874.6,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24CMHCS8989L2ZM",
+          "trdnm": "Netlink Fibre Pvt Ltd",
+          "inv": [
+            {
+              "inum": "NF/995",
+              "typ": "R",
+              "dt": "24-11-2026",
+              "val": 1652.0,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1400.0,
+                  "igst": 0.0,
+                  "cgst": 126.0,
+                  "sgst": 126.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24IOOCS0468G3Z5",
+          "trdnm": "Dass Caterers",
+          "inv": [
+            {
+              "inum": "DC/541",
+              "typ": "R",
+              "dt": "03-11-2026",
+              "val": 1659.0,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1580.0,
+                  "igst": 0.0,
+                  "cgst": 39.5,
+                  "sgst": 39.5,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": [
+        {
+          "ctin": "33BQNCI0576H2ZI",
+          "trdnm": "Ganesh Marketing",
+          "nt": [
+            {
+              "ntnum": "CN-90",
+              "typ": "C",
+              "dt": "28-11-2026",
+              "val": 693.64,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 587.83,
+                  "igst": 105.81,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

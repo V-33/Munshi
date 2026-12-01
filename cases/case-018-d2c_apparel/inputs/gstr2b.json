@@ -1,0 +1,264 @@
+{
+  "data": {
+    "gstin": "33FSGFU7277U3ZV",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "33SQOCT2460B3Z5",
+          "trdnm": "Ratta Agencies",
+          "inv": [
+            {
+              "inum": "RA/9969",
+              "typ": "R",
+              "dt": "21-11-2026",
+              "val": 13579.04,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 12932.42,
+                  "igst": 0.0,
+                  "cgst": 323.31,
+                  "sgst": 323.31,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "RA/2351",
+              "typ": "R",
+              "dt": "07-11-2026",
+              "val": 6508.27,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 6198.35,
+                  "igst": 0.0,
+                  "cgst": 154.96,
+                  "sgst": 154.96,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "08JYBCA4161P2ZT",
+          "trdnm": "Shree Distributors",
+          "inv": [
+            {
+              "inum": "SD/3697",
+              "typ": "R",
+              "dt": "24-11-2026",
+              "val": 13638.59,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 12989.13,
+                  "igst": 649.46,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "SD/2122",
+              "typ": "R",
+              "dt": "09-11-2026",
+              "val": 9118.08,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 8683.88,
+                  "igst": 434.2,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33SKICF3457H1ZK",
+          "trdnm": "Lakshmi & Sons",
+          "inv": [
+            {
+              "inum": "L&/8560",
+              "typ": "R",
+              "dt": "08-11-2026",
+              "val": 17980.57,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 17124.35,
+                  "igst": 0.0,
+                  "cgst": 428.11,
+                  "sgst": 428.11,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27EOBCY6425H1Z9",
+          "trdnm": "Mugdha Marketing",
+          "inv": [
+            {
+              "inum": "MM/6073",
+              "typ": "R",
+              "dt": "05-11-2026",
+              "val": 8196.78,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 7806.46,
+                  "igst": 390.32,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "MM/9626",
+              "typ": "R",
+              "dt": "09-11-2026",
+              "val": 10656.81,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 10149.35,
+                  "igst": 507.46,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33VVEPZ2138B1Z8",
+          "trdnm": "Ekalinga Agencies",
+          "inv": [
+            {
+              "inum": "EA/7786",
+              "typ": "R",
+              "dt": "03-11-2026",
+              "val": 25818.4,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 21880.0,
+                  "igst": 0.0,
+                  "cgst": 1969.2,
+                  "sgst": 1969.2,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33UDDCK2611B3ZL",
+          "trdnm": "Skyline Broadband Pvt Ltd",
+          "inv": [
+            {
+              "inum": "SB/7978",
+              "typ": "R",
+              "dt": "14-11-2026",
+              "val": 2206.6,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1870.0,
+                  "igst": 0.0,
+                  "cgst": 168.3,
+                  "sgst": 168.3,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33XYJCZ9171R2Z9",
+          "trdnm": "Lakshmi Distributors",
+          "inv": [
+            {
+              "inum": "LD/4177",
+              "typ": "R",
+              "dt": "10-11-2026",
+              "val": 2031.8,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1721.86,
+                  "igst": 0.0,
+                  "cgst": 154.97,
+                  "sgst": 154.97,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": []
+    }
+  }
+}

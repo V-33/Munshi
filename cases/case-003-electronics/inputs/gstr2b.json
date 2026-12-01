@@ -1,0 +1,285 @@
+{
+  "data": {
+    "gstin": "07GWOFI7216G3ZR",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "32SGMCI8376G1ZE",
+          "trdnm": "Ganesh Pvt Ltd",
+          "inv": [
+            {
+              "inum": "GP/3479",
+              "typ": "R",
+              "dt": "24-11-2026",
+              "val": 186683.8,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 158206.6,
+                  "igst": 28477.2,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "GP/9202",
+              "typ": "R",
+              "dt": "24-11-2026",
+              "val": 157757.62,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 133692.9,
+                  "igst": 24064.72,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "GP/1507",
+              "typ": "R",
+              "dt": "09-11-2026",
+              "val": 335124.72,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 284004.0,
+                  "igst": 51120.72,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "GP/9363",
+              "typ": "R",
+              "dt": "26-11-2026",
+              "val": 383612.33,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 325095.2,
+                  "igst": 58517.13,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "07ZPICU1919T1ZZ",
+          "trdnm": "Shree Suppliers",
+          "inv": [
+            {
+              "inum": "SS/8412",
+              "typ": "R",
+              "dt": "06-11-2026",
+              "val": 294381.58,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 249475.9,
+                  "igst": 0.0,
+                  "cgst": 22452.84,
+                  "sgst": 22452.84,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "07KJFCG2907R1ZD",
+          "trdnm": "Chopra Agencies",
+          "inv": [
+            {
+              "inum": "CA/9896",
+              "typ": "R",
+              "dt": "02-11-2026",
+              "val": 373268.92,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 316329.6,
+                  "igst": 0.0,
+                  "cgst": 28469.66,
+                  "sgst": 28469.66,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "07ZPCCQ1666V2Z0",
+          "trdnm": "Mann Distributors",
+          "inv": [
+            {
+              "inum": "MD/4927",
+              "typ": "R",
+              "dt": "22-11-2026",
+              "val": 320767.18,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 271836.6,
+                  "igst": 0.0,
+                  "cgst": 24465.29,
+                  "sgst": 24465.29,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "MD/3414",
+              "typ": "R",
+              "dt": "16-11-2026",
+              "val": 172313.04,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 146028.0,
+                  "igst": 0.0,
+                  "cgst": 13142.52,
+                  "sgst": 13142.52,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "07UNGPR3697K1ZP",
+          "trdnm": "Ranganathan Enterprises",
+          "inv": [
+            {
+              "inum": "RE/3738",
+              "typ": "R",
+              "dt": "05-11-2026",
+              "val": 23824.2,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 20190.0,
+                  "igst": 0.0,
+                  "cgst": 1817.1,
+                  "sgst": 1817.1,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "07EPHCP3007Q1Z5",
+          "trdnm": "Netlink Fibre Pvt Ltd",
+          "inv": [
+            {
+              "inum": "NF/3717",
+              "typ": "R",
+              "dt": "23-11-2026",
+              "val": 1191.8,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1010.0,
+                  "igst": 0.0,
+                  "cgst": 90.9,
+                  "sgst": 90.9,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": [
+        {
+          "ctin": "32SGMCI8376G1ZE",
+          "trdnm": "Ganesh Pvt Ltd",
+          "nt": [
+            {
+              "ntnum": "CN-12",
+              "typ": "C",
+              "dt": "28-11-2026",
+              "val": 34056.69,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 28861.6,
+                  "igst": 5195.09,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

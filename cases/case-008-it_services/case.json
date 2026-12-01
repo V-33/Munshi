@@ -1,0 +1,7 @@
+{
+  "case_id": "case-008-it_services",
+  "seed": 949316403,
+  "archetype": "it_services",
+  "mess": 1.0,
+  "generator": "datagen v1"
+}

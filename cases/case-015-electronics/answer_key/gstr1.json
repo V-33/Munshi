@@ -1,0 +1,376 @@
+{
+  "gstin": "27MEZFB3405A3Z1",
+  "fp": "112026",
+  "b2b": [
+    {
+      "ctin": "09TJFCP0119T2ZU",
+      "inv": [
+        {
+          "inum": "INV/2627/0102",
+          "idt": "28-11-2026",
+          "val": 345716.4,
+          "pos": "09",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18.0,
+                "txval": 292980.0,
+                "iamt": 52736.4,
+                "camt": 0.0,
+                "samt": 0.0,
+                "csamt": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ctin": "27JNVCQ7985T1ZM",
+      "inv": [
+        {
+          "inum": "INV/2627/0101",
+          "idt": "05-11-2026",
+          "val": 43966.8,
+          "pos": "27",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18.0,
+                "txval": 37260.0,
+                "iamt": 0.0,
+                "camt": 3353.4,
+                "samt": 3353.4,
+                "csamt": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "INV/2627/0104",
+          "idt": "06-11-2026",
+          "val": 124844.0,
+          "pos": "27",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18.0,
+                "txval": 105800.0,
+                "iamt": 0.0,
+                "camt": 9522.0,
+                "samt": 9522.0,
+                "csamt": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ctin": "29IGMCG0371O1ZH",
+      "inv": [
+        {
+          "inum": "INV/2627/0103",
+          "idt": "11-11-2026",
+          "val": 484791.2,
+          "pos": "29",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18.0,
+                "txval": 410840.0,
+                "iamt": 73951.2,
+                "camt": 0.0,
+                "samt": 0.0,
+                "csamt": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "b2cl": [
+    {
+      "pos": "33",
+      "inv": [
+        {
+          "inum": "B-0024",
+          "idt": "29-11-2026",
+          "val": 135888.8,
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18.0,
+                "txval": 115160.0,
+                "iamt": 20728.8,
+                "camt": 0.0,
+                "samt": 0.0,
+                "csamt": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pos": "36",
+      "inv": [
+        {
+          "inum": "B-0028",
+          "idt": "29-11-2026",
+          "val": 135015.6,
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18.0,
+                "txval": 114420.0,
+                "iamt": 20595.6,
+                "camt": 0.0,
+                "samt": 0.0,
+                "csamt": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "b2cs": [
+    {
+      "sply_ty": "INTER",
+      "pos": "07",
+      "typ": "OE",
+      "rt": 18.0,
+      "txval": 73280.0,
+      "iamt": 13190.4,
+      "camt": 0.0,
+      "samt": 0.0,
+      "csamt": 0.0
+    },
+    {
+      "sply_ty": "INTER",
+      "pos": "09",
+      "typ": "OE",
+      "rt": 18.0,
+      "txval": 17180.0,
+      "iamt": 3092.4,
+      "camt": 0.0,
+      "samt": 0.0,
+      "csamt": 0.0
+    },
+    {
+      "sply_ty": "INTER",
+      "pos": "33",
+      "typ": "OE",
+      "rt": 18.0,
+      "txval": 116640.0,
+      "iamt": 20995.2,
+      "camt": 0.0,
+      "samt": 0.0,
+      "csamt": 0.0
+    },
+    {
+      "sply_ty": "INTER",
+      "pos": "36",
+      "typ": "OE",
+      "rt": 18.0,
+      "txval": 117290.0,
+      "iamt": 21112.2,
+      "camt": 0.0,
+      "samt": 0.0,
+      "csamt": 0.0
+    },
+    {
+      "sply_ty": "INTRA",
+      "pos": "27",
+      "typ": "OE",
+      "rt": 18.0,
+      "txval": 1700230.36,
+      "iamt": 0.0,
+      "camt": 153020.73,
+      "samt": 153020.73,
+      "csamt": 0.0
+    }
+  ],
+  "cdnr": [],
+  "nil": {
+    "inv": []
+  },
+  "hsn": {
+    "hsn_b2b": [
+      {
+        "num": 1,
+        "hsn_sc": "8415",
+        "desc": "Air conditioners",
+        "uqc": "NOS",
+        "qty": 8.0,
+        "rt": 18.0,
+        "txval": 231360.0,
+        "iamt": 41644.8,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0.0
+      },
+      {
+        "num": 2,
+        "hsn_sc": "8443",
+        "desc": "Printers",
+        "uqc": "NOS",
+        "qty": 14.0,
+        "rt": 18.0,
+        "txval": 167780.0,
+        "iamt": 30200.4,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0.0
+      },
+      {
+        "num": 3,
+        "hsn_sc": "8471",
+        "desc": "Laptops and computers",
+        "uqc": "NOS",
+        "qty": 6.0,
+        "rt": 18.0,
+        "txval": 304680.0,
+        "iamt": 54842.4,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0.0
+      },
+      {
+        "num": 4,
+        "hsn_sc": "8517",
+        "desc": "Mobile phones",
+        "uqc": "NOS",
+        "qty": 3.0,
+        "rt": 18.0,
+        "txval": 37260.0,
+        "iamt": 0.0,
+        "camt": 3353.4,
+        "samt": 3353.4,
+        "csamt": 0.0
+      },
+      {
+        "num": 5,
+        "hsn_sc": "8528",
+        "desc": "Television sets",
+        "uqc": "NOS",
+        "qty": 4.0,
+        "rt": 18.0,
+        "txval": 105800.0,
+        "iamt": 0.0,
+        "camt": 9522.0,
+        "samt": 9522.0,
+        "csamt": 0.0
+      }
+    ],
+    "hsn_b2c": [
+      {
+        "num": 1,
+        "hsn_sc": "8415",
+        "desc": "Air conditioners",
+        "uqc": "NOS",
+        "qty": 13.0,
+        "rt": 18.0,
+        "txval": 381120.0,
+        "iamt": 6118.2,
+        "camt": 31241.7,
+        "samt": 31241.7,
+        "csamt": 0.0
+      },
+      {
+        "num": 2,
+        "hsn_sc": "8443",
+        "desc": "Printers",
+        "uqc": "NOS",
+        "qty": 18.0,
+        "rt": 18.0,
+        "txval": 191890.0,
+        "iamt": 11376.0,
+        "camt": 11582.1,
+        "samt": 11582.1,
+        "csamt": 0.0
+      },
+      {
+        "num": 3,
+        "hsn_sc": "8471",
+        "desc": "Laptops and computers",
+        "uqc": "NOS",
+        "qty": 15.0,
+        "rt": 18.0,
+        "txval": 803070.0,
+        "iamt": 45142.2,
+        "camt": 49705.2,
+        "samt": 49705.2,
+        "csamt": 0.0
+      },
+      {
+        "num": 4,
+        "hsn_sc": "8473",
+        "desc": "Computer parts and accessori",
+        "uqc": "NOS",
+        "qty": 18.0,
+        "rt": 18.0,
+        "txval": 37120.0,
+        "iamt": 1535.4,
+        "camt": 2573.1,
+        "samt": 2573.1,
+        "csamt": 0.0
+      },
+      {
+        "num": 5,
+        "hsn_sc": "8517",
+        "desc": "Mobile phones",
+        "uqc": "NOS",
+        "qty": 19.0,
+        "rt": 18.0,
+        "txval": 288540.0,
+        "iamt": 17643.6,
+        "camt": 17146.8,
+        "samt": 17146.8,
+        "csamt": 0.0
+      },
+      {
+        "num": 6,
+        "hsn_sc": "8528",
+        "desc": "Television sets",
+        "uqc": "NOS",
+        "qty": 18.0,
+        "rt": 18.0,
+        "txval": 523760.0,
+        "iamt": 16992.0,
+        "camt": 38642.4,
+        "samt": 38642.4,
+        "csamt": 0.0
+      },
+      {
+        "num": 7,
+        "hsn_sc": "9987",
+        "desc": "Maintenance and repair servi",
+        "uqc": "OTH",
+        "qty": 9.0,
+        "rt": 18.0,
+        "txval": 28700.36,
+        "iamt": 907.2,
+        "camt": 2129.43,
+        "samt": 2129.43,
+        "csamt": 0.0
+      }
+    ]
+  }
+}

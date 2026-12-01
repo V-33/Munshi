@@ -1,0 +1,424 @@
+{
+  "data": {
+    "gstin": "29AAJPH0755J2ZH",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "27CCBCJ8492A3ZC",
+          "trdnm": "Sai & Sons",
+          "inv": [
+            {
+              "inum": "S&/4853",
+              "typ": "R",
+              "dt": "13-11-2026",
+              "val": 7745.35,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 7376.53,
+                  "igst": 368.82,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "S&/6340",
+              "typ": "R",
+              "dt": "14-11-2026",
+              "val": 5589.81,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 3587.94,
+                  "igst": 179.39,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "S&/7626",
+              "typ": "R",
+              "dt": "21-11-2026",
+              "val": 9034.18,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 8603.98,
+                  "igst": 430.2,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29EPFCE6536I2ZB",
+          "trdnm": "Shree & Sons",
+          "inv": [
+            {
+              "inum": "S&/5591",
+              "typ": "R",
+              "dt": "22-11-2026",
+              "val": 7110.61,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": []
+            },
+            {
+              "inum": "S&/4976",
+              "typ": "R",
+              "dt": "13-11-2026",
+              "val": 7470.35,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 2450.11,
+                  "igst": 0.0,
+                  "cgst": 61.25,
+                  "sgst": 61.25,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29WVNCU2498C3Z0",
+          "trdnm": "Shanker Marketing",
+          "inv": [
+            {
+              "inum": "SM/4013",
+              "typ": "R",
+              "dt": "15-11-2026",
+              "val": 5674.18,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": []
+            },
+            {
+              "inum": "SM/5457",
+              "typ": "R",
+              "dt": "03-11-2026",
+              "val": 7309.34,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 6961.26,
+                  "igst": 0.0,
+                  "cgst": 174.04,
+                  "sgst": 174.04,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "SM/9275",
+              "typ": "R",
+              "dt": "24-11-2026",
+              "val": 3250.8,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 3096.0,
+                  "igst": 0.0,
+                  "cgst": 77.4,
+                  "sgst": 77.4,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29KKLCT4684J2ZN",
+          "trdnm": "Shree Wholesale",
+          "inv": [
+            {
+              "inum": "SW/3972",
+              "typ": "R",
+              "dt": "07-11-2026",
+              "val": 4838.18,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 2349.4,
+                  "igst": 0.0,
+                  "cgst": 58.74,
+                  "sgst": 58.74,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "SW/6146",
+              "typ": "R",
+              "dt": "15-11-2026",
+              "val": 7973.01,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 3746.05,
+                  "igst": 0.0,
+                  "cgst": 93.65,
+                  "sgst": 93.65,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "SW/6982",
+              "typ": "R",
+              "dt": "06-11-2026",
+              "val": 5683.56,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 5412.9,
+                  "igst": 0.0,
+                  "cgst": 135.33,
+                  "sgst": 135.33,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "SW/327",
+              "typ": "R",
+              "dt": "18-11-2026",
+              "val": 4122.54,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 3926.22,
+                  "igst": 0.0,
+                  "cgst": 98.16,
+                  "sgst": 98.16,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29DNYCR6370V1ZV",
+          "trdnm": "Batta Industries",
+          "inv": [
+            {
+              "inum": "BI/3438",
+              "typ": "R",
+              "dt": "04-11-2026",
+              "val": 5939.7,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 5656.86,
+                  "igst": 0.0,
+                  "cgst": 141.42,
+                  "sgst": 141.42,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "BI/7041",
+              "typ": "R",
+              "dt": "13-11-2026",
+              "val": 1182.0,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1001.7,
+                  "igst": 0.0,
+                  "cgst": 90.15,
+                  "sgst": 90.15,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "09XPSCB5848C1ZT",
+          "trdnm": "Mani Suppliers",
+          "inv": [
+            {
+              "inum": "MS/2066",
+              "typ": "R",
+              "dt": "13-11-2026",
+              "val": 3066.63,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1953.17,
+                  "igst": 97.66,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29VQEPU7021Z3ZX",
+          "trdnm": "Mitra Marketing",
+          "inv": [
+            {
+              "inum": "MM/4792",
+              "typ": "R",
+              "dt": "09-11-2026",
+              "val": 41465.2,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 35140.0,
+                  "igst": 0.0,
+                  "cgst": 3162.6,
+                  "sgst": 3162.6,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29OVYCQ7428W2Z1",
+          "trdnm": "Netlink Fibre Pvt Ltd",
+          "inv": [
+            {
+              "inum": "NF/1712",
+              "typ": "R",
+              "dt": "12-11-2026",
+              "val": 2478.0,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2100.0,
+                  "igst": 0.0,
+                  "cgst": 189.0,
+                  "sgst": 189.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29ZXICM4189T1Z9",
+          "trdnm": "Verma Caterers",
+          "inv": [
+            {
+              "inum": "VC/2882",
+              "typ": "R",
+              "dt": "01-11-2026",
+              "val": 1869.0,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1780.0,
+                  "igst": 0.0,
+                  "cgst": 44.5,
+                  "sgst": 44.5,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": []
+    }
+  }
+}

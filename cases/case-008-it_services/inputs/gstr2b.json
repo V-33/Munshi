@@ -1,0 +1,120 @@
+{
+  "data": {
+    "gstin": "29VBQFR4476Y3ZT",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "27DHACE2414T2ZV",
+          "trdnm": "Sai Suppliers",
+          "inv": [
+            {
+              "inum": "SS/3429",
+              "typ": "R",
+              "dt": "22-11-2026",
+              "val": 3173.26,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2689.2,
+                  "igst": 484.06,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29XQRPK1559D1ZW",
+          "trdnm": "Kaveri & Sons",
+          "inv": [
+            {
+              "inum": "K&/8650",
+              "typ": "R",
+              "dt": "08-11-2026",
+              "val": 37524.0,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 31800.0,
+                  "igst": 0.0,
+                  "cgst": 2862.0,
+                  "sgst": 2862.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29RGMCK1235L2ZC",
+          "trdnm": "Skyline Broadband Pvt Ltd",
+          "inv": [
+            {
+              "inum": "SB/8553",
+              "typ": "R",
+              "dt": "12-11-2026",
+              "val": 2855.6,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2420.0,
+                  "igst": 0.0,
+                  "cgst": 217.8,
+                  "sgst": 217.8,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": [
+        {
+          "ctin": "27DHACE2414T2ZV",
+          "trdnm": "Sai Suppliers",
+          "nt": [
+            {
+              "ntnum": "CN-13",
+              "typ": "C",
+              "dt": "28-11-2026",
+              "val": 1586.63,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1344.6,
+                  "igst": 242.03,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,395 @@
+{
+  "data": {
+    "gstin": "27BUOPY5235O2ZI",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "27WSYCC9724D2ZH",
+          "trdnm": "Sai Enterprises",
+          "inv": [
+            {
+              "inum": "SE/5296",
+              "typ": "R",
+              "dt": "13-11-2026",
+              "val": 2434.21,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 2318.29,
+                  "igst": 0.0,
+                  "cgst": 57.96,
+                  "sgst": 57.96,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "SE/6768",
+              "typ": "R",
+              "dt": "18-11-2026",
+              "val": 3354.0,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1632.28,
+                  "igst": 0.0,
+                  "cgst": 40.81,
+                  "sgst": 40.81,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "SE/742",
+              "typ": "R",
+              "dt": "05-11-2026",
+              "val": 5910.22,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 40.0,
+                  "txval": 4221.58,
+                  "igst": 0.0,
+                  "cgst": 844.32,
+                  "sgst": 844.32,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27WINCD1595J1Z2",
+          "trdnm": "Leena Agencies",
+          "inv": [
+            {
+              "inum": "LA/2419",
+              "typ": "R",
+              "dt": "08-11-2026",
+              "val": 6161.44,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 40.0,
+                  "txval": 2546.32,
+                  "igst": 0.0,
+                  "cgst": 509.26,
+                  "sgst": 509.26,
+                  "cess": 0.0
+                },
+                {
+                  "num": 2,
+                  "rt": 5.0,
+                  "txval": 2472.96,
+                  "igst": 0.0,
+                  "cgst": 61.82,
+                  "sgst": 61.82,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "LA/5864",
+              "typ": "R",
+              "dt": "03-11-2026",
+              "val": 2739.74,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 2609.28,
+                  "igst": 0.0,
+                  "cgst": 65.23,
+                  "sgst": 65.23,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "09HGBCV9849Y2Z6",
+          "trdnm": "Pradhan & Sons",
+          "inv": [
+            {
+              "inum": "P&/9254",
+              "typ": "R",
+              "dt": "19-11-2026",
+              "val": 5213.57,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 4965.3,
+                  "igst": 248.27,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "P&/5469",
+              "typ": "R",
+              "dt": "08-11-2026",
+              "val": 3388.31,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2871.45,
+                  "igst": 516.86,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27VIKCM7238I1ZZ",
+          "trdnm": "Om Pvt Ltd",
+          "inv": [
+            {
+              "inum": "OP/6929",
+              "typ": "R",
+              "dt": "08-11-2026",
+              "val": 5266.89,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 5016.07,
+                  "igst": 0.0,
+                  "cgst": 125.41,
+                  "sgst": 125.41,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "OP/2739",
+              "typ": "R",
+              "dt": "22-11-2026",
+              "val": 5757.9,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 5483.72,
+                  "igst": 0.0,
+                  "cgst": 137.09,
+                  "sgst": 137.09,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "OP/8406",
+              "typ": "R",
+              "dt": "05-11-2026",
+              "val": 2887.2,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": []
+            },
+            {
+              "inum": "OP/2269",
+              "typ": "R",
+              "dt": "14-11-2026",
+              "val": 5545.65,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 5281.57,
+                  "igst": 0.0,
+                  "cgst": 132.04,
+                  "sgst": 132.04,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33ULECI6327A2ZV",
+          "trdnm": "Chaudry Traders",
+          "inv": [
+            {
+              "inum": "CT/6641",
+              "typ": "R",
+              "dt": "19-11-2026",
+              "val": 6624.18,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 40.0,
+                  "txval": 1961.4,
+                  "igst": 784.56,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "CT/9949",
+              "typ": "R",
+              "dt": "10-11-2026",
+              "val": 6562.69,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 3175.2,
+                  "igst": 158.76,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27AICPD9528H3Z6",
+          "trdnm": "Jain Industries",
+          "inv": [
+            {
+              "inum": "JI/4855",
+              "typ": "R",
+              "dt": "01-11-2026",
+              "val": 46551.0,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 39450.0,
+                  "igst": 0.0,
+                  "cgst": 3550.5,
+                  "sgst": 3550.5,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27HHACV4033V3Z2",
+          "trdnm": "Netlink Fibre Pvt Ltd",
+          "inv": [
+            {
+              "inum": "NF/4566",
+              "typ": "R",
+              "dt": "25-11-2026",
+              "val": 2784.8,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2360.0,
+                  "igst": 0.0,
+                  "cgst": 212.4,
+                  "sgst": 212.4,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27FGTCI0569C1ZW",
+          "trdnm": "Basu Caterers",
+          "inv": [
+            {
+              "inum": "BC/621",
+              "typ": "R",
+              "dt": "05-11-2026",
+              "val": 1323.0,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1260.0,
+                  "igst": 0.0,
+                  "cgst": 31.5,
+                  "sgst": 31.5,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": []
+    }
+  }
+}

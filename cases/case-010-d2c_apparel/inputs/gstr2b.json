@@ -1,0 +1,285 @@
+{
+  "data": {
+    "gstin": "24KPXFT2649Q1ZZ",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "09RYVCB2794T3ZE",
+          "trdnm": "Kala Agencies",
+          "inv": [
+            {
+              "inum": "KA/3603",
+              "typ": "R",
+              "dt": "09-11-2026",
+              "val": 22150.46,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 21095.68,
+                  "igst": 1054.78,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "KA/4642",
+              "typ": "R",
+              "dt": "03-11-2026",
+              "val": 16715.21,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 15919.24,
+                  "igst": 795.97,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "08KUCCR3063H1Z1",
+          "trdnm": "Shree & Sons",
+          "inv": [
+            {
+              "inum": "S&/679",
+              "typ": "R",
+              "dt": "23-11-2026",
+              "val": 17546.26,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 16710.72,
+                  "igst": 835.54,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "S&/1667",
+              "typ": "R",
+              "dt": "13-11-2026",
+              "val": 8483.29,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 8079.32,
+                  "igst": 403.97,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24TFNCQ2805Z1ZM",
+          "trdnm": "Advay Agencies",
+          "inv": [
+            {
+              "inum": "AA/8421",
+              "typ": "R",
+              "dt": "07-11-2026",
+              "val": 8777.08,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 8359.12,
+                  "igst": 0.0,
+                  "cgst": 208.98,
+                  "sgst": 208.98,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "AA/7744",
+              "typ": "R",
+              "dt": "08-11-2026",
+              "val": 18470.57,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 17591.03,
+                  "igst": 0.0,
+                  "cgst": 439.77,
+                  "sgst": 439.77,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24ESGCT6986S2Z1",
+          "trdnm": "Aishani Industries",
+          "inv": [
+            {
+              "inum": "AI/5535",
+              "typ": "R",
+              "dt": "07-11-2026",
+              "val": 14986.79,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 14273.13,
+                  "igst": 0.0,
+                  "cgst": 356.83,
+                  "sgst": 356.83,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "AI/5209",
+              "typ": "R",
+              "dt": "05-11-2026",
+              "val": 3746.03,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 3174.61,
+                  "igst": 0.0,
+                  "cgst": 285.71,
+                  "sgst": 285.71,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24BTCCN6640T3ZQ",
+          "trdnm": "Ganesh Agencies",
+          "inv": [
+            {
+              "inum": "GA/4047",
+              "typ": "R",
+              "dt": "07-11-2026",
+              "val": 14802.4,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 14097.52,
+                  "igst": 0.0,
+                  "cgst": 352.44,
+                  "sgst": 352.44,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24CWLPP3718X3ZC",
+          "trdnm": "Kaveri Pvt Ltd",
+          "inv": [
+            {
+              "inum": "KP/1224",
+              "typ": "R",
+              "dt": "15-11-2026",
+              "val": 52344.8,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 44360.0,
+                  "igst": 0.0,
+                  "cgst": 3992.4,
+                  "sgst": 3992.4,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24NTRCY5656R1ZO",
+          "trdnm": "Netlink Fibre Pvt Ltd",
+          "inv": [
+            {
+              "inum": "NF/1558",
+              "typ": "R",
+              "dt": "25-11-2026",
+              "val": 2619.6,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2220.0,
+                  "igst": 0.0,
+                  "cgst": 199.8,
+                  "sgst": 199.8,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": []
+    }
+  }
+}

@@ -1,0 +1,131 @@
+[
+  {
+    "ref": "U2699026239",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0001"
+    ]
+  },
+  {
+    "ref": "N0027416752",
+    "category": "Purchases",
+    "docs": [
+      "DD/1821"
+    ]
+  },
+  {
+    "ref": "U0003752491",
+    "category": "Internet and phone",
+    "docs": [
+      "NF/298"
+    ]
+  },
+  {
+    "ref": "N4324346990",
+    "category": "Receipt from customer",
+    "docs": [
+      "INV/2627/0101"
+    ]
+  },
+  {
+    "ref": "N8607442856",
+    "category": "Receipt from customer",
+    "docs": [
+      "INV/2627/0104"
+    ]
+  },
+  {
+    "ref": "U1598665952",
+    "category": "Drawings",
+    "docs": []
+  },
+  {
+    "ref": "U0793026447",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0002"
+    ]
+  },
+  {
+    "ref": "N2815095844",
+    "category": "Receipt from customer",
+    "docs": [
+      "INV/2627/0101"
+    ]
+  },
+  {
+    "ref": "N4643898748",
+    "category": "Receipt from customer",
+    "docs": [
+      "INV/2627/0104"
+    ]
+  },
+  {
+    "ref": "N5640520578",
+    "category": "Rent",
+    "docs": [
+      "TW/8558"
+    ]
+  },
+  {
+    "ref": "N7838242738",
+    "category": "Receipt from customer",
+    "docs": [
+      "INV/2627/0106"
+    ]
+  },
+  {
+    "ref": "N8812206306",
+    "category": "Purchases",
+    "docs": [
+      "GP/3079"
+    ]
+  },
+  {
+    "ref": "N9934739686",
+    "category": "Purchases",
+    "docs": [
+      "DD/5328"
+    ]
+  },
+  {
+    "ref": "U9380845045",
+    "category": "Fuel",
+    "docs": [
+      "CF/6711"
+    ]
+  },
+  {
+    "ref": "N0598637196",
+    "category": "Purchases",
+    "docs": [
+      "DD/5328"
+    ]
+  },
+  {
+    "ref": "U1422635183",
+    "category": "Staff welfare",
+    "docs": [
+      "BC/5743"
+    ]
+  },
+  {
+    "ref": "N9582747168",
+    "category": "Purchases",
+    "docs": [
+      "ME/7575"
+    ]
+  },
+  {
+    "ref": "N4765582932",
+    "category": "Receipt from customer",
+    "docs": [
+      "INV/2627/0102"
+    ]
+  },
+  {
+    "ref": "U1463642667",
+    "category": "Bank charges",
+    "docs": []
+  }
+]

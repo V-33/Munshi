@@ -1,0 +1,275 @@
+[
+  {
+    "ref": "U4527408892",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0006"
+    ]
+  },
+  {
+    "ref": "U7638246235",
+    "category": "Fuel",
+    "docs": [
+      "RR/8420"
+    ]
+  },
+  {
+    "ref": "U8482362662",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0030"
+    ]
+  },
+  {
+    "ref": "U0240470066",
+    "category": "Staff welfare",
+    "docs": [
+      "VC/6968"
+    ]
+  },
+  {
+    "ref": "U8847186842",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0011"
+    ]
+  },
+  {
+    "ref": "U8445627757",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0017"
+    ]
+  },
+  {
+    "ref": "U8760036524",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0027"
+    ]
+  },
+  {
+    "ref": "U4563858981",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0001",
+      "B-0025"
+    ]
+  },
+  {
+    "ref": "N4633888805",
+    "category": "Rent",
+    "docs": [
+      "SM/6817"
+    ]
+  },
+  {
+    "ref": "N6214843670",
+    "category": "Purchases",
+    "docs": [
+      "PW/9146"
+    ]
+  },
+  {
+    "ref": "U8697003389",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0028",
+      "B-0034"
+    ]
+  },
+  {
+    "ref": "U7895595321",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0021"
+    ]
+  },
+  {
+    "ref": "N7320075140",
+    "category": "Purchases",
+    "docs": [
+      "SD/1460"
+    ]
+  },
+  {
+    "ref": "U4267469313",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0009"
+    ]
+  },
+  {
+    "ref": "N2532123799",
+    "category": "Purchases",
+    "docs": [
+      "GW/444"
+    ]
+  },
+  {
+    "ref": "U4562672574",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0020"
+    ]
+  },
+  {
+    "ref": "N9607115333",
+    "category": "Purchases",
+    "docs": [
+      "PP/4566"
+    ]
+  },
+  {
+    "ref": "U8437883516",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0002",
+      "B-0013",
+      "B-0016",
+      "B-0026"
+    ]
+  },
+  {
+    "ref": "U9999568161",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0008",
+      "B-0029"
+    ]
+  },
+  {
+    "ref": "U0179971935",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0004",
+      "B-0010"
+    ]
+  },
+  {
+    "ref": "U0540933884",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0007"
+    ]
+  },
+  {
+    "ref": "U1146449583",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0033"
+    ]
+  },
+  {
+    "ref": "U3172920148",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0014",
+      "B-0023"
+    ]
+  },
+  {
+    "ref": "U4261744207",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0005"
+    ]
+  },
+  {
+    "ref": "U9269879702",
+    "category": "Purchases - no invoice",
+    "docs": []
+  },
+  {
+    "ref": "N2788589454",
+    "category": "Receipt from customer",
+    "docs": [
+      "INV/2627/0102"
+    ]
+  },
+  {
+    "ref": "U4596431510",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0018",
+      "B-0032"
+    ]
+  },
+  {
+    "ref": "U6133903272",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0019"
+    ]
+  },
+  {
+    "ref": "N6678913726",
+    "category": "Purchases",
+    "docs": [
+      "PP/618"
+    ]
+  },
+  {
+    "ref": "U2065280679",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0003"
+    ]
+  },
+  {
+    "ref": "U4189475979",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0012"
+    ]
+  },
+  {
+    "ref": "N0682590307",
+    "category": "Purchases",
+    "docs": [
+      "SE/8266"
+    ]
+  },
+  {
+    "ref": "U0647005225",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0024"
+    ]
+  },
+  {
+    "ref": "N5861189583",
+    "category": "Purchases",
+    "docs": [
+      "SE/8809"
+    ]
+  },
+  {
+    "ref": "N7852899137",
+    "category": "Purchases",
+    "docs": [
+      "SE/8809"
+    ]
+  },
+  {
+    "ref": "U0575043154",
+    "category": "Internet and phone",
+    "docs": [
+      "SB/2848"
+    ]
+  },
+  {
+    "ref": "U5715309953",
+    "category": "Bank charges",
+    "docs": []
+  },
+  {
+    "ref": "U9516435942",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0015",
+      "B-0022",
+      "B-0031"
+    ]
+  }
+]

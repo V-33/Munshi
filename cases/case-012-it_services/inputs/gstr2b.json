@@ -1,0 +1,195 @@
+{
+  "data": {
+    "gstin": "33CQCFG8462Z3ZD",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "19FINCN3936Q2ZU",
+          "trdnm": "Dani Distributors",
+          "inv": [
+            {
+              "inum": "DD/1821",
+              "typ": "R",
+              "dt": "05-11-2026",
+              "val": 119067.19,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 100904.4,
+                  "igst": 18162.79,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "DD/5328",
+              "typ": "R",
+              "dt": "15-11-2026",
+              "val": 44899.71,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 38050.6,
+                  "igst": 6849.11,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33TFXCV9567L1ZB",
+          "trdnm": "Ganga Pvt Ltd",
+          "inv": [
+            {
+              "inum": "GP/3079",
+              "typ": "R",
+              "dt": "14-11-2026",
+              "val": 94674.82,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 80232.9,
+                  "igst": 0.0,
+                  "cgst": 7220.96,
+                  "sgst": 7220.96,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33QBICS5999S3ZK",
+          "trdnm": "Madan Enterprises",
+          "inv": [
+            {
+              "inum": "ME/7575",
+              "typ": "R",
+              "dt": "21-11-2026",
+              "val": 71139.26,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 60287.5,
+                  "igst": 0.0,
+                  "cgst": 5425.88,
+                  "sgst": 5425.88,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33ZIBPZ9757P2ZG",
+          "trdnm": "Thaman Wholesale",
+          "inv": [
+            {
+              "inum": "TW/8558",
+              "typ": "R",
+              "dt": "13-11-2026",
+              "val": 28520.6,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 24170.0,
+                  "igst": 0.0,
+                  "cgst": 2175.3,
+                  "sgst": 2175.3,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33OHNCE5711H1ZY",
+          "trdnm": "Netlink Fibre Pvt Ltd",
+          "inv": [
+            {
+              "inum": "NF/298",
+              "typ": "R",
+              "dt": "08-11-2026",
+              "val": 1958.8,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1660.0,
+                  "igst": 0.0,
+                  "cgst": 149.4,
+                  "sgst": 149.4,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33ZFICS4516K2Z9",
+          "trdnm": "Bala Caterers",
+          "inv": [
+            {
+              "inum": "BC/5743",
+              "typ": "R",
+              "dt": "20-11-2026",
+              "val": 874.49,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 832.85,
+                  "igst": 0.0,
+                  "cgst": 20.82,
+                  "sgst": 20.82,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": []
+    }
+  }
+}

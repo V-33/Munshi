@@ -1,0 +1,14 @@
+[
+  {
+    "type": "not_in_2b",
+    "ref": "invoices/purchase_09.pdf"
+  },
+  {
+    "type": "duplicate",
+    "ref": "invoices/IMG_wa_04_copy.pdf"
+  },
+  {
+    "type": "payment_without_invoice",
+    "ref": "U1924539639"
+  }
+]

@@ -1,0 +1,243 @@
+{
+  "data": {
+    "gstin": "27MEZFB3405A3Z1",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "07GKHCH1853B1Z6",
+          "trdnm": "Lakshmi Traders",
+          "inv": [
+            {
+              "inum": "LT/9357",
+              "typ": "R",
+              "dt": "18-11-2026",
+              "val": 368087.08,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 311938.2,
+                  "igst": 56148.88,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "LT/9000",
+              "typ": "R",
+              "dt": "18-11-2026",
+              "val": 270450.33,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 229195.2,
+                  "igst": 41255.13,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "LT/7516",
+              "typ": "R",
+              "dt": "21-11-2026",
+              "val": 420467.04,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 356328.0,
+                  "igst": 64139.04,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27IAICK0780C2ZG",
+          "trdnm": "Charita Marketing",
+          "inv": [
+            {
+              "inum": "CM/3256",
+              "typ": "R",
+              "dt": "01-11-2026",
+              "val": 443809.8,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 376110.0,
+                  "igst": 0.0,
+                  "cgst": 33849.9,
+                  "sgst": 33849.9,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27DWRCO0817W2Z0",
+          "trdnm": "Utkarsh Pvt Ltd",
+          "inv": [
+            {
+              "inum": "UP/3230",
+              "typ": "R",
+              "dt": "24-11-2026",
+              "val": 520116.62,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 440776.8,
+                  "igst": 0.0,
+                  "cgst": 39669.91,
+                  "sgst": 39669.91,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "09YOPCO8882D1ZA",
+          "trdnm": "Annapurna Enterprises",
+          "inv": [
+            {
+              "inum": "AE/1338",
+              "typ": "R",
+              "dt": "15-11-2026",
+              "val": 329290.45,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 279059.7,
+                  "igst": 50230.75,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27LBUPZ8387Z2ZZ",
+          "trdnm": "Radha Traders",
+          "inv": [
+            {
+              "inum": "RT/5215",
+              "typ": "R",
+              "dt": "11-11-2026",
+              "val": 37948.8,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 32160.0,
+                  "igst": 0.0,
+                  "cgst": 2894.4,
+                  "sgst": 2894.4,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27CRRCP4572L2ZK",
+          "trdnm": "Netlink Fibre Pvt Ltd",
+          "inv": [
+            {
+              "inum": "NF/9467",
+              "typ": "R",
+              "dt": "12-11-2026",
+              "val": 1345.2,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1140.0,
+                  "igst": 0.0,
+                  "cgst": 102.6,
+                  "sgst": 102.6,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": [
+        {
+          "ctin": "27IAICK0780C2ZG",
+          "trdnm": "Charita Marketing",
+          "nt": [
+            {
+              "ntnum": "CN-71",
+              "typ": "C",
+              "dt": "28-11-2026",
+              "val": 29544.84,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 25038.0,
+                  "igst": 0.0,
+                  "cgst": 2253.42,
+                  "sgst": 2253.42,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

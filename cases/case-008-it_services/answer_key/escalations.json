@@ -1,0 +1,14 @@
+[
+  {
+    "type": "not_in_2b",
+    "ref": "invoices/purchase_01.jpg"
+  },
+  {
+    "type": "invalid_gstin",
+    "ref": "invoices/purchase_02.jpg"
+  },
+  {
+    "type": "duplicate",
+    "ref": "invoices/IMG_wa_02_copy.jpg"
+  }
+]

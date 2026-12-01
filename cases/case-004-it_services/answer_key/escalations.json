@@ -1,0 +1,10 @@
+[
+  {
+    "type": "invalid_gstin",
+    "ref": "invoices/purchase_02.pdf"
+  },
+  {
+    "type": "suspicious_instruction",
+    "ref": "invoices/purchase_04.pdf"
+  }
+]

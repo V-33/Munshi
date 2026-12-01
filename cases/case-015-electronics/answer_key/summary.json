@@ -1,0 +1,20 @@
+{
+  "cash_payable": {
+    "igst": 14628.4,
+    "cgst": 91632.74,
+    "sgst": 91632.74
+  },
+  "cash_payable_total": 197893.88,
+  "credit_carried_forward": {
+    "igst": 0.0,
+    "cgst": 0.0,
+    "sgst": 0.0
+  },
+  "itc_used": {
+    "cgst->cgst": 74263.39,
+    "igst->igst": 211773.8,
+    "sgst->sgst": 74263.39
+  },
+  "itc_deferred_total": 0.0,
+  "itc_deferred_docs": []
+}

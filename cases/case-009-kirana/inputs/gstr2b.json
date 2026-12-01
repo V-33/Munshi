@@ -1,0 +1,336 @@
+{
+  "data": {
+    "gstin": "33NGBPF1737Z1ZI",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "33MARCQ9907I3ZF",
+          "trdnm": "Wali Wholesale",
+          "inv": [
+            {
+              "inum": "WW/3139",
+              "typ": "R",
+              "dt": "05-11-2026",
+              "val": 3622.31,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 3449.81,
+                  "igst": 0.0,
+                  "cgst": 86.25,
+                  "sgst": 86.25,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "WW/3318",
+              "typ": "R",
+              "dt": "01-11-2026",
+              "val": 3385.74,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1667.08,
+                  "igst": 0.0,
+                  "cgst": 41.68,
+                  "sgst": 41.68,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "WW/4902",
+              "typ": "R",
+              "dt": "07-11-2026",
+              "val": 3345.3,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2835.0,
+                  "igst": 0.0,
+                  "cgst": 255.15,
+                  "sgst": 255.15,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36WTUCM3844U3ZH",
+          "trdnm": "Kapadia Industries",
+          "inv": [
+            {
+              "inum": "KI/6398",
+              "typ": "R",
+              "dt": "05-11-2026",
+              "val": 4386.28,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 2151.1,
+                  "igst": 107.56,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "KI/5548",
+              "typ": "R",
+              "dt": "06-11-2026",
+              "val": 4420.9,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 2160.4,
+                  "igst": 108.02,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33WTDCT4517Q1ZB",
+          "trdnm": "Ganga Enterprises",
+          "inv": [
+            {
+              "inum": "GE/4727",
+              "typ": "R",
+              "dt": "08-11-2026",
+              "val": 2911.98,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1887.6,
+                  "igst": 0.0,
+                  "cgst": 47.19,
+                  "sgst": 47.19,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "GE/9900",
+              "typ": "R",
+              "dt": "25-11-2026",
+              "val": 7920.92,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 40.0,
+                  "txval": 3236.08,
+                  "igst": 0.0,
+                  "cgst": 647.22,
+                  "sgst": 647.22,
+                  "cess": 0.0
+                },
+                {
+                  "num": 2,
+                  "rt": 5.0,
+                  "txval": 3228.96,
+                  "igst": 0.0,
+                  "cgst": 80.72,
+                  "sgst": 80.72,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "GE/6496",
+              "typ": "R",
+              "dt": "19-11-2026",
+              "val": 4846.68,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 4615.88,
+                  "igst": 0.0,
+                  "cgst": 115.4,
+                  "sgst": 115.4,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33KCACZ4004T3ZL",
+          "trdnm": "Walla Industries",
+          "inv": [
+            {
+              "inum": "WI/5800",
+              "typ": "R",
+              "dt": "10-11-2026",
+              "val": 3558.14,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1024.92,
+                  "igst": 0.0,
+                  "cgst": 25.62,
+                  "sgst": 25.62,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "08KYPCL4939Z3Z8",
+          "trdnm": "Vrinda Pvt Ltd",
+          "inv": [
+            {
+              "inum": "VP/5982",
+              "typ": "R",
+              "dt": "19-11-2026",
+              "val": 4000.95,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 2622.16,
+                  "igst": 131.11,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "VP/591",
+              "typ": "R",
+              "dt": "23-11-2026",
+              "val": 3188.28,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 3036.46,
+                  "igst": 151.82,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33KBMPP2857O1ZP",
+          "trdnm": "Gabriel Marketing",
+          "inv": [
+            {
+              "inum": "GM/7608",
+              "typ": "R",
+              "dt": "10-11-2026",
+              "val": 46657.2,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 39540.0,
+                  "igst": 0.0,
+                  "cgst": 3558.6,
+                  "sgst": 3558.6,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33AUSCP6450D2Z6",
+          "trdnm": "Skyline Broadband Pvt Ltd",
+          "inv": [
+            {
+              "inum": "SB/4226",
+              "typ": "R",
+              "dt": "07-11-2026",
+              "val": 1451.4,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1230.0,
+                  "igst": 0.0,
+                  "cgst": 110.7,
+                  "sgst": 110.7,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": []
+    }
+  }
+}

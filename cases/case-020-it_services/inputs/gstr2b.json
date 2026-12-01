@@ -1,0 +1,168 @@
+{
+  "data": {
+    "gstin": "27TRWFZ9646O2Z3",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "27XPUCA9592D1ZJ",
+          "trdnm": "Mane Distributors",
+          "inv": [
+            {
+              "inum": "MD/773",
+              "typ": "R",
+              "dt": "26-11-2026",
+              "val": 90957.94,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 77083.0,
+                  "igst": 0.0,
+                  "cgst": 6937.47,
+                  "sgst": 6937.47,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "MD/2025",
+              "typ": "R",
+              "dt": "09-11-2026",
+              "val": 49390.56,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 41856.4,
+                  "igst": 0.0,
+                  "cgst": 3767.08,
+                  "sgst": 3767.08,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27NICCI3140J3ZU",
+          "trdnm": "Navkar Suppliers",
+          "inv": [
+            {
+              "inum": "NS/455",
+              "typ": "R",
+              "dt": "19-11-2026",
+              "val": 49296.86,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 41777.0,
+                  "igst": 0.0,
+                  "cgst": 3759.93,
+                  "sgst": 3759.93,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27YQUPP0739N2Z9",
+          "trdnm": "Tamanna Agencies",
+          "inv": [
+            {
+              "inum": "TA/5245",
+              "typ": "R",
+              "dt": "13-11-2026",
+              "val": 39282.2,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 33290.0,
+                  "igst": 0.0,
+                  "cgst": 2996.1,
+                  "sgst": 2996.1,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27IPJCI0965Y2ZA",
+          "trdnm": "Netlink Fibre Pvt Ltd",
+          "inv": [
+            {
+              "inum": "NF/1982",
+              "typ": "R",
+              "dt": "05-11-2026",
+              "val": 2348.2,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1990.0,
+                  "igst": 0.0,
+                  "cgst": 179.1,
+                  "sgst": 179.1,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27XZKCE3064U2ZQ",
+          "trdnm": "Chowdhury Caterers",
+          "inv": [
+            {
+              "inum": "CC/1159",
+              "typ": "R",
+              "dt": "24-11-2026",
+              "val": 335.01,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 319.05,
+                  "igst": 0.0,
+                  "cgst": 7.98,
+                  "sgst": 7.98,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": []
+    }
+  }
+}

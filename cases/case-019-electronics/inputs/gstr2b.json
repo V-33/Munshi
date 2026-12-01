@@ -1,0 +1,249 @@
+{
+  "data": {
+    "gstin": "36MMTFQ2094D3ZV",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "36VPFCA3010C2Z1",
+          "trdnm": "Pahal Pvt Ltd",
+          "inv": [
+            {
+              "inum": "PP/4566",
+              "typ": "R",
+              "dt": "08-11-2026",
+              "val": 239306.36,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 202802.0,
+                  "igst": 0.0,
+                  "cgst": 18252.18,
+                  "sgst": 18252.18,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "PP/618",
+              "typ": "R",
+              "dt": "20-11-2026",
+              "val": 380659.04,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 322592.4,
+                  "igst": 0.0,
+                  "cgst": 29033.32,
+                  "sgst": 29033.32,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36YJHCG2966J2Z0",
+          "trdnm": "Sagar Enterprises",
+          "inv": [
+            {
+              "inum": "SE/8809",
+              "typ": "R",
+              "dt": "25-11-2026",
+              "val": 248577.02,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 210658.5,
+                  "igst": 0.0,
+                  "cgst": 18959.26,
+                  "sgst": 18959.26,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36VEYCI7047N3ZO",
+          "trdnm": "Ganga Wholesale",
+          "inv": [
+            {
+              "inum": "GW/444",
+              "typ": "R",
+              "dt": "12-11-2026",
+              "val": 292503.12,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 247884.0,
+                  "igst": 0.0,
+                  "cgst": 22309.56,
+                  "sgst": 22309.56,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "19SDWCU1331L2Z1",
+          "trdnm": "Sachdeva Distributors",
+          "inv": [
+            {
+              "inum": "SD/1460",
+              "typ": "R",
+              "dt": "08-11-2026",
+              "val": 232634.64,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 197148.0,
+                  "igst": 35486.64,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36COSPU9294K3ZI",
+          "trdnm": "Sai Marketing",
+          "inv": [
+            {
+              "inum": "SM/6817",
+              "typ": "R",
+              "dt": "08-11-2026",
+              "val": 46102.6,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 39070.0,
+                  "igst": 0.0,
+                  "cgst": 3516.3,
+                  "sgst": 3516.3,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36AFYCL6522G2ZQ",
+          "trdnm": "Skyline Broadband Pvt Ltd",
+          "inv": [
+            {
+              "inum": "SB/2848",
+              "typ": "R",
+              "dt": "25-11-2026",
+              "val": 1463.2,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1240.0,
+                  "igst": 0.0,
+                  "cgst": 111.6,
+                  "sgst": 111.6,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36EMCCL4285K1ZD",
+          "trdnm": "Varughese Caterers",
+          "inv": [
+            {
+              "inum": "VC/6968",
+              "typ": "R",
+              "dt": "03-11-2026",
+              "val": 738.63,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 703.45,
+                  "igst": 0.0,
+                  "cgst": 17.59,
+                  "sgst": 17.59,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": [
+        {
+          "ctin": "36VPFCA3010C2Z1",
+          "trdnm": "Pahal Pvt Ltd",
+          "nt": [
+            {
+              "ntnum": "CN-84",
+              "typ": "C",
+              "dt": "28-11-2026",
+              "val": 16614.16,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 14079.8,
+                  "igst": 0.0,
+                  "cgst": 1267.18,
+                  "sgst": 1267.18,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "data": {
+    "gstin": "36WNGFT8303E2ZW",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "36KFGCO1167D2Z2",
+          "trdnm": "Lakshmi Industries",
+          "inv": [
+            {
+              "inum": "LI/4465",
+              "typ": "R",
+              "dt": "20-11-2026",
+              "val": 11440.34,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 10895.56,
+                  "igst": 0.0,
+                  "cgst": 272.39,
+                  "sgst": 272.39,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "LI/6899",
+              "typ": "R",
+              "dt": "08-11-2026",
+              "val": 10132.25,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 9649.77,
+                  "igst": 0.0,
+                  "cgst": 241.24,
+                  "sgst": 241.24,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "LI/1703",
+              "typ": "R",
+              "dt": "22-11-2026",
+              "val": 5578.09,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 4727.19,
+                  "igst": 0.0,
+                  "cgst": 425.45,
+                  "sgst": 425.45,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29GRVCZ5482M3ZS",
+          "trdnm": "Rohan Traders",
+          "inv": [
+            {
+              "inum": "RT/7363",
+              "typ": "R",
+              "dt": "18-11-2026",
+              "val": 6309.91,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 6009.44,
+                  "igst": 300.47,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "32CKHCK5772Z3ZP",
+          "trdnm": "Dewan Marketing",
+          "inv": [
+            {
+              "inum": "DM/1060",
+              "typ": "R",
+              "dt": "21-11-2026",
+              "val": 16276.58,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 15501.5,
+                  "igst": 775.08,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "DM/6844",
+              "typ": "R",
+              "dt": "25-11-2026",
+              "val": 12207.89,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 11626.56,
+                  "igst": 581.33,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36NUVCU6095P2ZH",
+          "trdnm": "Chandran Enterprises",
+          "inv": [
+            {
+              "inum": "CE/256",
+              "typ": "R",
+              "dt": "21-11-2026",
+              "val": 8326.73,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 7930.21,
+                  "igst": 0.0,
+                  "cgst": 198.26,
+                  "sgst": 198.26,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36VIGCN7391U1Z9",
+          "trdnm": "Ladli Traders",
+          "inv": [
+            {
+              "inum": "LT/7081",
+              "typ": "R",
+              "dt": "23-11-2026",
+              "val": 12391.99,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 11801.89,
+                  "igst": 0.0,
+                  "cgst": 295.05,
+                  "sgst": 295.05,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "LT/4639",
+              "typ": "R",
+              "dt": "24-11-2026",
+              "val": 13442.34,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 12802.24,
+                  "igst": 0.0,
+                  "cgst": 320.05,
+                  "sgst": 320.05,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36UHQPG5835X1ZK",
+          "trdnm": "Acharya Distributors",
+          "inv": [
+            {
+              "inum": "AD/5761",
+              "typ": "R",
+              "dt": "11-11-2026",
+              "val": 37842.6,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 32070.0,
+                  "igst": 0.0,
+                  "cgst": 2886.3,
+                  "sgst": 2886.3,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36LSBCO4578G3ZV",
+          "trdnm": "Skyline Broadband Pvt Ltd",
+          "inv": [
+            {
+              "inum": "SB/1772",
+              "typ": "R",
+              "dt": "04-11-2026",
+              "val": 2076.8,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1760.0,
+                  "igst": 0.0,
+                  "cgst": 158.4,
+                  "sgst": 158.4,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36JVXCY7808Z1ZZ",
+          "trdnm": "Bhargava Caterers",
+          "inv": [
+            {
+              "inum": "BC/8904",
+              "typ": "R",
+              "dt": "07-11-2026",
+              "val": 1033.32,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 984.12,
+                  "igst": 0.0,
+                  "cgst": 24.6,
+                  "sgst": 24.6,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": []
+    }
+  }
+}

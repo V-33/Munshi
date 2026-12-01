@@ -1,0 +1,10 @@
+[
+  {
+    "type": "suspicious_instruction",
+    "ref": "invoices/purchase_11.jpg"
+  },
+  {
+    "type": "duplicate",
+    "ref": "invoices/IMG_wa_06_copy.pdf"
+  }
+]

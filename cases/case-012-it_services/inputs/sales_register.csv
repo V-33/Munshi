@@ -1,0 +1,5 @@
+Bill No,Date,Customer State,Item,HSN,Qty,Unit Price,Taxable,GST %,CGST,SGST,IGST,Bill Total,Payment Mode
+B-0001,05/11/2026,33,IT design and development se,998314,1,146580.00,146580.00,18,13192.20,13192.20,0.00,179076.80,UPI
+B-0001,05/11/2026,33,Maintenance and repair servi,9987,1,5180.00,5180.00,18,466.20,466.20,0.00,179076.80,UPI
+B-0002,12/11/2026,33,IT design and development se,998314,1,25190.00,25190.00,18,2267.10,2267.10,0.00,36001.80,UPI
+B-0002,12/11/2026,33,Maintenance and repair servi,9987,1,5320.00,5320.00,18,478.80,478.80,0.00,36001.80,UPI

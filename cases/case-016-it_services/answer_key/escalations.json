@@ -1,0 +1,18 @@
+[
+  {
+    "type": "not_in_2b",
+    "ref": "invoices/purchase_02.jpg"
+  },
+  {
+    "type": "suspicious_instruction",
+    "ref": "invoices/purchase_04.pdf"
+  },
+  {
+    "type": "duplicate",
+    "ref": "invoices/IMG_wa_02_copy.jpg"
+  },
+  {
+    "type": "payment_without_invoice",
+    "ref": "U5945788326"
+  }
+]

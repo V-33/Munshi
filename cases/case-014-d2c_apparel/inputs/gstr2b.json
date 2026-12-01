@@ -1,0 +1,318 @@
+{
+  "data": {
+    "gstin": "24SPPFX9707N3ZU",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "24BUYCT5031I3ZR",
+          "trdnm": "Grover Agencies",
+          "inv": [
+            {
+              "inum": "GA/482",
+              "typ": "R",
+              "dt": "11-11-2026",
+              "val": 8967.0,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 8540.0,
+                  "igst": 0.0,
+                  "cgst": 213.5,
+                  "sgst": 213.5,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29IVOCF4206I3ZX",
+          "trdnm": "Balaji Enterprises",
+          "inv": [
+            {
+              "inum": "BE/7862",
+              "typ": "R",
+              "dt": "09-11-2026",
+              "val": 5035.56,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 4795.77,
+                  "igst": 239.79,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "BE/8919",
+              "typ": "R",
+              "dt": "19-11-2026",
+              "val": 7761.6,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 7392.0,
+                  "igst": 369.6,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24MROCV2699B1ZR",
+          "trdnm": "Shree Traders",
+          "inv": [
+            {
+              "inum": "ST/5349",
+              "typ": "R",
+              "dt": "06-11-2026",
+              "val": 7140.02,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 6800.02,
+                  "igst": 0.0,
+                  "cgst": 170.0,
+                  "sgst": 170.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "ST/6454",
+              "typ": "R",
+              "dt": "04-11-2026",
+              "val": 7064.06,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 6727.68,
+                  "igst": 0.0,
+                  "cgst": 168.19,
+                  "sgst": 168.19,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "ST/3154",
+              "typ": "R",
+              "dt": "23-11-2026",
+              "val": 7752.26,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 7383.12,
+                  "igst": 0.0,
+                  "cgst": 184.57,
+                  "sgst": 184.57,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "32QVPCC0079G1Z4",
+          "trdnm": "Aryan Traders",
+          "inv": [
+            {
+              "inum": "AT/2915",
+              "typ": "R",
+              "dt": "11-11-2026",
+              "val": 7583.62,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 7222.49,
+                  "igst": 361.13,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24UFNCD3834F1ZW",
+          "trdnm": "Unnati Pvt Ltd",
+          "inv": [
+            {
+              "inum": "UP/8231",
+              "typ": "R",
+              "dt": "04-11-2026",
+              "val": 7819.59,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 7447.23,
+                  "igst": 0.0,
+                  "cgst": 186.18,
+                  "sgst": 186.18,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24TQJPI8091X1Z6",
+          "trdnm": "Ganesh Marketing",
+          "inv": [
+            {
+              "inum": "GM/6514",
+              "typ": "R",
+              "dt": "17-11-2026",
+              "val": 30125.4,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 25530.0,
+                  "igst": 0.0,
+                  "cgst": 2297.7,
+                  "sgst": 2297.7,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24RYPCG9815F3ZG",
+          "trdnm": "Skyline Broadband Pvt Ltd",
+          "inv": [
+            {
+              "inum": "SB/477",
+              "typ": "R",
+              "dt": "16-11-2026",
+              "val": 1298.0,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1100.0,
+                  "igst": 0.0,
+                  "cgst": 99.0,
+                  "sgst": 99.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24ZQPCD0467K1ZS",
+          "trdnm": "Chadha Agencies",
+          "inv": [
+            {
+              "inum": "CA/4063",
+              "typ": "R",
+              "dt": "26-11-2026",
+              "val": 5818.82,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 4931.2,
+                  "igst": 0.0,
+                  "cgst": 443.81,
+                  "sgst": 443.81,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": [
+        {
+          "ctin": "29IVOCF4206I3ZX",
+          "trdnm": "Balaji Enterprises",
+          "nt": [
+            {
+              "ntnum": "CN-25",
+              "typ": "C",
+              "dt": "28-11-2026",
+              "val": 970.2,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 924.0,
+                  "igst": 46.2,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

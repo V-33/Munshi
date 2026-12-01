@@ -1,0 +1,392 @@
+{
+  "data": {
+    "gstin": "27CPKPW6226Q2ZS",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "27LGJCX3400V2ZX",
+          "trdnm": "Nayak Suppliers",
+          "inv": [
+            {
+              "inum": "NS/895",
+              "typ": "R",
+              "dt": "10-11-2026",
+              "val": 2339.92,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 2228.5,
+                  "igst": 0.0,
+                  "cgst": 55.71,
+                  "sgst": 55.71,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "NS/1344",
+              "typ": "R",
+              "dt": "06-11-2026",
+              "val": 3101.26,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2628.18,
+                  "igst": 0.0,
+                  "cgst": 236.54,
+                  "sgst": 236.54,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27CGFCY1266J3ZK",
+          "trdnm": "Yauvani Marketing",
+          "inv": [
+            {
+              "inum": "YM/746",
+              "typ": "R",
+              "dt": "17-11-2026",
+              "val": 2376.97,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": []
+            },
+            {
+              "inum": "YM/107",
+              "typ": "R",
+              "dt": "17-11-2026",
+              "val": 3701.38,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 3525.12,
+                  "igst": 0.0,
+                  "cgst": 88.13,
+                  "sgst": 88.13,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "08HBPCW0689K1Z8",
+          "trdnm": "Ganga Marketing",
+          "inv": [
+            {
+              "inum": "GM/7612",
+              "typ": "R",
+              "dt": "16-11-2026",
+              "val": 3132.43,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 2039.42,
+                  "igst": 101.97,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "GM/2256",
+              "typ": "R",
+              "dt": "18-11-2026",
+              "val": 2427.31,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 706.8,
+                  "igst": 35.34,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "GM/7692",
+              "typ": "R",
+              "dt": "02-11-2026",
+              "val": 1501.59,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1430.08,
+                  "igst": 71.51,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24SKECV3216R3ZV",
+          "trdnm": "Ganga Pvt Ltd",
+          "inv": [
+            {
+              "inum": "GP/8983",
+              "typ": "R",
+              "dt": "06-11-2026",
+              "val": 1670.05,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 804.44,
+                  "igst": 40.22,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "GP/5530",
+              "typ": "R",
+              "dt": "24-11-2026",
+              "val": 1861.89,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1214.1,
+                  "igst": 60.71,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27XOGCI8888N1Z1",
+          "trdnm": "Sagar Distributors",
+          "inv": [
+            {
+              "inum": "SD/3948",
+              "typ": "R",
+              "dt": "24-11-2026",
+              "val": 2394.45,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 2280.43,
+                  "igst": 0.0,
+                  "cgst": 57.01,
+                  "sgst": 57.01,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "SD/7023",
+              "typ": "R",
+              "dt": "22-11-2026",
+              "val": 1253.01,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 813.19,
+                  "igst": 0.0,
+                  "cgst": 20.33,
+                  "sgst": 20.33,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "SD/4350",
+              "typ": "R",
+              "dt": "20-11-2026",
+              "val": 1650.36,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1571.78,
+                  "igst": 0.0,
+                  "cgst": 39.29,
+                  "sgst": 39.29,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27ENACB0988A3Z3",
+          "trdnm": "Pratyush Enterprises",
+          "inv": [
+            {
+              "inum": "PE/277",
+              "typ": "R",
+              "dt": "25-11-2026",
+              "val": 1797.15,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1711.57,
+                  "igst": 0.0,
+                  "cgst": 42.79,
+                  "sgst": 42.79,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27XERPM2594W3ZD",
+          "trdnm": "Kaveri Pvt Ltd",
+          "inv": [
+            {
+              "inum": "KP/6798",
+              "typ": "R",
+              "dt": "14-11-2026",
+              "val": 37181.8,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 31510.0,
+                  "igst": 0.0,
+                  "cgst": 2835.9,
+                  "sgst": 2835.9,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27HBWCS8725X2ZD",
+          "trdnm": "Netlink Fibre Pvt Ltd",
+          "inv": [
+            {
+              "inum": "NF/8132",
+              "typ": "R",
+              "dt": "26-11-2026",
+              "val": 1616.6,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1370.0,
+                  "igst": 0.0,
+                  "cgst": 123.3,
+                  "sgst": 123.3,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27LIBCS7075W1ZH",
+          "trdnm": "Apte Caterers",
+          "inv": [
+            {
+              "inum": "AC/4887",
+              "typ": "R",
+              "dt": "14-11-2026",
+              "val": 487.8,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 464.58,
+                  "igst": 0.0,
+                  "cgst": 11.61,
+                  "sgst": 11.61,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": []
+    }
+  }
+}

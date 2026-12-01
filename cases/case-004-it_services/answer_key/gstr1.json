@@ -1,0 +1,191 @@
+{
+  "gstin": "24PHAFU9588W2Z0",
+  "fp": "112026",
+  "b2b": [
+    {
+      "ctin": "24KEQCE7553W2ZW",
+      "inv": [
+        {
+          "inum": "INV/2627/0103",
+          "idt": "10-11-2026",
+          "val": 2053.2,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18.0,
+                "txval": 1740.0,
+                "iamt": 0.0,
+                "camt": 156.6,
+                "samt": 156.6,
+                "csamt": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "INV/2627/0105",
+          "idt": "03-11-2026",
+          "val": 106093.8,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18.0,
+                "txval": 89910.0,
+                "iamt": 0.0,
+                "camt": 8091.9,
+                "samt": 8091.9,
+                "csamt": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ctin": "24OCYCU2573A1ZO",
+      "inv": [
+        {
+          "inum": "INV/2627/0101",
+          "idt": "02-11-2026",
+          "val": 108571.8,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18.0,
+                "txval": 92010.0,
+                "iamt": 0.0,
+                "camt": 8280.9,
+                "samt": 8280.9,
+                "csamt": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "INV/2627/0102",
+          "idt": "16-11-2026",
+          "val": 146733.0,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18.0,
+                "txval": 124350.0,
+                "iamt": 0.0,
+                "camt": 11191.5,
+                "samt": 11191.5,
+                "csamt": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ctin": "29JRJCA1486F3Z9",
+      "inv": [
+        {
+          "inum": "INV/2627/0104",
+          "idt": "14-11-2026",
+          "val": 127404.6,
+          "pos": "29",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18.0,
+                "txval": 107970.0,
+                "iamt": 19434.6,
+                "camt": 0.0,
+                "samt": 0.0,
+                "csamt": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "b2cl": [],
+  "b2cs": [],
+  "cdnr": [
+    {
+      "ctin": "24KEQCE7553W2ZW",
+      "nt": [
+        {
+          "ntty": "C",
+          "nt_num": "CN/2627/0005",
+          "nt_dt": "05-11-2026",
+          "val": 10609.38,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18.0,
+                "txval": 8991.0,
+                "iamt": 0.0,
+                "camt": 809.19,
+                "samt": 809.19,
+                "csamt": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "nil": {
+    "inv": []
+  },
+  "hsn": {
+    "hsn_b2b": [
+      {
+        "num": 1,
+        "hsn_sc": "998314",
+        "desc": "IT design and development se (",
+        "uqc": "OTH",
+        "qty": 3.0,
+        "rt": 18.0,
+        "txval": 396359.0,
+        "iamt": 18525.6,
+        "camt": 26409.51,
+        "samt": 26409.51,
+        "csamt": 0.0
+      },
+      {
+        "num": 2,
+        "hsn_sc": "9987",
+        "desc": "Maintenance and repair servi",
+        "uqc": "OTH",
+        "qty": 3.0,
+        "rt": 18.0,
+        "txval": 10630.0,
+        "iamt": 909.0,
+        "camt": 502.2,
+        "samt": 502.2,
+        "csamt": 0.0
+      }
+    ],
+    "hsn_b2c": []
+  }
+}

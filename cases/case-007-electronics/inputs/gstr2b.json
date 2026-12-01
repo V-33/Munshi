@@ -1,0 +1,291 @@
+{
+  "data": {
+    "gstin": "36NPAFJ0151R2Z0",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "36IQFCY7110E3ZA",
+          "trdnm": "Rout Industries",
+          "inv": [
+            {
+              "inum": "RI/8791",
+              "typ": "R",
+              "dt": "25-11-2026",
+              "val": 259493.92,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 219910.1,
+                  "igst": 0.0,
+                  "cgst": 19791.91,
+                  "sgst": 19791.91,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "RI/6090",
+              "typ": "R",
+              "dt": "19-11-2026",
+              "val": 112066.84,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 94971.9,
+                  "igst": 0.0,
+                  "cgst": 8547.47,
+                  "sgst": 8547.47,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "RI/6964",
+              "typ": "R",
+              "dt": "07-11-2026",
+              "val": 217995.2,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 184741.7,
+                  "igst": 0.0,
+                  "cgst": 16626.75,
+                  "sgst": 16626.75,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "08HHACQ8273Z1ZJ",
+          "trdnm": "Qadim Agencies",
+          "inv": [
+            {
+              "inum": "QA/6968",
+              "typ": "R",
+              "dt": "05-11-2026",
+              "val": 202724.0,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 171800.0,
+                  "igst": 30924.0,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "09HGKCN7287T2ZJ",
+          "trdnm": "Parmar Pvt Ltd",
+          "inv": [
+            {
+              "inum": "PP/6512",
+              "typ": "R",
+              "dt": "01-11-2026",
+              "val": 119303.66,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 101104.8,
+                  "igst": 18198.86,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36TSYCN6236L3ZZ",
+          "trdnm": "Annapurna Distributors",
+          "inv": [
+            {
+              "inum": "AD/7651",
+              "typ": "R",
+              "dt": "22-11-2026",
+              "val": 261184.74,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 221343.0,
+                  "igst": 0.0,
+                  "cgst": 19920.87,
+                  "sgst": 19920.87,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36IVECZ5314L2ZK",
+          "trdnm": "Mitali Marketing",
+          "inv": [
+            {
+              "inum": "MM/1367",
+              "typ": "R",
+              "dt": "03-11-2026",
+              "val": 223943.36,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 189782.5,
+                  "igst": 0.0,
+                  "cgst": 17080.43,
+                  "sgst": 17080.43,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "MM/1416",
+              "typ": "R",
+              "dt": "24-11-2026",
+              "val": 213801.84,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 181188.0,
+                  "igst": 0.0,
+                  "cgst": 16306.92,
+                  "sgst": 16306.92,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36RLNPQ1837P3ZR",
+          "trdnm": "Zarna Traders",
+          "inv": [
+            {
+              "inum": "ZT/9351",
+              "typ": "R",
+              "dt": "25-11-2026",
+              "val": 26679.8,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 22610.0,
+                  "igst": 0.0,
+                  "cgst": 2034.9,
+                  "sgst": 2034.9,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36ANJCC2076M1ZK",
+          "trdnm": "Skyline Broadband Pvt Ltd",
+          "inv": [
+            {
+              "inum": "SB/2696",
+              "typ": "R",
+              "dt": "22-11-2026",
+              "val": 1368.8,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1160.0,
+                  "igst": 0.0,
+                  "cgst": 104.4,
+                  "sgst": 104.4,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36CXOCJ7711Z1ZW",
+          "trdnm": "Tara Caterers",
+          "inv": [
+            {
+              "inum": "TC/4784",
+              "typ": "R",
+              "dt": "04-11-2026",
+              "val": 778.91,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 741.81,
+                  "igst": 0.0,
+                  "cgst": 18.55,
+                  "sgst": 18.55,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": []
+    }
+  }
+}
