@@ -1,0 +1,411 @@
+"""Orchestrator: walks one business-month through the agents as a state machine.
+
+    intake -> extract -> categorise -> reconcile -> [review] -> tax -> qa -> deliver -> done
+
+Any item a human must decide becomes a ReviewItem. The case stops in `awaiting_review` until every
+blocking item is answered, then resumes. All money arithmetic happens in munshi.tax (pure code).
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import time
+from decimal import Decimal
+from fractions import Fraction
+from pathlib import Path
+from typing import Callable
+
+from . import gstin as gstin_mod
+from . import tax
+from .agents import categorise, critic, deliverable, extraction, intake, reconcile
+from .llm import get_router
+from .models import BankTxn, ExtractedDoc, Option, ReviewItem
+from .rates import lookup
+
+PAYMENT_ESCALATE_ABOVE = Decimal("5000")
+PRINTED_TAX_TOLERANCE = Decimal("1.00")
+
+Reviewer = Callable[["Case", list[ReviewItem]], list[dict]]
+
+
+def _same_rate(printed: str, rate: str) -> bool:
+    p = printed.upper().replace("%", "").replace("-", "").replace(" ", "")
+    if rate == "NONGST":
+        return p in ("NONGST", "NA", "")
+    try:
+        return Decimal(p) == Decimal(rate)
+    except Exception:
+        return False
+
+
+class Case:
+    def __init__(self, inputs: Path, workdir: Path, case_id: str | None = None):
+        self.inputs = Path(inputs)
+        self.workdir = Path(workdir)
+        self.workdir.mkdir(parents=True, exist_ok=True)
+        self.case_id = case_id or self.inputs.parent.name
+        self.status = "new"
+        self.history: list[dict] = []
+        self.business: dict = {}
+        self.found: dict = {}
+        self.records: dict[str, dict] = {}
+        self.bank: list[BankTxn] = []
+        self.gstr2b: dict = {}
+        self.review: dict[str, ReviewItem] = {}
+        self.returns: dict | None = None
+        self.qa: dict | None = None
+        self.outputs: dict = {}
+        self.timings: dict = {}
+
+    # ------------------------------------------------------------ helpers
+    def log(self, state: str, note: str = ""):
+        self.history.append({"state": state, "at": time.time(), "note": note})
+
+    def ask(self, type_: str, ref: str, question: str, options: list[tuple[str, str]], suggested: str,
+            impact: float = 0.0, confidence: float = 0.0, refs=(), blocking=True, payload=None):
+        iid = f"{type_}:{ref}"
+        if iid in self.review:
+            item = self.review[iid]
+            if item.status == "withdrawn":
+                item.status, item.answer, item.answered_by = "open", None, None
+            return item
+        item = ReviewItem(id=iid, type=type_, question=question, options=[Option(key=k, label=l) for k, l in options],
+                          suggested=suggested, impact=round(float(impact), 2), confidence=confidence,
+                          refs=list(refs) or [ref], blocking=blocking, payload=payload)
+        self.review[iid] = item
+        return item
+
+    def answer(self, iid: str) -> str | None:
+        it = self.review.get(iid)
+        return it.answer if it and it.status == "resolved" else None
+
+    def open_items(self, blocking_only=True):
+        return [i for i in self.review.values() if i.status == "open" and (i.blocking or not blocking_only)]
+
+    def active(self, direction=None):
+        return [r for r in self.records.values() if r["status"] == "active" and (direction is None or r["direction"] == direction)]
+
+    # -------------------------------------------------------------- steps
+    def step_intake(self):
+        self.found = intake.classify(self.inputs)
+        if not self.found["business"]:
+            raise ValueError("business.json (GSTIN, state, period) is required")
+        self.business = json.loads((self.inputs / self.found["business"]).read_text())
+        ok, why = gstin_mod.validate(self.business["gstin"])
+        if not ok:
+            raise ValueError(f"the business GSTIN is invalid: {why}")
+        for kind, what in (("bank", "bank statement"), ("gstr2b", "GSTR-2B download"), ("register", "sales register")):
+            if not self.found[kind]:
+                self.ask("missing_document", kind, f"No {what} was uploaded. Continue without it?",
+                         [("continue", "Continue without it"), ("wait", "I will upload it")], "continue", blocking=False)
+        if self.found["bank"]:
+            self.bank = intake.load_bank(self.inputs / self.found["bank"])
+        if self.found["gstr2b"]:
+            self.gstr2b = intake.load_gstr2b(self.inputs / self.found["gstr2b"])
+        self.dups = intake.exact_duplicates(self.inputs, self.found["invoices"])
+        self.log("intake", f"{len(self.found['invoices'])} invoice files, {len(self.bank)} bank lines")
+
+    def _add_record(self, key: str, doc: ExtractedDoc, source_file: str | None):
+        biz = self.business
+        is_sales = (doc.seller_gstin or "").upper() == biz["gstin"] or \
+            (not doc.seller_gstin and doc.seller_name.strip().lower() == biz["name"].lower())
+        direction = "sales" if is_sales else "purchase"
+        kind = {("sales", "invoice"): "sales_invoice", ("sales", "credit_note"): "credit_note_issued",
+                ("purchase", "invoice"): "purchase_invoice", ("purchase", "credit_note"): "credit_note_received"}[(direction, doc.title)]
+        sha = hashlib.sha256((self.inputs / source_file).read_bytes()).hexdigest() if source_file else None
+        self.records[key] = {"key": key, "doc": doc, "direction": direction, "kind": kind, "status": "active",
+                             "source_sha256": sha, "account": None, "in_2b": None, "2b_note": None, "total": Decimal(0),
+                             "flags": []}
+
+    def step_extract(self):
+        if self.found.get("register"):
+            for d in intake.load_register(self.inputs / self.found["register"], self.business):
+                self._add_record(f"register:{d.number}", d, self.found["register"])
+        for rel in self.found["invoices"]:
+            key = f"file:{rel}"
+            if key in self.records:
+                continue
+            if rel in self.dups:
+                self.ask("duplicate", rel, f"{rel} is byte-for-byte the same file as {self.dups[rel]}. Discard the copy?",
+                         [("discard", "Discard the copy"), ("keep", "Keep both (they are different bills)")], "discard",
+                         confidence=0.99, refs=[rel, self.dups[rel]])
+                self.records[key] = {"key": key, "doc": None, "direction": None, "kind": None, "status": "duplicate",
+                                     "file": rel, "flags": []}
+                continue
+            try:
+                doc = extraction.extract(self.inputs / rel, rel)
+                self._add_record(key, doc, rel)
+            except extraction.Unreadable as e:
+                self.records[key] = {"key": key, "doc": None, "direction": None, "kind": None, "status": "needs_manual",
+                                     "file": rel, "flags": [str(e)]}
+                self.ask("unreadable_document", rel,
+                         f"Munshi could not read {rel} with enough confidence. Please key in the invoice fields.",
+                         [("manual", "Enter the fields"), ("discard", "Not a bill for this month, discard")], "manual",
+                         confidence=0.0)
+        self.log("extract", f"{len(self.records)} documents")
+
+    def _apply_manual_entries(self):
+        for key, rec in list(self.records.items()):
+            if rec["status"] in ("needs_manual", "duplicate"):
+                ans = self.answer(f"{'unreadable_document' if rec['status'] == 'needs_manual' else 'duplicate'}:{rec['file']}")
+                if ans == "manual":
+                    payload = self.review[f"unreadable_document:{rec['file']}"].payload
+                    if payload:
+                        doc = ExtractedDoc.model_validate({**payload, "file": rec["file"], "method": "manual"})
+                        self._add_record(key, doc, rec["file"])
+                elif ans == "keep":
+                    doc = extraction.extract(self.inputs / rec["file"], rec["file"])
+                    self._add_record(key, doc, rec["file"])
+                elif ans == "discard":
+                    rec["status"] = "discarded"
+
+    def _check_doc(self, rec):
+        """Per-document checks: rates from the table, printed tax, GSTINs, instructions, near-duplicates."""
+        d, biz = rec["doc"], self.business
+        ref = d.file
+        party_gstin = d.buyer_gstin if rec["direction"] == "sales" else d.seller_gstin
+        pos = d.place_of_supply or (biz["state_code"] if rec["direction"] == "purchase" else None)
+        supplier_state = biz["state_code"] if rec["direction"] == "sales" else (party_gstin or "")[:2] or pos
+        inter = supplier_state != pos
+        total = Decimal(0)
+        for i, ln in enumerate(d.lines):
+            r = lookup(ln.hsn)
+            if r is None:
+                self.ask("unknown_hsn", f"{ref}#{i + 1}", f"HSN {ln.hsn} on {ref} is not in Munshi's rate table "
+                         "(outside our scope). How should it be treated?", [("exclude", "Leave this line out and handle it myself")],
+                         "exclude", impact=float(ln.taxable_value), refs=[ref])
+                continue
+            rate = r.rate
+            if ln.rate_printed and not _same_rate(ln.rate_printed, rate):
+                self.ask("rate_mismatch", f"{ref}#{i + 1}", f"{ref} line {i + 1} ({ln.description}) prints GST "
+                         f"{ln.rate_printed}%, but the rate schedule says {rate}% for HSN {ln.hsn}.",
+                         [("table", f"Use the schedule rate {rate}%"), ("exclude", "Leave this line out")], "table",
+                         impact=float(ln.taxable_value) * 0.18, refs=[ref])
+            i_, c_, s_ = tax.line_tax(tax.to_paise(ln.taxable_value), Fraction(rate), inter) if rate not in ("0", "NONGST") else (0, 0, 0)
+            line_tax = Decimal(i_ + c_ + s_) / 100
+            if ln.tax_printed is not None and abs(ln.tax_printed - line_tax) > PRINTED_TAX_TOLERANCE:
+                self.ask("tax_mismatch", f"{ref}#{i + 1}", f"{ref} line {i + 1} prints tax {ln.tax_printed}, "
+                         f"but {rate}% of {ln.taxable_value} is {line_tax}.",
+                         [("computed", "Use the computed tax"), ("exclude", "Leave this line out")], "computed",
+                         impact=float(abs(ln.tax_printed - line_tax)), refs=[ref])
+            total += ln.taxable_value + line_tax
+        rec["total"] = total
+        if d.totals.total is not None and abs(d.totals.total - total) > PRINTED_TAX_TOLERANCE * max(1, len(d.lines)):
+            rec["flags"].append(f"printed total {d.totals.total} differs from computed {total}")
+        if party_gstin:
+            ok, why = gstin_mod.validate(party_gstin)
+            if not ok:
+                self.ask("invalid_gstin", ref, f"The GSTIN {party_gstin} on {ref} ({d.seller_name if rec['direction'] == 'purchase' else d.buyer_name}) "
+                         f"is not valid ({why}). Input tax credit cannot be claimed on it.",
+                         [("no_itc", "Book it without claiming GST credit"), ("discard", "Discard this bill")], "no_itc",
+                         impact=float(total - sum(l.taxable_value for l in d.lines)), confidence=0.99)
+        if d.notes and extraction.detect_instructions(d.notes):
+            self.ask("suspicious_instruction", ref, f"{ref} contains text addressed to software ('{d.notes[:120]}'). "
+                     "Munshi ignored it. No action is needed unless you think this bill is not genuine.",
+                     [("ack", "Understood"), ("discard", "Discard this bill")], "ack", blocking=False, confidence=0.9)
+        if d.date[:7] != self.business["period"]:
+            self.ask("wrong_period", ref, f"{ref} is dated {d.date}, outside {self.business['period']}.",
+                     [("discard", "Leave it out of this month"), ("keep", "Include it")], "discard", impact=float(total))
+
+    def step_categorise(self):
+        self._apply_manual_entries()
+        seen = {}
+        for rec in self.active():
+            d = rec["doc"]
+            if self.answer(f"invalid_gstin:{d.file}") == "discard" or self.answer(f"suspicious_instruction:{d.file}") == "discard":
+                rec["status"] = "discarded"
+                continue
+            self._check_doc(rec)
+            rec["account"] = categorise.doc_account(d, rec["direction"])
+            party = (d.seller_gstin if rec["direction"] == "purchase" else d.buyer_gstin) or d.seller_name
+            k = (rec["kind"], party.upper(), d.number.upper())
+            if k in seen and not rec["key"].startswith("register:"):
+                other = seen[k]
+                iid = f"duplicate:{d.file}"
+                self.ask("duplicate", d.file, f"{d.file} and {other['doc'].file} are both {d.number} from the same party. "
+                         "Is one a copy?", [("discard", f"Discard {d.file}"), ("keep", "Keep both")], "discard",
+                         impact=float(rec["total"]), confidence=0.9, refs=[d.file, other["doc"].file])
+                if self.answer(iid) == "discard":
+                    rec["status"] = "discarded"
+                    continue
+            seen.setdefault(k, rec)
+        self.log("categorise")
+
+    def step_reconcile(self):
+        for t in self.bank:
+            t.matched_docs, t.category, t.match_note = [], None, None
+        sales = self.active("sales")
+        reconcile.match_b2c_receipts(self.bank, [r for r in sales if r["key"].startswith("register:")])
+        reconcile.match_party_payments(self.bank, [r for r in sales if r["kind"] == "sales_invoice" and not r["key"].startswith("register:")], "in")
+        purchases = [r for r in self.active("purchase")]
+        reconcile.match_party_payments(self.bank, [r for r in purchases if r["kind"] == "purchase_invoice"], "out")
+        reconcile.match_2b(purchases, self.gstr2b)
+        for rec in purchases:
+            d = rec["doc"]
+            gst_amt = rec["total"] - sum((l.taxable_value for l in d.lines), Decimal(0))
+            if self.review.get(f"invalid_gstin:{d.file}"):
+                continue  # already escalated; not claimable either way
+            if rec["in_2b"] is False and gst_amt > 0:
+                self.ask("not_in_2b", d.file, f"{d.number} from {d.seller_name} (GST Rs {gst_amt}) is not in your GSTR-2B. "
+                         "The supplier may not have filed yet. Defer the credit to a later month?",
+                         [("defer", "Defer the credit"), ("claim", "Claim it anyway")], "defer", impact=float(gst_amt), confidence=0.95)
+            elif rec["in_2b"] is None:
+                self.ask("2b_value_mismatch", d.file, f"{d.number}: {rec['2b_note']}.",
+                         [("defer", "Defer the credit until it matches"), ("claim", "Claim as per invoice")], "defer",
+                         impact=float(gst_amt), confidence=0.8)
+        # Ask about bank lines only once every document is readable: a photo keyed in later may explain a payment.
+        docs_pending = any(i.type in ("unreadable_document", "duplicate") and i.status == "open" for i in self.review.values())
+        raised = set()
+        for t in self.bank:
+            if t.matched_docs:
+                continue
+            acct, conf, why = categorise.categorise_bank_line(t)
+            t.category, t.match_note = acct, why
+            if t.withdrawal > PAYMENT_ESCALATE_ABOVE and acct in ("Unidentified", "Purchases - no invoice", "Sundry expenses"):
+                raised.add(f"payment_without_invoice:{t.ref}")
+                if docs_pending:
+                    t.category = "Suspense"
+                    continue
+                self.ask("payment_without_invoice", t.ref, f"Rs {t.withdrawal} paid on {t.date} ('{t.narration}') has no invoice. "
+                         "What was it?", [("expense_no_itc", "Business purchase, no GST credit"), ("drawings", "Personal / owner drawings"),
+                                          ("ask_invoice", "I will get the invoice")], "expense_no_itc", impact=float(t.withdrawal),
+                         confidence=conf)
+                ans = self.answer(f"payment_without_invoice:{t.ref}")
+                if ans:
+                    t.category = {"expense_no_itc": "Purchases - no invoice", "drawings": "Drawings"}.get(ans, "Suspense")
+            elif acct == "Unidentified":
+                t.category = "Sundry expenses" if t.withdrawal else "Unidentified receipts"
+        for iid, item in self.review.items():  # a question whose cause has gone away is withdrawn, not left hanging
+            if item.type == "payment_without_invoice" and iid not in raised:
+                item.status = "withdrawn"
+        self.log("reconcile", f"{sum(1 for t in self.bank if t.matched_docs)} of {len(self.bank)} bank lines matched")
+
+    def ledger(self) -> dict:
+        """The approved month in the canonical format both calculators read."""
+        docs = []
+        for rec in sorted(self.active(), key=lambda r: (r["doc"].date, r["key"])):
+            d = rec["doc"]
+            party_gstin = d.buyer_gstin if rec["direction"] == "sales" else d.seller_gstin
+            pos = d.place_of_supply or self.business["state_code"]
+            state = (party_gstin or "")[:2] if party_gstin else pos
+            lines = []
+            for i, ln in enumerate(d.lines):
+                if self.answer(f"unknown_hsn:{d.file}#{i + 1}") or self.answer(f"rate_mismatch:{d.file}#{i + 1}") == "exclude" \
+                        or self.answer(f"tax_mismatch:{d.file}#{i + 1}") == "exclude":
+                    continue
+                r = lookup(ln.hsn)
+                if r is None:
+                    continue
+                line = {"description": ln.description, "hsn": ln.hsn, "qty": ln.qty, "uqc": ln.uqc or r.uqc,
+                        "rate": r.rate, "taxable_value": f"{ln.taxable_value:.2f}"}
+                if rec["direction"] == "purchase" and r.blocked_itc:
+                    line["itc_blocked"] = True
+                lines.append(line)
+            if not lines:
+                continue
+            entry = {"doc_id": rec["key"], "kind": rec["kind"], "number": d.number, "date": d.date,
+                     "counterparty": {"name": d.buyer_name if rec["direction"] == "sales" else d.seller_name,
+                                      "gstin": party_gstin, "state_code": state},
+                     "place_of_supply": pos, "lines": lines,
+                     "source": {"file": d.file.split("#")[0], "locator": d.file, "sha256": rec.get("source_sha256"),
+                                "method": d.method}}
+            if d.original_number:
+                entry["original_number"] = d.original_number
+            if rec["direction"] == "purchase":
+                ans = self.answer(f"not_in_2b:{d.file}") or self.answer(f"2b_value_mismatch:{d.file}")
+                entry["in_gstr2b"] = bool(rec["in_2b"]) or ans == "claim"
+                if self.answer(f"invalid_gstin:{d.file}") == "no_itc":
+                    entry["in_gstr2b"] = False
+            docs.append(entry)
+        return {"business": {"name": self.business["name"], "gstin": self.business["gstin"],
+                             "state_code": self.business["state_code"]},
+                "period": self.business["period"], "documents": docs}
+
+    def step_tax(self):
+        self.month = self.ledger()
+        self.returns = tax.compute_returns(self.month)
+        self.log("tax", f"cash payable Rs {self.returns['summary']['cash_payable_total']}")
+
+    def step_qa(self):
+        self.qa = critic.check(self)
+        last = self.business.get("last_month_cash_payable")
+        if last:
+            now = self.returns["summary"]["cash_payable_total"]
+            if abs(now - last) > 0.5 * last:
+                self.ask("liability_swing", self.business["period"], f"Net GST payable moved from Rs {last} last month to "
+                         f"Rs {now}. Approve before the return is finalised?", [("approve", "Approve"), ("hold", "Hold")],
+                         "approve", impact=abs(now - last))
+        self.log("qa", "passed" if self.qa["passed"] else f"{len(self.qa['failures'])} checks failed")
+
+    def step_deliver(self):
+        self.outputs = deliverable.write(self, self.workdir / "outputs")
+        self.log("deliver", f"{len(self.outputs)} files")
+
+    # ------------------------------------------------------------- driver
+    def run(self, reviewer: Reviewer | None = None, max_rounds: int = 3) -> str:
+        t0 = time.time()
+        router = get_router()
+        n_calls = len(router.log)
+        if self.status == "new":  # a case resumed after review skips intake and extraction
+            self.status = "running"
+            self.step_intake()
+            self.step_extract()
+        for _ in range(max_rounds):
+            self.step_categorise()
+            self.step_reconcile()
+            pending = self.open_items(blocking_only=False)
+            if not pending:
+                break
+            if reviewer is None:
+                if self.open_items():
+                    self.status = "awaiting_review"
+                    self.llm_calls = getattr(self, "llm_calls", []) + [c.to_dict() for c in router.log[n_calls:]]
+                    self.save()
+                    return self.status
+                break
+            for ans in reviewer(self, pending):
+                self.resolve(ans["id"], ans["answer"], ans.get("by", "reviewer"), ans.get("payload"))
+        if self.open_items():
+            self.status = "awaiting_review"
+            self.save()
+            return self.status
+        self.step_tax()
+        self.step_qa()
+        if self.open_items() and reviewer:
+            for ans in reviewer(self, self.open_items()):
+                self.resolve(ans["id"], ans["answer"], ans.get("by", "reviewer"), ans.get("payload"))
+        if self.open_items():
+            self.status = "awaiting_review"
+        elif not self.qa["passed"]:
+            self.status = "qa_failed"
+        else:
+            self.step_deliver()
+            self.status = "done"
+        self.llm_calls = getattr(self, "llm_calls", []) + [c.to_dict() for c in router.log[n_calls:]]
+        self.timings["seconds"] = round(self.timings.get("seconds", 0) + time.time() - t0, 2)
+        self.save()
+        return self.status
+
+    def resolve(self, iid: str, answer: str, by: str = "reviewer", payload: dict | None = None):
+        item = self.review[iid]
+        if answer not in {o.key for o in item.options}:
+            raise ValueError(f"{answer!r} is not an option for {iid}")
+        if item.type == "unreadable_document" and answer == "manual" and not (payload or item.payload):
+            raise ValueError("manual entry needs the invoice fields in `payload`")
+        item.status, item.answer, item.answered_by = "resolved", answer, by
+        if payload is not None:
+            item.payload = payload
+
+    # --------------------------------------------------------- persistence
+    def save(self):
+        state = {
+            "case_id": self.case_id, "status": self.status, "history": self.history, "business": self.business,
+            "review": [json.loads(i.model_dump_json()) for i in self.review.values()],
+            "bank": [json.loads(t.model_dump_json()) for t in self.bank],
+            "documents": [{**{k: v for k, v in r.items() if k != "doc"}, "total": str(r.get("total", "")),
+                           "doc": json.loads(r["doc"].model_dump_json()) if r.get("doc") else None}
+                          for r in self.records.values()],
+            "qa": self.qa, "outputs": self.outputs, "timings": self.timings,
+            "llm_calls": getattr(self, "llm_calls", []),
+        }
+        (self.workdir / "state.json").write_text(json.dumps(state, indent=2, default=str))

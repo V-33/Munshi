@@ -1,0 +1,55 @@
+"""The model router: vision and text routing, fallback on rate limits, logging, recordings."""
+import pytest
+
+from munshi.llm.base import Image, LLMRequest, NotAvailable, RateLimited
+from munshi.llm.recorded import Recordings
+from munshi.llm.router import Router
+
+
+class Fake:
+    def __init__(self, name, images, fail=None):
+        self.name, self.model, self.supports_images, self.fail, self.calls = name, f"{name}-model", images, fail, 0
+
+    def available(self):
+        return True
+
+    def complete_json(self, req):
+        self.calls += 1
+        if self.fail:
+            raise self.fail("slow down")
+        return {"served_by": self.name}
+
+
+def make(tmp_path, **fails):
+    provs = {"gemini": Fake("gemini", True, fails.get("gemini")), "groq": Fake("groq", False, fails.get("groq"))}
+    return Router("live", provs, Recordings(tmp_path)), provs
+
+
+def test_text_goes_to_groq_and_images_to_gemini(tmp_path):
+    r, _ = make(tmp_path)
+    assert r.complete(LLMRequest("t", "s", "u")).provider == "groq"
+    assert r.complete(LLMRequest("v", "s", "u", [Image(b"x")])).provider == "gemini"
+    assert [c.provider for c in r.log] == ["groq", "gemini"]
+
+
+def test_text_falls_back_to_gemini_on_rate_limit(tmp_path):
+    r, _ = make(tmp_path, groq=RateLimited)
+    res = r.complete(LLMRequest("t", "s", "u"))
+    assert res.provider == "gemini" and res.fallback_from == "groq"
+    assert [(c.provider, c.ok) for c in r.log] == [("groq", False), ("gemini", True)]
+
+
+def test_recorded_response_replays_without_a_call(tmp_path):
+    r, provs = make(tmp_path)
+    r.complete(LLMRequest("t", "s", "u"))
+    replay = Router("replay", {}, Recordings(tmp_path))
+    res = replay.complete(LLMRequest("t", "s", "u"))
+    assert res.cached and res.provider == "groq" and provs["groq"].calls == 1
+    with pytest.raises(NotAvailable):
+        replay.complete(LLMRequest("t", "s", "different"))
+
+
+def test_off_mode_never_calls(tmp_path):
+    r = Router("off", {}, Recordings(tmp_path))
+    with pytest.raises(NotAvailable):
+        r.complete(LLMRequest("t", "s", "u"))
