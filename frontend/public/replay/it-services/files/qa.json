@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "failures": [],
+  "checks_passed": [
+    "gstr1 matches its JSON Schema",
+    "gstr3b matches its JSON Schema",
+    "month matches its JSON Schema",
+    "GSTR-1 taxable outward supplies equal GSTR-3B 3.1(a)",
+    "tax type follows supplier state and place of supply",
+    "net ITC <= ITC available",
+    "credit is claimed only on documents found in GSTR-2B (or approved by a reviewer)",
+    "every ledger document traces to an uploaded file",
+    "every bank line is categorised or matched",
+    "cash payable is never negative",
+    "no blocking review items left open"
+  ]
+}

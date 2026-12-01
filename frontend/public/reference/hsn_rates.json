@@ -1,0 +1,147 @@
+{
+ "0401": {
+  "description": "Fresh milk",
+  "rate": "0",
+  "uqc": "LTR"
+ },
+ "0701": {
+  "description": "Potatoes, fresh",
+  "rate": "0",
+  "uqc": "KGS"
+ },
+ "0713": {
+  "description": "Dried pulses, loose (not pre-packaged)",
+  "rate": "0",
+  "uqc": "KGS"
+ },
+ "1006": {
+  "description": "Rice, pre-packaged and labelled",
+  "rate": "5",
+  "uqc": "KGS"
+ },
+ "1101": {
+  "description": "Wheat flour (atta), pre-packaged and labelled",
+  "rate": "5",
+  "uqc": "KGS"
+ },
+ "1701": {
+  "description": "Sugar",
+  "rate": "5",
+  "uqc": "KGS"
+ },
+ "0405": {
+  "description": "Ghee and butter",
+  "rate": "5",
+  "uqc": "KGS"
+ },
+ "0902": {
+  "description": "Tea",
+  "rate": "5",
+  "uqc": "KGS"
+ },
+ "1905": {
+  "description": "Biscuits",
+  "rate": "5",
+  "uqc": "PAC"
+ },
+ "2106": {
+  "description": "Namkeen and bhujia",
+  "rate": "5",
+  "uqc": "PAC"
+ },
+ "3401": {
+  "description": "Toilet soap",
+  "rate": "5",
+  "uqc": "NOS"
+ },
+ "3305": {
+  "description": "Hair oil and shampoo",
+  "rate": "5",
+  "uqc": "BTL"
+ },
+ "3306": {
+  "description": "Toothpaste",
+  "rate": "5",
+  "uqc": "NOS"
+ },
+ "2202": {
+  "description": "Aerated drinks with added sugar",
+  "rate": "40",
+  "uqc": "BTL"
+ },
+ "6109": {
+  "description": "T-shirts, sale value up to Rs 2,500 per piece",
+  "rate": "5",
+  "uqc": "PCS"
+ },
+ "6203": {
+  "description": "Men's trousers, sale value up to Rs 2,500 per piece",
+  "rate": "5",
+  "uqc": "PCS"
+ },
+ "8471": {
+  "description": "Laptops and computers",
+  "rate": "18",
+  "uqc": "NOS"
+ },
+ "8473": {
+  "description": "Computer parts and accessories",
+  "rate": "18",
+  "uqc": "NOS"
+ },
+ "8517": {
+  "description": "Mobile phones",
+  "rate": "18",
+  "uqc": "NOS"
+ },
+ "8528": {
+  "description": "Television sets",
+  "rate": "18",
+  "uqc": "NOS"
+ },
+ "8415": {
+  "description": "Air conditioners",
+  "rate": "18",
+  "uqc": "NOS"
+ },
+ "8443": {
+  "description": "Printers",
+  "rate": "18",
+  "uqc": "NOS"
+ },
+ "3923": {
+  "description": "Plastic packaging (boxes, bags)",
+  "rate": "18",
+  "uqc": "NOS"
+ },
+ "9987": {
+  "description": "Maintenance and repair services",
+  "rate": "18",
+  "uqc": "OTH"
+ },
+ "998314": {
+  "description": "IT design and development services",
+  "rate": "18",
+  "uqc": "OTH"
+ },
+ "997212": {
+  "description": "Rental of commercial property",
+  "rate": "18",
+  "uqc": "OTH"
+ },
+ "9984": {
+  "description": "Telecommunication and internet services",
+  "rate": "18",
+  "uqc": "OTH"
+ },
+ "996331": {
+  "description": "Restaurant and food services (staff meals)",
+  "rate": "5",
+  "uqc": "OTH"
+ },
+ "2710": {
+  "description": "Diesel and petrol",
+  "rate": "NONGST",
+  "uqc": "LTR"
+ }
+}

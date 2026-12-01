@@ -1,0 +1,20 @@
+Date,Doc,Kind,Party,GSTIN,POS,HSN,Rate,Taxable,Account,In 2B,Source
+2026-11-02,LP/1876,purchase_invoice,Lakshmi Pvt Ltd,36ARGCW8637S2Z7,36,8473,18,1790.34,Purchases,True,invoices/purchase_05.pdf
+2026-11-02,INV/2627/0105,sales_invoice,Om Pvt Ltd,36NSMCL3287C1ZZ,36,998314,18,131410.00,Sales,,invoices/sales_05.pdf
+2026-11-02,INV/2627/0105,sales_invoice,Om Pvt Ltd,36NSMCL3287C1ZZ,36,9987,18,3890.00,Sales,,invoices/sales_05.pdf
+2026-11-03,GS/8908,purchase_invoice,Ganesh Suppliers,36KIECG5116D2Z8,36,8473,18,1240.80,Purchases,True,invoices/purchase_01.pdf
+2026-11-03,GS/8908,purchase_invoice,Ganesh Suppliers,36KIECG5116D2Z8,36,8471,18,27803.80,Purchases,True,invoices/purchase_01.pdf
+2026-11-04,INV/2627/0102,sales_invoice,Kadakia Suppliers,36TCMCM9784R1ZG,36,9987,18,3000.00,Sales,,invoices/sales_02.pdf
+2026-11-08,BC/2981,purchase_invoice,Bhatt Caterers,36USGCW6763E3ZE,36,996331,5,1450.00,Staff welfare,True,invoices/purchase_08.jpg
+2026-11-08,INV/2627/0101,sales_invoice,Tara Industries,29ADLCZ4303S1Z9,29,998314,18,53610.00,Sales,,invoices/sales_01.pdf
+2026-11-09,LP/4716,purchase_invoice,Lakshmi Pvt Ltd,36ARGCW8637S2Z7,36,8473,18,2681.10,Purchases,True,invoices/purchase_02.pdf
+2026-11-09,LP/4716,purchase_invoice,Lakshmi Pvt Ltd,36ARGCW8637S2Z7,36,8471,18,55697.40,Purchases,True,invoices/purchase_02.pdf
+2026-11-10,NF/8545,purchase_invoice,NETLINK FIBRE PVT LTD,36ZSTCU5777V1ZX,36,9984,18,1980.00,Internet and phone,True,invoices/purchase_07.pdf
+2026-11-13,INV/2627/0104,sales_invoice,Kadakia Suppliers,36TCMCM9784R1ZG,36,9987,18,5610.00,Sales,,invoices/sales_04.pdf
+2026-11-18,SI/258,purchase_invoice,Shree Industries,36RDMCC8495S1ZQ,36,8473,18,1583.96,Purchases,False,invoices/purchase_03.jpg
+2026-11-23,GD/4944,purchase_invoice,Ganga Distributors,36LNCPV5951X2ZD,36,997212,18,26800.00,Rent,True,invoices/purchase_06.pdf
+2026-11-25,INV/2627/0103,sales_invoice,Om Pvt Ltd,36NSMCL3287C1ZZ,36,998314,18,85700.00,Sales,,invoices/sales_03.pdf
+2026-11-25,B-0001,sales_invoice,Walk-in customer,,36,9987,18,3540.00,Sales,,"sales_register.csv#rows=2,3"
+2026-11-25,B-0001,sales_invoice,Walk-in customer,,36,998314,18,145540.00,Sales,,"sales_register.csv#rows=2,3"
+2026-11-25,B-0002,sales_invoice,Walk-in customer,,36,9987,18,5970.00,Sales,,sales_register.csv#rows=4
+2026-11-26,GS/6845,purchase_invoice,Ganesh Suppliers,36KIECG5116D2Z8,36,8471,18,101968.00,Purchases,True,invoices/purchase_04.jpg

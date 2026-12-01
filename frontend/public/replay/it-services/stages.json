@@ -1,0 +1,2189 @@
+{
+ "case_id": "it-services",
+ "stages": [
+  {
+   "view": {
+    "case_id": "sample-it_services-42-c3de",
+    "status": "awaiting_review",
+    "error": null,
+    "business": {
+     "name": "Choudhury Tech Solutions",
+     "gstin": "36XIHFH2181S2ZN",
+     "state_code": "36",
+     "period": "2026-11",
+     "business_type": "Small IT services firm"
+    },
+    "timeline": [
+     {
+      "state": "intake",
+      "at": 1796108819.9085045,
+      "note": "13 invoice files, 16 bank lines"
+     },
+     {
+      "state": "extract",
+      "at": 1796108820.024546,
+      "note": "15 documents"
+     },
+     {
+      "state": "categorise",
+      "at": 1796108820.025087,
+      "note": ""
+     },
+     {
+      "state": "reconcile",
+      "at": 1796108820.0259147,
+      "note": "10 of 16 bank lines matched"
+     }
+    ],
+    "files": [
+     "bank_statement.csv",
+     "business.json",
+     "gstr2b.json",
+     "invoices/purchase_01.pdf",
+     "invoices/purchase_02.pdf",
+     "invoices/purchase_03.jpg",
+     "invoices/purchase_04.jpg",
+     "invoices/purchase_05.pdf",
+     "invoices/purchase_06.pdf",
+     "invoices/purchase_07.pdf",
+     "invoices/purchase_08.jpg",
+     "invoices/sales_01.pdf",
+     "invoices/sales_02.pdf",
+     "invoices/sales_03.pdf",
+     "invoices/sales_04.pdf",
+     "invoices/sales_05.pdf",
+     "sales_register.csv"
+    ],
+    "documents_detail": [
+     {
+      "key": "register:B-0001",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=2,3",
+      "number": "B-0001",
+      "date": "2026-11-25",
+      "party": "Walk-in customer",
+      "taxable": "149080.00",
+      "total": "175914.40",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0002",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=4",
+      "number": "B-0002",
+      "date": "2026-11-25",
+      "party": "Walk-in customer",
+      "taxable": "5970.00",
+      "total": "7044.60",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_01.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_01.pdf",
+      "number": "GS/8908",
+      "date": "2026-11-03",
+      "party": "Ganesh Suppliers",
+      "taxable": "29044.60",
+      "total": "34272.62",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_02.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_02.pdf",
+      "number": "LP/4716",
+      "date": "2026-11-09",
+      "party": "Lakshmi Pvt Ltd",
+      "taxable": "58378.50",
+      "total": "68886.64",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_03.jpg",
+      "status": "needs_manual",
+      "kind": null,
+      "file": "invoices/purchase_03.jpg",
+      "number": null,
+      "date": null,
+      "party": null,
+      "taxable": null,
+      "total": null,
+      "method": null,
+      "flags": [
+       "no recorded response for extract_invoice"
+      ]
+     },
+     {
+      "key": "file:invoices/purchase_04.jpg",
+      "status": "needs_manual",
+      "kind": null,
+      "file": "invoices/purchase_04.jpg",
+      "number": null,
+      "date": null,
+      "party": null,
+      "taxable": null,
+      "total": null,
+      "method": null,
+      "flags": [
+       "no recorded response for extract_invoice"
+      ]
+     },
+     {
+      "key": "file:invoices/purchase_05.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_05.pdf",
+      "number": "LP/1876",
+      "date": "2026-11-02",
+      "party": "Lakshmi Pvt Ltd",
+      "taxable": "1790.34",
+      "total": "2112.60",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_06.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_06.pdf",
+      "number": "GD/4944",
+      "date": "2026-11-23",
+      "party": "Ganga Distributors",
+      "taxable": "26800.00",
+      "total": "31624.00",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_07.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_07.pdf",
+      "number": "NF/8545",
+      "date": "2026-11-10",
+      "party": "NETLINK FIBRE PVT LTD",
+      "taxable": "1980.00",
+      "total": "2336.40",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_08.jpg",
+      "status": "needs_manual",
+      "kind": null,
+      "file": "invoices/purchase_08.jpg",
+      "number": null,
+      "date": null,
+      "party": null,
+      "taxable": null,
+      "total": null,
+      "method": null,
+      "flags": [
+       "no recorded response for extract_invoice"
+      ]
+     },
+     {
+      "key": "file:invoices/sales_01.pdf",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "invoices/sales_01.pdf",
+      "number": "INV/2627/0101",
+      "date": "2026-11-08",
+      "party": "Tara Industries",
+      "taxable": "53610.00",
+      "total": "63259.80",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/sales_02.pdf",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "invoices/sales_02.pdf",
+      "number": "INV/2627/0102",
+      "date": "2026-11-04",
+      "party": "Kadakia Suppliers",
+      "taxable": "3000.00",
+      "total": "3540.00",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/sales_03.pdf",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "invoices/sales_03.pdf",
+      "number": "INV/2627/0103",
+      "date": "2026-11-25",
+      "party": "Om Pvt Ltd",
+      "taxable": "85700.00",
+      "total": "101126.00",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/sales_04.pdf",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "invoices/sales_04.pdf",
+      "number": "INV/2627/0104",
+      "date": "2026-11-13",
+      "party": "Kadakia Suppliers",
+      "taxable": "5610.00",
+      "total": "6619.80",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/sales_05.pdf",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "invoices/sales_05.pdf",
+      "number": "INV/2627/0105",
+      "date": "2026-11-02",
+      "party": "Om Pvt Ltd",
+      "taxable": "135300.00",
+      "total": "159654.00",
+      "method": "parser",
+      "flags": []
+     }
+    ],
+    "review": [
+     {
+      "id": "unreadable_document:invoices/purchase_03.jpg",
+      "type": "unreadable_document",
+      "question": "Munshi could not read invoices/purchase_03.jpg with enough confidence. Please key in the invoice fields.",
+      "options": [
+       {
+        "key": "manual",
+        "label": "Enter the fields"
+       },
+       {
+        "key": "discard",
+        "label": "Not a bill for this month, discard"
+       }
+      ],
+      "suggested": "manual",
+      "impact": 0.0,
+      "confidence": 0.0,
+      "refs": [
+       "invoices/purchase_03.jpg"
+      ],
+      "blocking": true,
+      "status": "open",
+      "answer": null,
+      "answered_by": null,
+      "payload": null
+     },
+     {
+      "id": "unreadable_document:invoices/purchase_04.jpg",
+      "type": "unreadable_document",
+      "question": "Munshi could not read invoices/purchase_04.jpg with enough confidence. Please key in the invoice fields.",
+      "options": [
+       {
+        "key": "manual",
+        "label": "Enter the fields"
+       },
+       {
+        "key": "discard",
+        "label": "Not a bill for this month, discard"
+       }
+      ],
+      "suggested": "manual",
+      "impact": 0.0,
+      "confidence": 0.0,
+      "refs": [
+       "invoices/purchase_04.jpg"
+      ],
+      "blocking": true,
+      "status": "open",
+      "answer": null,
+      "answered_by": null,
+      "payload": null
+     },
+     {
+      "id": "unreadable_document:invoices/purchase_08.jpg",
+      "type": "unreadable_document",
+      "question": "Munshi could not read invoices/purchase_08.jpg with enough confidence. Please key in the invoice fields.",
+      "options": [
+       {
+        "key": "manual",
+        "label": "Enter the fields"
+       },
+       {
+        "key": "discard",
+        "label": "Not a bill for this month, discard"
+       }
+      ],
+      "suggested": "manual",
+      "impact": 0.0,
+      "confidence": 0.0,
+      "refs": [
+       "invoices/purchase_08.jpg"
+      ],
+      "blocking": true,
+      "status": "open",
+      "answer": null,
+      "answered_by": null,
+      "payload": null
+     }
+    ],
+    "summary": null,
+    "gstr3b": null,
+    "qa": null,
+    "outputs": {},
+    "llm_calls": [
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.9218316
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.9393625
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.9397426
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.9398415
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.9499838
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.9602194
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.9690664
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.9697528
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.979951
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.9926634
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108820.0027275
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108820.0127816
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108820.0242386
+     },
+     {
+      "task": "categorise_bank_txn",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108820.0258536
+     },
+     {
+      "task": "categorise_bank_txn",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108820.0258777
+     },
+     {
+      "task": "categorise_bank_txn",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108820.0258937
+     },
+     {
+      "task": "categorise_bank_txn",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108820.025906
+     }
+    ],
+    "timings": {},
+    "documents": 12,
+    "bank_lines": 16,
+    "bank_matched": 10
+   },
+   "answers": [
+    {
+     "id": "unreadable_document:invoices/purchase_03.jpg",
+     "answer": "manual",
+     "payload": {
+      "title": "invoice",
+      "number": "SI/258",
+      "date": "2026-11-18",
+      "seller_name": "Shree Industries",
+      "seller_gstin": "36RDMCC8495S1ZQ",
+      "buyer_name": "Choudhury Tech Solutions",
+      "buyer_gstin": "36XIHFH2181S2ZN",
+      "place_of_supply": "36",
+      "original_number": null,
+      "lines": [
+       {
+        "description": "Computer parts and accessori",
+        "hsn": "8473",
+        "qty": 2.0,
+        "uqc": "NOS",
+        "taxable_value": "1583.96",
+        "rate_printed": "18"
+       }
+      ]
+     },
+     "by": "reviewer"
+    },
+    {
+     "id": "unreadable_document:invoices/purchase_04.jpg",
+     "answer": "manual",
+     "payload": {
+      "title": "invoice",
+      "number": "GS/6845",
+      "date": "2026-11-26",
+      "seller_name": "Ganesh Suppliers",
+      "seller_gstin": "36KIECG5116D2Z8",
+      "buyer_name": "Choudhury Tech Solutions",
+      "buyer_gstin": "36XIHFH2181S2ZN",
+      "place_of_supply": "36",
+      "original_number": null,
+      "lines": [
+       {
+        "description": "Laptops and computers",
+        "hsn": "8471",
+        "qty": 2.0,
+        "uqc": "NOS",
+        "taxable_value": "101968.00",
+        "rate_printed": "18"
+       }
+      ]
+     },
+     "by": "reviewer"
+    },
+    {
+     "id": "unreadable_document:invoices/purchase_08.jpg",
+     "answer": "manual",
+     "payload": {
+      "title": "invoice",
+      "number": "BC/2981",
+      "date": "2026-11-08",
+      "seller_name": "Bhatt Caterers",
+      "seller_gstin": "36USGCW6763E3ZE",
+      "buyer_name": "Choudhury Tech Solutions",
+      "buyer_gstin": "36XIHFH2181S2ZN",
+      "place_of_supply": "36",
+      "original_number": null,
+      "lines": [
+       {
+        "description": "Staff lunch",
+        "hsn": "996331",
+        "qty": 1.0,
+        "uqc": "OTH",
+        "taxable_value": "1450.00",
+        "rate_printed": "5"
+       }
+      ]
+     },
+     "by": "reviewer"
+    }
+   ]
+  },
+  {
+   "view": {
+    "case_id": "sample-it_services-42-c3de",
+    "status": "awaiting_review",
+    "error": null,
+    "business": {
+     "name": "Choudhury Tech Solutions",
+     "gstin": "36XIHFH2181S2ZN",
+     "state_code": "36",
+     "period": "2026-11",
+     "business_type": "Small IT services firm"
+    },
+    "timeline": [
+     {
+      "state": "intake",
+      "at": 1796108819.9085045,
+      "note": "13 invoice files, 16 bank lines"
+     },
+     {
+      "state": "extract",
+      "at": 1796108820.024546,
+      "note": "15 documents"
+     },
+     {
+      "state": "categorise",
+      "at": 1796108820.025087,
+      "note": ""
+     },
+     {
+      "state": "reconcile",
+      "at": 1796108820.0259147,
+      "note": "10 of 16 bank lines matched"
+     },
+     {
+      "state": "categorise",
+      "at": 1796108820.044817,
+      "note": ""
+     },
+     {
+      "state": "reconcile",
+      "at": 1796108820.045477,
+      "note": "13 of 16 bank lines matched"
+     }
+    ],
+    "files": [
+     "bank_statement.csv",
+     "business.json",
+     "gstr2b.json",
+     "invoices/purchase_01.pdf",
+     "invoices/purchase_02.pdf",
+     "invoices/purchase_03.jpg",
+     "invoices/purchase_04.jpg",
+     "invoices/purchase_05.pdf",
+     "invoices/purchase_06.pdf",
+     "invoices/purchase_07.pdf",
+     "invoices/purchase_08.jpg",
+     "invoices/sales_01.pdf",
+     "invoices/sales_02.pdf",
+     "invoices/sales_03.pdf",
+     "invoices/sales_04.pdf",
+     "invoices/sales_05.pdf",
+     "sales_register.csv"
+    ],
+    "documents_detail": [
+     {
+      "key": "register:B-0001",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=2,3",
+      "number": "B-0001",
+      "date": "2026-11-25",
+      "party": "Walk-in customer",
+      "taxable": "149080.00",
+      "total": "175914.40",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0002",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=4",
+      "number": "B-0002",
+      "date": "2026-11-25",
+      "party": "Walk-in customer",
+      "taxable": "5970.00",
+      "total": "7044.60",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_01.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_01.pdf",
+      "number": "GS/8908",
+      "date": "2026-11-03",
+      "party": "Ganesh Suppliers",
+      "taxable": "29044.60",
+      "total": "34272.62",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_02.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_02.pdf",
+      "number": "LP/4716",
+      "date": "2026-11-09",
+      "party": "Lakshmi Pvt Ltd",
+      "taxable": "58378.50",
+      "total": "68886.64",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_03.jpg",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_03.jpg",
+      "number": "SI/258",
+      "date": "2026-11-18",
+      "party": "Shree Industries",
+      "taxable": "1583.96",
+      "total": "1869.08",
+      "method": "manual",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_04.jpg",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_04.jpg",
+      "number": "GS/6845",
+      "date": "2026-11-26",
+      "party": "Ganesh Suppliers",
+      "taxable": "101968.00",
+      "total": "120322.24",
+      "method": "manual",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_05.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_05.pdf",
+      "number": "LP/1876",
+      "date": "2026-11-02",
+      "party": "Lakshmi Pvt Ltd",
+      "taxable": "1790.34",
+      "total": "2112.60",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_06.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_06.pdf",
+      "number": "GD/4944",
+      "date": "2026-11-23",
+      "party": "Ganga Distributors",
+      "taxable": "26800.00",
+      "total": "31624.00",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_07.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_07.pdf",
+      "number": "NF/8545",
+      "date": "2026-11-10",
+      "party": "NETLINK FIBRE PVT LTD",
+      "taxable": "1980.00",
+      "total": "2336.40",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_08.jpg",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_08.jpg",
+      "number": "BC/2981",
+      "date": "2026-11-08",
+      "party": "Bhatt Caterers",
+      "taxable": "1450.00",
+      "total": "1522.50",
+      "method": "manual",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/sales_01.pdf",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "invoices/sales_01.pdf",
+      "number": "INV/2627/0101",
+      "date": "2026-11-08",
+      "party": "Tara Industries",
+      "taxable": "53610.00",
+      "total": "63259.80",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/sales_02.pdf",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "invoices/sales_02.pdf",
+      "number": "INV/2627/0102",
+      "date": "2026-11-04",
+      "party": "Kadakia Suppliers",
+      "taxable": "3000.00",
+      "total": "3540.00",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/sales_03.pdf",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "invoices/sales_03.pdf",
+      "number": "INV/2627/0103",
+      "date": "2026-11-25",
+      "party": "Om Pvt Ltd",
+      "taxable": "85700.00",
+      "total": "101126.00",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/sales_04.pdf",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "invoices/sales_04.pdf",
+      "number": "INV/2627/0104",
+      "date": "2026-11-13",
+      "party": "Kadakia Suppliers",
+      "taxable": "5610.00",
+      "total": "6619.80",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/sales_05.pdf",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "invoices/sales_05.pdf",
+      "number": "INV/2627/0105",
+      "date": "2026-11-02",
+      "party": "Om Pvt Ltd",
+      "taxable": "135300.00",
+      "total": "159654.00",
+      "method": "parser",
+      "flags": []
+     }
+    ],
+    "review": [
+     {
+      "id": "unreadable_document:invoices/purchase_03.jpg",
+      "type": "unreadable_document",
+      "question": "Munshi could not read invoices/purchase_03.jpg with enough confidence. Please key in the invoice fields.",
+      "options": [
+       {
+        "key": "manual",
+        "label": "Enter the fields"
+       },
+       {
+        "key": "discard",
+        "label": "Not a bill for this month, discard"
+       }
+      ],
+      "suggested": "manual",
+      "impact": 0.0,
+      "confidence": 0.0,
+      "refs": [
+       "invoices/purchase_03.jpg"
+      ],
+      "blocking": true,
+      "status": "resolved",
+      "answer": "manual",
+      "answered_by": "reviewer",
+      "payload": {
+       "title": "invoice",
+       "number": "SI/258",
+       "date": "2026-11-18",
+       "seller_name": "Shree Industries",
+       "seller_gstin": "36RDMCC8495S1ZQ",
+       "buyer_name": "Choudhury Tech Solutions",
+       "buyer_gstin": "36XIHFH2181S2ZN",
+       "place_of_supply": "36",
+       "original_number": null,
+       "lines": [
+        {
+         "description": "Computer parts and accessori",
+         "hsn": "8473",
+         "qty": 2.0,
+         "uqc": "NOS",
+         "taxable_value": "1583.96",
+         "rate_printed": "18"
+        }
+       ]
+      }
+     },
+     {
+      "id": "unreadable_document:invoices/purchase_04.jpg",
+      "type": "unreadable_document",
+      "question": "Munshi could not read invoices/purchase_04.jpg with enough confidence. Please key in the invoice fields.",
+      "options": [
+       {
+        "key": "manual",
+        "label": "Enter the fields"
+       },
+       {
+        "key": "discard",
+        "label": "Not a bill for this month, discard"
+       }
+      ],
+      "suggested": "manual",
+      "impact": 0.0,
+      "confidence": 0.0,
+      "refs": [
+       "invoices/purchase_04.jpg"
+      ],
+      "blocking": true,
+      "status": "resolved",
+      "answer": "manual",
+      "answered_by": "reviewer",
+      "payload": {
+       "title": "invoice",
+       "number": "GS/6845",
+       "date": "2026-11-26",
+       "seller_name": "Ganesh Suppliers",
+       "seller_gstin": "36KIECG5116D2Z8",
+       "buyer_name": "Choudhury Tech Solutions",
+       "buyer_gstin": "36XIHFH2181S2ZN",
+       "place_of_supply": "36",
+       "original_number": null,
+       "lines": [
+        {
+         "description": "Laptops and computers",
+         "hsn": "8471",
+         "qty": 2.0,
+         "uqc": "NOS",
+         "taxable_value": "101968.00",
+         "rate_printed": "18"
+        }
+       ]
+      }
+     },
+     {
+      "id": "unreadable_document:invoices/purchase_08.jpg",
+      "type": "unreadable_document",
+      "question": "Munshi could not read invoices/purchase_08.jpg with enough confidence. Please key in the invoice fields.",
+      "options": [
+       {
+        "key": "manual",
+        "label": "Enter the fields"
+       },
+       {
+        "key": "discard",
+        "label": "Not a bill for this month, discard"
+       }
+      ],
+      "suggested": "manual",
+      "impact": 0.0,
+      "confidence": 0.0,
+      "refs": [
+       "invoices/purchase_08.jpg"
+      ],
+      "blocking": true,
+      "status": "resolved",
+      "answer": "manual",
+      "answered_by": "reviewer",
+      "payload": {
+       "title": "invoice",
+       "number": "BC/2981",
+       "date": "2026-11-08",
+       "seller_name": "Bhatt Caterers",
+       "seller_gstin": "36USGCW6763E3ZE",
+       "buyer_name": "Choudhury Tech Solutions",
+       "buyer_gstin": "36XIHFH2181S2ZN",
+       "place_of_supply": "36",
+       "original_number": null,
+       "lines": [
+        {
+         "description": "Staff lunch",
+         "hsn": "996331",
+         "qty": 1.0,
+         "uqc": "OTH",
+         "taxable_value": "1450.00",
+         "rate_printed": "5"
+        }
+       ]
+      }
+     },
+     {
+      "id": "not_in_2b:invoices/purchase_03.jpg",
+      "type": "not_in_2b",
+      "question": "SI/258 from Shree Industries (GST Rs 285.12) is not in your GSTR-2B. The supplier may not have filed yet. Defer the credit to a later month?",
+      "options": [
+       {
+        "key": "defer",
+        "label": "Defer the credit"
+       },
+       {
+        "key": "claim",
+        "label": "Claim it anyway"
+       }
+      ],
+      "suggested": "defer",
+      "impact": 285.12,
+      "confidence": 0.95,
+      "refs": [
+       "invoices/purchase_03.jpg"
+      ],
+      "blocking": true,
+      "status": "open",
+      "answer": null,
+      "answered_by": null,
+      "payload": null
+     },
+     {
+      "id": "payment_without_invoice:U9373467065",
+      "type": "payment_without_invoice",
+      "question": "Rs 22836.00 paid on 2026-11-22 ('UPI DR ADVAY PVT') has no invoice. What was it?",
+      "options": [
+       {
+        "key": "expense_no_itc",
+        "label": "Business purchase, no GST credit"
+       },
+       {
+        "key": "drawings",
+        "label": "Personal / owner drawings"
+       },
+       {
+        "key": "ask_invoice",
+        "label": "I will get the invoice"
+       }
+      ],
+      "suggested": "expense_no_itc",
+      "impact": 22836.0,
+      "confidence": 0.0,
+      "refs": [
+       "U9373467065"
+      ],
+      "blocking": true,
+      "status": "open",
+      "answer": null,
+      "answered_by": null,
+      "payload": null
+     }
+    ],
+    "summary": null,
+    "gstr3b": null,
+    "qa": null,
+    "outputs": {},
+    "llm_calls": [
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.9218316
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.9393625
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.9397426
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.9398415
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.9499838
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.9602194
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.9690664
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.9697528
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.979951
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.9926634
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108820.0027275
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108820.0127816
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108820.0242386
+     },
+     {
+      "task": "categorise_bank_txn",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108820.0258536
+     },
+     {
+      "task": "categorise_bank_txn",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108820.0258777
+     },
+     {
+      "task": "categorise_bank_txn",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108820.0258937
+     },
+     {
+      "task": "categorise_bank_txn",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108820.025906
+     },
+     {
+      "task": "categorise_bank_txn",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108820.045453
+     }
+    ],
+    "timings": {},
+    "documents": 15,
+    "bank_lines": 16,
+    "bank_matched": 13
+   },
+   "answers": [
+    {
+     "id": "not_in_2b:invoices/purchase_03.jpg",
+     "answer": "defer",
+     "payload": null,
+     "by": "reviewer"
+    },
+    {
+     "id": "payment_without_invoice:U9373467065",
+     "answer": "expense_no_itc",
+     "payload": null,
+     "by": "reviewer"
+    }
+   ]
+  },
+  {
+   "view": {
+    "case_id": "sample-it_services-42-c3de",
+    "status": "done",
+    "error": null,
+    "business": {
+     "name": "Choudhury Tech Solutions",
+     "gstin": "36XIHFH2181S2ZN",
+     "state_code": "36",
+     "period": "2026-11",
+     "business_type": "Small IT services firm"
+    },
+    "timeline": [
+     {
+      "state": "intake",
+      "at": 1796108819.9085045,
+      "note": "13 invoice files, 16 bank lines"
+     },
+     {
+      "state": "extract",
+      "at": 1796108820.024546,
+      "note": "15 documents"
+     },
+     {
+      "state": "categorise",
+      "at": 1796108820.025087,
+      "note": ""
+     },
+     {
+      "state": "reconcile",
+      "at": 1796108820.0259147,
+      "note": "10 of 16 bank lines matched"
+     },
+     {
+      "state": "categorise",
+      "at": 1796108820.044817,
+      "note": ""
+     },
+     {
+      "state": "reconcile",
+      "at": 1796108820.045477,
+      "note": "13 of 16 bank lines matched"
+     },
+     {
+      "state": "categorise",
+      "at": 1796108820.0557733,
+      "note": ""
+     },
+     {
+      "state": "reconcile",
+      "at": 1796108820.0564075,
+      "note": "13 of 16 bank lines matched"
+     },
+     {
+      "state": "tax",
+      "at": 1796108820.057424,
+      "note": "cash payable Rs 39295.54"
+     },
+     {
+      "state": "qa",
+      "at": 1796108820.0610905,
+      "note": "passed"
+     },
+     {
+      "state": "deliver",
+      "at": 1796108820.0619943,
+      "note": "10 files"
+     }
+    ],
+    "files": [
+     "bank_statement.csv",
+     "business.json",
+     "gstr2b.json",
+     "invoices/purchase_01.pdf",
+     "invoices/purchase_02.pdf",
+     "invoices/purchase_03.jpg",
+     "invoices/purchase_04.jpg",
+     "invoices/purchase_05.pdf",
+     "invoices/purchase_06.pdf",
+     "invoices/purchase_07.pdf",
+     "invoices/purchase_08.jpg",
+     "invoices/sales_01.pdf",
+     "invoices/sales_02.pdf",
+     "invoices/sales_03.pdf",
+     "invoices/sales_04.pdf",
+     "invoices/sales_05.pdf",
+     "sales_register.csv"
+    ],
+    "documents_detail": [
+     {
+      "key": "register:B-0001",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=2,3",
+      "number": "B-0001",
+      "date": "2026-11-25",
+      "party": "Walk-in customer",
+      "taxable": "149080.00",
+      "total": "175914.40",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0002",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=4",
+      "number": "B-0002",
+      "date": "2026-11-25",
+      "party": "Walk-in customer",
+      "taxable": "5970.00",
+      "total": "7044.60",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_01.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_01.pdf",
+      "number": "GS/8908",
+      "date": "2026-11-03",
+      "party": "Ganesh Suppliers",
+      "taxable": "29044.60",
+      "total": "34272.62",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_02.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_02.pdf",
+      "number": "LP/4716",
+      "date": "2026-11-09",
+      "party": "Lakshmi Pvt Ltd",
+      "taxable": "58378.50",
+      "total": "68886.64",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_03.jpg",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_03.jpg",
+      "number": "SI/258",
+      "date": "2026-11-18",
+      "party": "Shree Industries",
+      "taxable": "1583.96",
+      "total": "1869.08",
+      "method": "manual",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_04.jpg",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_04.jpg",
+      "number": "GS/6845",
+      "date": "2026-11-26",
+      "party": "Ganesh Suppliers",
+      "taxable": "101968.00",
+      "total": "120322.24",
+      "method": "manual",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_05.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_05.pdf",
+      "number": "LP/1876",
+      "date": "2026-11-02",
+      "party": "Lakshmi Pvt Ltd",
+      "taxable": "1790.34",
+      "total": "2112.60",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_06.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_06.pdf",
+      "number": "GD/4944",
+      "date": "2026-11-23",
+      "party": "Ganga Distributors",
+      "taxable": "26800.00",
+      "total": "31624.00",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_07.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_07.pdf",
+      "number": "NF/8545",
+      "date": "2026-11-10",
+      "party": "NETLINK FIBRE PVT LTD",
+      "taxable": "1980.00",
+      "total": "2336.40",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_08.jpg",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_08.jpg",
+      "number": "BC/2981",
+      "date": "2026-11-08",
+      "party": "Bhatt Caterers",
+      "taxable": "1450.00",
+      "total": "1522.50",
+      "method": "manual",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/sales_01.pdf",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "invoices/sales_01.pdf",
+      "number": "INV/2627/0101",
+      "date": "2026-11-08",
+      "party": "Tara Industries",
+      "taxable": "53610.00",
+      "total": "63259.80",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/sales_02.pdf",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "invoices/sales_02.pdf",
+      "number": "INV/2627/0102",
+      "date": "2026-11-04",
+      "party": "Kadakia Suppliers",
+      "taxable": "3000.00",
+      "total": "3540.00",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/sales_03.pdf",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "invoices/sales_03.pdf",
+      "number": "INV/2627/0103",
+      "date": "2026-11-25",
+      "party": "Om Pvt Ltd",
+      "taxable": "85700.00",
+      "total": "101126.00",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/sales_04.pdf",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "invoices/sales_04.pdf",
+      "number": "INV/2627/0104",
+      "date": "2026-11-13",
+      "party": "Kadakia Suppliers",
+      "taxable": "5610.00",
+      "total": "6619.80",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/sales_05.pdf",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "invoices/sales_05.pdf",
+      "number": "INV/2627/0105",
+      "date": "2026-11-02",
+      "party": "Om Pvt Ltd",
+      "taxable": "135300.00",
+      "total": "159654.00",
+      "method": "parser",
+      "flags": []
+     }
+    ],
+    "review": [
+     {
+      "id": "unreadable_document:invoices/purchase_03.jpg",
+      "type": "unreadable_document",
+      "question": "Munshi could not read invoices/purchase_03.jpg with enough confidence. Please key in the invoice fields.",
+      "options": [
+       {
+        "key": "manual",
+        "label": "Enter the fields"
+       },
+       {
+        "key": "discard",
+        "label": "Not a bill for this month, discard"
+       }
+      ],
+      "suggested": "manual",
+      "impact": 0.0,
+      "confidence": 0.0,
+      "refs": [
+       "invoices/purchase_03.jpg"
+      ],
+      "blocking": true,
+      "status": "resolved",
+      "answer": "manual",
+      "answered_by": "reviewer",
+      "payload": {
+       "title": "invoice",
+       "number": "SI/258",
+       "date": "2026-11-18",
+       "seller_name": "Shree Industries",
+       "seller_gstin": "36RDMCC8495S1ZQ",
+       "buyer_name": "Choudhury Tech Solutions",
+       "buyer_gstin": "36XIHFH2181S2ZN",
+       "place_of_supply": "36",
+       "original_number": null,
+       "lines": [
+        {
+         "description": "Computer parts and accessori",
+         "hsn": "8473",
+         "qty": 2.0,
+         "uqc": "NOS",
+         "taxable_value": "1583.96",
+         "rate_printed": "18"
+        }
+       ]
+      }
+     },
+     {
+      "id": "unreadable_document:invoices/purchase_04.jpg",
+      "type": "unreadable_document",
+      "question": "Munshi could not read invoices/purchase_04.jpg with enough confidence. Please key in the invoice fields.",
+      "options": [
+       {
+        "key": "manual",
+        "label": "Enter the fields"
+       },
+       {
+        "key": "discard",
+        "label": "Not a bill for this month, discard"
+       }
+      ],
+      "suggested": "manual",
+      "impact": 0.0,
+      "confidence": 0.0,
+      "refs": [
+       "invoices/purchase_04.jpg"
+      ],
+      "blocking": true,
+      "status": "resolved",
+      "answer": "manual",
+      "answered_by": "reviewer",
+      "payload": {
+       "title": "invoice",
+       "number": "GS/6845",
+       "date": "2026-11-26",
+       "seller_name": "Ganesh Suppliers",
+       "seller_gstin": "36KIECG5116D2Z8",
+       "buyer_name": "Choudhury Tech Solutions",
+       "buyer_gstin": "36XIHFH2181S2ZN",
+       "place_of_supply": "36",
+       "original_number": null,
+       "lines": [
+        {
+         "description": "Laptops and computers",
+         "hsn": "8471",
+         "qty": 2.0,
+         "uqc": "NOS",
+         "taxable_value": "101968.00",
+         "rate_printed": "18"
+        }
+       ]
+      }
+     },
+     {
+      "id": "unreadable_document:invoices/purchase_08.jpg",
+      "type": "unreadable_document",
+      "question": "Munshi could not read invoices/purchase_08.jpg with enough confidence. Please key in the invoice fields.",
+      "options": [
+       {
+        "key": "manual",
+        "label": "Enter the fields"
+       },
+       {
+        "key": "discard",
+        "label": "Not a bill for this month, discard"
+       }
+      ],
+      "suggested": "manual",
+      "impact": 0.0,
+      "confidence": 0.0,
+      "refs": [
+       "invoices/purchase_08.jpg"
+      ],
+      "blocking": true,
+      "status": "resolved",
+      "answer": "manual",
+      "answered_by": "reviewer",
+      "payload": {
+       "title": "invoice",
+       "number": "BC/2981",
+       "date": "2026-11-08",
+       "seller_name": "Bhatt Caterers",
+       "seller_gstin": "36USGCW6763E3ZE",
+       "buyer_name": "Choudhury Tech Solutions",
+       "buyer_gstin": "36XIHFH2181S2ZN",
+       "place_of_supply": "36",
+       "original_number": null,
+       "lines": [
+        {
+         "description": "Staff lunch",
+         "hsn": "996331",
+         "qty": 1.0,
+         "uqc": "OTH",
+         "taxable_value": "1450.00",
+         "rate_printed": "5"
+        }
+       ]
+      }
+     },
+     {
+      "id": "not_in_2b:invoices/purchase_03.jpg",
+      "type": "not_in_2b",
+      "question": "SI/258 from Shree Industries (GST Rs 285.12) is not in your GSTR-2B. The supplier may not have filed yet. Defer the credit to a later month?",
+      "options": [
+       {
+        "key": "defer",
+        "label": "Defer the credit"
+       },
+       {
+        "key": "claim",
+        "label": "Claim it anyway"
+       }
+      ],
+      "suggested": "defer",
+      "impact": 285.12,
+      "confidence": 0.95,
+      "refs": [
+       "invoices/purchase_03.jpg"
+      ],
+      "blocking": true,
+      "status": "resolved",
+      "answer": "defer",
+      "answered_by": "reviewer",
+      "payload": null
+     },
+     {
+      "id": "payment_without_invoice:U9373467065",
+      "type": "payment_without_invoice",
+      "question": "Rs 22836.00 paid on 2026-11-22 ('UPI DR ADVAY PVT') has no invoice. What was it?",
+      "options": [
+       {
+        "key": "expense_no_itc",
+        "label": "Business purchase, no GST credit"
+       },
+       {
+        "key": "drawings",
+        "label": "Personal / owner drawings"
+       },
+       {
+        "key": "ask_invoice",
+        "label": "I will get the invoice"
+       }
+      ],
+      "suggested": "expense_no_itc",
+      "impact": 22836.0,
+      "confidence": 0.0,
+      "refs": [
+       "U9373467065"
+      ],
+      "blocking": true,
+      "status": "resolved",
+      "answer": "expense_no_itc",
+      "answered_by": "reviewer",
+      "payload": null
+     }
+    ],
+    "summary": {
+     "cash_payable": {
+      "igst": 9649.8,
+      "cgst": 14822.87,
+      "sgst": 14822.87
+     },
+     "cash_payable_total": 39295.54,
+     "credit_carried_forward": {
+      "igst": 0.0,
+      "cgst": 0.0,
+      "sgst": 0.0
+     },
+     "itc_used": {
+      "cgst->cgst": 19796.53,
+      "sgst->sgst": 19796.53
+     },
+     "itc_deferred_total": 285.12,
+     "itc_deferred_docs": [
+      "file:invoices/purchase_03.jpg"
+     ]
+    },
+    "gstr3b": {
+     "gstin": "36XIHFH2181S2ZN",
+     "ret_period": "112026",
+     "sup_details": {
+      "osup_det": {
+       "txval": 438270.0,
+       "iamt": 9649.8,
+       "camt": 34619.4,
+       "samt": 34619.4,
+       "csamt": 0.0
+      },
+      "osup_zero": {
+       "txval": 0.0,
+       "iamt": 0.0,
+       "csamt": 0.0
+      },
+      "osup_nil_exmp": {
+       "txval": 0.0
+      },
+      "isup_rev": {
+       "txval": 0.0,
+       "iamt": 0.0,
+       "camt": 0.0,
+       "samt": 0.0,
+       "csamt": 0.0
+      },
+      "osup_nongst": {
+       "txval": 0.0
+      }
+     },
+     "inter_sup": {
+      "unreg_details": [],
+      "comp_details": [],
+      "uin_details": []
+     },
+     "itc_elg": {
+      "itc_avl": [
+       {
+        "ty": "IMPG",
+        "iamt": 0.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0.0
+       },
+       {
+        "ty": "IMPS",
+        "iamt": 0.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0.0
+       },
+       {
+        "ty": "ISRC",
+        "iamt": 0.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0.0
+       },
+       {
+        "ty": "ISD",
+        "iamt": 0.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0.0
+       },
+       {
+        "ty": "OTH",
+        "iamt": 0.0,
+        "camt": 19832.78,
+        "samt": 19832.78,
+        "csamt": 0.0
+       }
+      ],
+      "itc_rev": [
+       {
+        "ty": "RUL",
+        "iamt": 0.0,
+        "camt": 36.25,
+        "samt": 36.25,
+        "csamt": 0.0
+       },
+       {
+        "ty": "OTH",
+        "iamt": 0.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0.0
+       }
+      ],
+      "itc_net": {
+       "iamt": 0.0,
+       "camt": 19796.53,
+       "samt": 19796.53,
+       "csamt": 0.0
+      },
+      "itc_inelg": [
+       {
+        "ty": "RUL",
+        "iamt": 0.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0.0
+       },
+       {
+        "ty": "OTH",
+        "iamt": 0.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0.0
+       }
+      ]
+     },
+     "inward_sup": {
+      "isup_details": [
+       {
+        "ty": "GST",
+        "inter": 0.0,
+        "intra": 0.0
+       },
+       {
+        "ty": "NONGST",
+        "inter": 0.0,
+        "intra": 0.0
+       }
+      ]
+     }
+    },
+    "qa": {
+     "passed": true,
+     "failures": [],
+     "checks_passed": [
+      "gstr1 matches its JSON Schema",
+      "gstr3b matches its JSON Schema",
+      "month matches its JSON Schema",
+      "GSTR-1 taxable outward supplies equal GSTR-3B 3.1(a)",
+      "tax type follows supplier state and place of supply",
+      "net ITC <= ITC available",
+      "credit is claimed only on documents found in GSTR-2B (or approved by a reviewer)",
+      "every ledger document traces to an uploaded file",
+      "every bank line is categorised or matched",
+      "cash payable is never negative",
+      "no blocking review items left open"
+     ]
+    },
+    "outputs": {
+     "ledger": "ledger.json",
+     "gstr1": "gstr1.json",
+     "gstr3b": "gstr3b.json",
+     "summary": "summary.json",
+     "qa": "qa.json",
+     "review_log": "review_log.json",
+     "ledger_csv": "ledger.csv",
+     "bank": "bank_reconciliation.csv",
+     "pnl": "pnl.csv",
+     "owner_note": "owner_note.md"
+    },
+    "llm_calls": [
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.9218316
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.9393625
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.9397426
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.9398415
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.9499838
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.9602194
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.9690664
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.9697528
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.979951
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108819.9926634
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108820.0027275
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108820.0127816
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108820.0242386
+     },
+     {
+      "task": "categorise_bank_txn",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108820.0258536
+     },
+     {
+      "task": "categorise_bank_txn",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108820.0258777
+     },
+     {
+      "task": "categorise_bank_txn",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108820.0258937
+     },
+     {
+      "task": "categorise_bank_txn",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108820.025906
+     },
+     {
+      "task": "categorise_bank_txn",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108820.045453
+     },
+     {
+      "task": "categorise_bank_txn",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108820.0563915
+     },
+     {
+      "task": "owner_note",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108820.0619645
+     }
+    ],
+    "timings": {
+     "seconds": 0.01
+    },
+    "documents": 15,
+    "bank_lines": 16,
+    "bank_matched": 13
+   },
+   "answers": []
+  }
+ ]
+}

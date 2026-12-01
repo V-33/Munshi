@@ -1,92 +1,220 @@
 "use client";
 import { useRouter } from "next/navigation";
-import { useState } from "react";
-import { API, CaseView, api } from "@/lib/api";
+import { useEffect, useRef, useState } from "react";
+import { API, FORCE_REPLAY, REPLAYS, client } from "@/lib/api";
+import { replay } from "@/lib/replay";
+import { checkGstin } from "@/lib/gstin";
+import { useApiHealth } from "@/components/ModeBadge";
+import { HeroScene } from "@/components/landing/HeroScene";
+import { HeroCopy } from "@/components/landing/HeroCopy";
+import { StepsStory } from "@/components/landing/StepsStory";
+import { VerifyTerminal } from "@/components/landing/VerifyTerminal";
+import { Reveal } from "@/components/landing/Reveal";
 
-const SAMPLES = [
+const ARCHETYPES = [
+  { key: "electronics", label: "Electronics shop" },
   { key: "kirana", label: "General store" },
   { key: "d2c_apparel", label: "Online clothing seller" },
-  { key: "electronics", label: "Electronics and repair shop" },
-  { key: "it_services", label: "Small IT services firm" },
+  { key: "it_services", label: "IT services firm" },
 ];
+
+function kindOf(name: string) {
+  const n = name.toLowerCase();
+  if (/2b/.test(n) && n.endsWith(".json")) return "GSTR-2B";
+  if (/bank|statement/.test(n) && n.endsWith(".csv")) return "Bank statement";
+  if (/register|sales/.test(n) && n.endsWith(".csv")) return "Sales register";
+  if (/\.(pdf|jpe?g|png)$/.test(n)) return "Invoice";
+  return "Other";
+}
 
 export default function Home() {
   const router = useRouter();
-  const [busy, setBusy] = useState(false);
+  const health = useApiHealth();
+  const live = health === "live";
+  const [busy, setBusy] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [gstin, setGstin] = useState("");
-  const [gstinState, setGstinState] = useState<null | { valid: boolean; reason: string }>(null);
+  const [files, setFiles] = useState<File[]>([]);
+  const [drag, setDrag] = useState(false);
+  const input = useRef<HTMLInputElement>(null);
 
-  async function sample(archetype: string) {
-    setBusy(true); setError(null);
+  useEffect(() => { router.prefetch("/cases/replay-sample-month"); }, [router]);
+
+  function go(id: string) { router.push(`/cases/${id}?play=1`); }
+
+  async function runSample() {
+    setError(null);
+    if (!live) { go(replay.newId("sample-month")); return; }
+    setBusy("sample");
     try {
-      const seed = Math.floor(Math.random() * 100000);
-      const c = await api<CaseView>(`/cases/sample?archetype=${archetype}&seed=${seed}`, { method: "POST" });
-      router.push(`/cases/${c.case_id}`);
-    } catch (e) { setError(String(e)); setBusy(false); }
+      // the same business-month as the recording, run fresh through the live pipeline
+      const v = await client.sample("electronics", 101);
+      go(v.case_id);
+    } catch {
+      go(replay.newId("sample-month")); // never stall a demo: fall back to the recorded run
+    }
   }
 
-  async function checkGstin(v: string) {
-    setGstin(v.toUpperCase());
-    if (v.length === 15) setGstinState(await api(`/gstin/${v.toUpperCase()}`));
-    else setGstinState(null);
+  async function runArchetype(a: string, hard = false) {
+    setBusy(hard ? "hard" : a); setError(null);
+    try { go((await client.sample(a, undefined, hard)).case_id); } catch (e) { setError((e as Error).message); setBusy(null); }
   }
 
   async function upload(e: React.FormEvent<HTMLFormElement>) {
-    e.preventDefault(); setBusy(true); setError(null);
-    try {
-      const r = await fetch(`${API}/cases`, { method: "POST", body: new FormData(e.currentTarget) });
-      if (!r.ok) throw new Error(await r.text());
-      const c: CaseView = await r.json();
-      router.push(`/cases/${c.case_id}`);
-    } catch (err) { setError(String(err)); setBusy(false); }
+    e.preventDefault();
+    if (!files.length) { setError("Add the month's files first."); return; }
+    const form = new FormData(e.currentTarget);
+    form.delete("files");
+    files.forEach((f) => form.append("files", f));
+    setBusy("upload"); setError(null);
+    try { go((await client.upload(form)).case_id); } catch (err) { setError((err as Error).message); setBusy(null); }
   }
 
+  const g = gstin ? checkGstin(gstin) : null;
+  const uploadsOff = !API || FORCE_REPLAY || health === "offline";
+
   return (
-    <div className="space-y-8">
-      <section>
-        <h1 className="text-3xl font-semibold tracking-tight">Send us your month. Get back filing-ready GST returns.</h1>
-        <p className="mt-2 max-w-2xl text-stone-600">
-          Upload your invoices, bank statement and GSTR-2B. Munshi&apos;s agents read every bill, reconcile your bank,
-          compute GSTR-1 and GSTR-3B, and ask you only about the few things that need a person.
-        </p>
+    <div>
+      {/* hero */}
+      <section className="relative overflow-hidden bg-ledger-900 text-paper">
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_60%_at_75%_40%,rgba(47,122,85,.45),transparent_70%)]" />
+        <div className="pointer-events-none absolute inset-0 opacity-[.07] [background-image:linear-gradient(rgba(255,255,255,.6)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.6)_1px,transparent_1px)] [background-size:48px_48px]" />
+        <div className="relative mx-auto grid max-w-6xl items-center gap-6 px-4 pb-16 pt-14 lg:grid-cols-[1.15fr_1fr] lg:pb-24 lg:pt-20">
+          <HeroCopy
+            busy={busy === "sample"}
+            onSample={runSample}
+            note={live ? "Runs live on the API: a synthetic electronics shop's November." : health === "waking" ? "The API is waking up; until it answers, the sample replays a recorded run." : "Replays a recorded run of the real pipeline. No sign-up, no keys."}
+          />
+          <HeroScene />
+        </div>
       </section>
 
-      <section className="card">
-        <h2 className="font-semibold">Try a sample month</h2>
-        <p className="mt-1 text-sm text-stone-600">A synthetic business-month, with messy photos and a few planted problems.</p>
-        <div className="mt-4 flex flex-wrap gap-2">
-          {SAMPLES.map((s) => (
-            <button key={s.key} className="btn-ghost" disabled={busy} onClick={() => sample(s.key)}>{s.label}</button>
+      {/* proof band */}
+      <Reveal className="border-b border-stone-200 bg-white">
+        <div className="mx-auto grid max-w-6xl grid-cols-2 gap-y-8 px-4 py-10 sm:grid-cols-4">
+          {[
+            ["8", "steps, each with narrow tools", ""],
+            ["12", "independent checks on every return", ""],
+            ["0", "sums done by a language model", ""],
+            ["0", "spent on models: free tiers only", "₹"],
+          ].map(([n, label, pre]) => (
+            <div key={label} className="reveal px-2">
+              <p className="font-serif text-5xl font-semibold tracking-tight text-ledger-700">{pre}<span className="count" data-to={n}>{n}</span></p>
+              <p className="mt-1 max-w-[14rem] text-sm text-stone-600">{label}</p>
+            </div>
           ))}
         </div>
+      </Reveal>
+
+      {/* the story */}
+      <section className="mx-auto max-w-6xl px-4 py-20">
+        <Reveal className="max-w-2xl">
+          <p className="reveal eyebrow text-ledger-700">How a month closes</p>
+          <h2 className="reveal mt-3 font-serif text-4xl font-semibold leading-tight sm:text-5xl">Seven agents do the work. A person makes the calls.</h2>
+          <p className="reveal mt-4 text-lg text-stone-600">Each step has one job and narrow tools. Anything that needs judgment stops at a person instead of being guessed.</p>
+        </Reveal>
+        <div className="mt-12"><StepsStory /></div>
       </section>
 
-      <form className="card space-y-4" onSubmit={upload}>
-        <h2 className="font-semibold">Upload your own month</h2>
-        <div className="grid gap-4 sm:grid-cols-3">
-          <label className="text-sm">Business name
-            <input name="name" required className="mt-1 w-full rounded-lg border border-stone-300 px-3 py-2" />
-          </label>
-          <label className="text-sm">GSTIN
-            <input name="gstin" required value={gstin} onChange={(e) => checkGstin(e.target.value)} maxLength={15}
-              className="num mt-1 w-full rounded-lg border border-stone-300 px-3 py-2" />
-            {gstinState && (
-              <span className={`text-xs ${gstinState.valid ? "text-ledger-700" : "text-flag-500"}`}>
-                {gstinState.valid ? "Valid GSTIN" : `Not valid: ${gstinState.reason}`}
-              </span>
-            )}
-          </label>
-          <label className="text-sm">Month
-            <input name="period" type="month" required defaultValue="2026-11" className="mt-1 w-full rounded-lg border border-stone-300 px-3 py-2" />
-          </label>
+      {/* verification */}
+      <section className="bg-ledger-900 text-paper">
+        <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 py-20 lg:grid-cols-[1fr_1.15fr]">
+          <Reveal>
+            <p className="reveal eyebrow text-emerald-300/80">Don&apos;t trust it. Check it.</p>
+            <h2 className="reveal mt-3 font-serif text-4xl font-semibold leading-tight sm:text-5xl">The code that makes a return never grades it.</h2>
+            <ul className="mt-6 space-y-4 text-ledger-100">
+              {[
+                ["Two calculators, no shared code.", "The pipeline computes tax in integer paise; a separate reference calculator recomputes it in decimals. They must agree to the paisa."],
+                ["Official shapes.", "GSTR-1 and GSTR-3B are checked against JSON Schemas built from the GSTN formats."],
+                ["Every figure has a source.", "Each ledger line traces to an uploaded file by its hash, and every decision a person made is in the review log."],
+              ].map(([t, d]) => (
+                <li key={t} className="reveal"><p className="font-semibold text-paper">{t}</p><p className="mt-0.5 text-sm text-ledger-100/80">{d}</p></li>
+              ))}
+            </ul>
+          </Reveal>
+          <VerifyTerminal />
         </div>
-        <label className="block text-sm">Invoices (PDF or photos), bank statement CSV, sales register CSV, GSTR-2B JSON
-          <input name="files" type="file" multiple required className="mt-1 block w-full text-sm" />
-        </label>
-        <button className="btn-primary" disabled={busy}>{busy ? "Working..." : "Close my month"}</button>
-      </form>
-      {error && <p className="text-sm text-flag-500">{error}</p>}
+      </section>
+
+      {/* start */}
+      <section id="start" className="mx-auto max-w-6xl scroll-mt-16 space-y-6 px-4 py-20">
+        <Reveal>
+          <p className="reveal eyebrow text-ledger-700">Try it</p>
+          <h2 className="reveal mt-3 font-serif text-4xl font-semibold">Close a month now</h2>
+        </Reveal>
+        <div className="grid gap-4 lg:grid-cols-[1fr_1.3fr]">
+          <div className="card space-y-4">
+            <div>
+              <h3 className="font-semibold">Recorded sample months</h3>
+              <p className="mt-1 text-sm text-stone-600">Synthetic businesses with messy photos and planted problems. Always available.</p>
+            </div>
+            {REPLAYS.map((r) => (
+              <button key={r.name} onClick={() => go(replay.newId(r.name))}
+                className="group block w-full rounded-xl border border-stone-200 px-4 py-3 text-left transition hover:-translate-y-0.5 hover:border-ledger-500 hover:bg-ledger-50 hover:shadow-md">
+                <span className="flex items-center justify-between text-sm font-semibold">{r.label}<span className="text-stone-300 transition group-hover:translate-x-1 group-hover:text-ledger-700">→</span></span>
+                <span className="block text-xs text-stone-500">{r.blurb}</span>
+              </button>
+            ))}
+            {live && (
+              <div className="border-t border-stone-100 pt-4">
+                <h3 className="text-sm font-semibold">Or generate a fresh month, live</h3>
+                <div className="mt-2 flex flex-wrap gap-2">
+                  {ARCHETYPES.map((a) => (
+                    <button key={a.key} className="btn-ghost btn-sm" disabled={!!busy} onClick={() => runArchetype(a.key)}>
+                      {busy === a.key ? "Generating…" : a.label}
+                    </button>
+                  ))}
+                </div>
+                <button className="btn-ghost btn-sm mt-3 border-flag-200 text-flag-700 hover:bg-flag-50" disabled={!!busy}
+                  onClick={() => runArchetype(ARCHETYPES[Math.floor(Math.random() * ARCHETYPES.length)].key, true)}>
+                  {busy === "hard" ? "Generating…" : "Try a tricky month"}
+                </button>
+                <p className="mt-1 text-[11px] text-stone-500">Wrong printed tax, last month&apos;s bill, refunds, a payee under another trade name, twin bills.</p>
+              </div>
+            )}
+          </div>
+
+          <form className="card space-y-4" onSubmit={upload}>
+            <div>
+              <h3 className="font-semibold">Upload your own month</h3>
+              <p className="mt-1 text-sm text-stone-600">Invoices as PDFs or photos, the bank statement CSV, the sales register CSV and the GSTR-2B JSON.</p>
+            </div>
+            <div className="grid gap-3 sm:grid-cols-3">
+              <label className="label">Business name<input name="name" required className="input mt-1" /></label>
+              <label className="label">GSTIN
+                <input name="gstin" required value={gstin} maxLength={15} onChange={(e) => setGstin(e.target.value.toUpperCase())} className={`input num mt-1 ${g && gstin.length === 15 && !g.ok ? "input-bad" : ""}`} />
+                {g && <span className={`mt-1 block text-[11px] ${g.ok ? "text-ledger-700" : "text-stone-500"}`}>{g.ok ? "✓ valid GSTIN" : g.reason}</span>}
+              </label>
+              <label className="label">Month<input name="period" type="month" required defaultValue="2026-11" className="input mt-1" /></label>
+            </div>
+            <div
+              onDragOver={(e) => { e.preventDefault(); setDrag(true); }}
+              onDragLeave={() => setDrag(false)}
+              onDrop={(e) => { e.preventDefault(); setDrag(false); setFiles((f) => [...f, ...Array.from(e.dataTransfer.files)]); }}
+              onClick={() => input.current?.click()}
+              className={`cursor-pointer rounded-xl border-2 border-dashed px-4 py-8 text-center transition ${drag ? "scale-[1.01] border-ledger-500 bg-ledger-50" : "border-stone-300 hover:border-stone-400"}`}>
+              <p className="text-sm font-medium">Drop the month&apos;s files here, or click to choose</p>
+              <p className="text-xs text-stone-500">PDF, JPG, PNG, CSV, JSON</p>
+              <input ref={input} type="file" multiple className="hidden" onChange={(e) => setFiles((f) => [...f, ...Array.from(e.target.files ?? [])])} />
+            </div>
+            {files.length > 0 && (
+              <ul className="flex max-h-32 flex-wrap gap-1.5 overflow-auto">
+                {files.map((f, i) => (
+                  <li key={i} className="chip bg-stone-100 text-stone-700">
+                    <span className="text-stone-400">{kindOf(f.name)}</span> {f.name}
+                    <button type="button" className="ml-1 text-stone-400 hover:text-flag-700" onClick={() => setFiles((fs) => fs.filter((_, j) => j !== i))} aria-label={`Remove ${f.name}`}>×</button>
+                  </li>
+                ))}
+              </ul>
+            )}
+            <div className="flex flex-wrap items-center gap-3">
+              <button className="btn-primary" disabled={!!busy || uploadsOff}>{busy === "upload" ? "Uploading…" : "Close my month"}</button>
+              {uploadsOff && <span className="text-xs text-stone-500">Uploads need the live API, which is not connected here. Try a recorded sample.</span>}
+            </div>
+          </form>
+        </div>
+        {error && <p className="text-sm text-flag-700">{error}</p>}
+      </section>
     </div>
   );
 }

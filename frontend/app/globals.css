@@ -3,8 +3,16 @@
 @tailwind utilities;
 
 body { @apply bg-paper text-ink antialiased; }
+h1, h2, h3 { @apply tracking-tight; }
 .card { @apply rounded-xl border border-stone-200 bg-white p-5 shadow-sm; }
-.btn { @apply inline-flex items-center justify-center rounded-lg px-4 py-2 text-sm font-medium transition disabled:opacity-50; }
-.btn-primary { @apply btn bg-ledger-700 text-white hover:bg-ledger-500; }
-.btn-ghost { @apply btn border border-stone-300 bg-white hover:bg-stone-50; }
+.btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition focus:outline-none focus-visible:ring-2 focus-visible:ring-ledger-500 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50; }
+.btn-primary { @apply btn bg-ledger-700 text-white hover:bg-ledger-600; }
+.btn-ghost { @apply btn border border-stone-300 bg-white text-ink hover:bg-stone-50; }
+.btn-danger { @apply btn border border-flag-200 bg-white text-flag-700 hover:bg-flag-50; }
+.btn-sm { @apply px-3 py-1.5 text-xs; }
+.input { @apply w-full rounded-lg border border-stone-300 bg-white px-3 py-2 text-sm outline-none transition placeholder:text-stone-400 focus:border-ledger-500 focus:ring-2 focus:ring-ledger-100; }
+.input-bad { @apply border-flag-500 focus:border-flag-500 focus:ring-flag-100; }
+.label { @apply block text-xs font-medium text-stone-600; }
 .num { @apply font-mono tabular-nums; }
+.chip { @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-medium; }
+.eyebrow { @apply text-xs font-semibold uppercase tracking-wider text-stone-500; }

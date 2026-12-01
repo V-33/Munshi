@@ -1,110 +1,184 @@
 "use client";
-import { useCallback, useEffect, useState } from "react";
-import { API, CaseView, ReviewItem, api, rupees } from "@/lib/api";
+import Link from "next/link";
+import { useEffect, useState } from "react";
+import { isReplayId } from "@/lib/replay";
+import { useCase, useReveal } from "@/lib/useCase";
+import { itemLabel } from "@/lib/steps";
+import { periodLabel, rupees } from "@/lib/format";
+import { EventLog, ModelCalls, Pipeline } from "@/components/Timeline";
+import { Documents } from "@/components/Documents";
+import { Downloads, OwnerNote, PnL, ResultHero, VerifyPanel } from "@/components/Deliverables";
 
-const STEPS = ["intake", "extract", "categorise", "reconcile", "tax", "qa", "deliver"];
+const STATUS: Record<string, [string, string]> = {
+  running: ["Agents working", "bg-stone-100 text-stone-700"],
+  new: ["Starting", "bg-stone-100 text-stone-700"],
+  awaiting_review: ["Needs a person", "bg-flag-100 text-flag-700"],
+  qa_failed: ["QA checks failed", "bg-flag-100 text-flag-700"],
+  done: ["Closed, ready to file", "bg-ledger-100 text-ledger-700"],
+};
 
 export default function CasePage({ params }: { params: { id: string } }) {
-  const [c, setC] = useState<CaseView | null>(null);
-  const [verify, setVerify] = useState<null | { verified: boolean; checks: { check: string; passed: boolean }[] }>(null);
-  const [error, setError] = useState<string | null>(null);
-  const load = useCallback(() => api<CaseView>(`/cases/${params.id}`).then(setC).catch((e) => setError(String(e))), [params.id]);
-  useEffect(() => { load(); }, [load]);
+  const { c, error } = useCase(params.id);
+  const total = c?.timeline.length ?? 0;
+  const { shown, revealing, skip } = useReveal(params.id, total);
+  const [showCalls, setShowCalls] = useState(false);
 
-  async function answer(item: ReviewItem, key: string) {
-    let payload: unknown = undefined;
-    if (item.type === "unreadable_document" && key === "manual") {
-      const raw = window.prompt("Paste the invoice fields as JSON (number, date, seller_name, seller_gstin, lines...)");
-      if (!raw) return;
-      try { payload = JSON.parse(raw); } catch { setError("That was not valid JSON."); return; }
-    }
-    try {
-      setC(await api<CaseView>(`/cases/${params.id}/review/${encodeURIComponent(item.id)}`, {
-        method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ answer: key, payload }),
-      }));
-    } catch (e) { setError(String(e)); }
+  useEffect(() => {
+    // drop ?play so a refresh does not replay the animation
+    if (window.location.search.includes("play")) window.history.replaceState(null, "", window.location.pathname);
+  }, []);
+
+  if (!c) {
+    return error ? (
+      <div className="card max-w-xl">
+        <h1 className="font-semibold">This case could not be loaded</h1>
+        <p className="mt-1 text-sm text-stone-600">{error}</p>
+        <p className="mt-2 text-sm text-stone-600">Cases on the free API live in memory and are lost when it restarts. Start a new one from the home page.</p>
+        <Link href="/" className="btn-primary mt-4">Back to the start</Link>
+      </div>
+    ) : <p className="text-stone-500">Loading the case…</p>;
   }
 
-  if (!c) return <p className="text-stone-500">{error ?? "Loading..."}</p>;
-  const done = new Set(c.timeline.map((t) => t.state));
-  const open = c.review.filter((i) => i.status === "open");
+  const running = revealing || c.status === "running" || c.status === "new";
+  const events = c.timeline.slice(0, shown);
+  const open = c.review.filter((i) => i.status === "open" && i.blocking);
+  const openNonBlocking = c.review.filter((i) => i.status === "open" && !i.blocking);
   const resolved = c.review.filter((i) => i.status === "resolved");
+  const status = running ? STATUS.running : STATUS[c.status] ?? [c.status, "bg-stone-100"];
+  const done = !running && c.status === "done";
+  const touched = c.review.filter((i) => i.status !== "withdrawn").length;
 
   return (
     <div className="space-y-6">
-      <div>
-        <h1 className="text-2xl font-semibold">{c.business.name}</h1>
-        <p className="num text-sm text-stone-500">{c.business.gstin} · {c.business.period} · status: {c.status.replace("_", " ")}</p>
+      <div className="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <p className="eyebrow">{periodLabel(c.business.period)} · {c.business.business_type || "Monthly close"}</p>
+          <h1 className="mt-1 font-serif text-3xl font-semibold">{c.business.name}</h1>
+          <p className="num mt-1 text-sm text-stone-500">GSTIN {c.business.gstin}</p>
+        </div>
+        <div className="flex flex-wrap items-center gap-2">
+          {isReplayId(c.case_id) && <span className="chip bg-stone-100 text-stone-600" title="Every figure comes from a recorded run of the real pipeline">Recorded run</span>}
+          <span className={`chip ${status[1]}`}>{status[0]}</span>
+        </div>
       </div>
 
-      <ol className="flex flex-wrap gap-2">
-        {STEPS.map((s) => (
-          <li key={s} className={`rounded-full px-3 py-1 text-xs ${done.has(s) ? "bg-ledger-100 text-ledger-700" : "bg-stone-100 text-stone-500"}`}>{s}</li>
-        ))}
-      </ol>
+      <section className="card">
+        <Pipeline c={c} events={events} running={running} />
+      </section>
 
-      <div className="grid gap-4 sm:grid-cols-3">
-        <div className="card"><div className="text-xs text-stone-500">Documents read</div><div className="num text-2xl">{c.documents}</div></div>
-        <div className="card"><div className="text-xs text-stone-500">Bank lines matched</div><div className="num text-2xl">{c.bank_matched} / {c.bank_lines}</div></div>
-        <div className="card"><div className="text-xs text-stone-500">GST payable</div>
-          <div className="num text-2xl">{c.summary ? rupees(c.summary.cash_payable_total) : "pending review"}</div></div>
-      </div>
-
-      {open.length > 0 && (
-        <section className="card border-flag-500/30">
-          <h2 className="font-semibold">Needs your decision ({open.length})</h2>
-          <ul className="mt-3 space-y-4">
+      {!running && open.length > 0 && (
+        <section className="animate-rise rounded-xl border border-flag-200 bg-flag-50 p-5">
+          <div className="flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <h2 className="font-semibold text-flag-700">Munshi needs a person for {open.length} item{open.length > 1 ? "s" : ""}</h2>
+              <p className="mt-1 text-sm text-stone-700">Everything else closed on its own. These need judgment, so the agents paused rather than guess.</p>
+            </div>
+            <Link href={`/cases/${c.case_id}/review`} className="btn-primary">Open the reviewer console →</Link>
+          </div>
+          <ul className="mt-4 flex flex-wrap gap-2">
             {open.map((i) => (
-              <li key={i.id} className="rounded-lg bg-flag-50 p-4">
-                <p className="text-sm">{i.question}</p>
-                {i.impact > 0 && <p className="num mt-1 text-xs text-stone-500">At stake: {rupees(i.impact)}</p>}
-                <div className="mt-3 flex flex-wrap gap-2">
-                  {i.options.map((o) => (
-                    <button key={o.key} onClick={() => answer(i, o.key)}
-                      className={o.key === i.suggested ? "btn-primary" : "btn-ghost"}>{o.label}</button>
-                  ))}
-                </div>
+              <li key={i.id} className="chip border border-flag-200 bg-white text-flag-700">
+                {itemLabel(i.type)}{i.impact > 0 ? <span className="num text-stone-500">· {rupees(i.impact)}</span> : null}
               </li>
             ))}
           </ul>
         </section>
       )}
 
-      {c.status === "done" && (
-        <section className="card space-y-3">
-          <h2 className="font-semibold">Your deliverables</h2>
-          <div className="flex flex-wrap gap-2">
-            {Object.values(c.outputs).map((f) => (
-              <a key={f} className="btn-ghost" href={`${API}/cases/${c.case_id}/files/${f}`} target="_blank">{f}</a>
-            ))}
-          </div>
-          <button className="btn-primary" onClick={async () => setVerify(await api(`/cases/${c.case_id}/verify`))}>Verify these returns independently</button>
-          {verify && (
-            <ul className="space-y-1 text-sm">
-              {verify.checks.map((ch) => (
-                <li key={ch.check} className={ch.passed ? "text-ledger-700" : "text-flag-500"}>{ch.passed ? "PASS" : "FAIL"} · {ch.check}</li>
-              ))}
-            </ul>
-          )}
+      {!running && c.status === "qa_failed" && (
+        <section className="rounded-xl border border-flag-200 bg-flag-50 p-5">
+          <h2 className="font-semibold text-flag-700">The QA critic stopped this case</h2>
+          <p className="mt-1 text-sm">The returns were not released because an invariant failed. Nothing is filed until it passes.</p>
+          <pre className="num mt-2 whitespace-pre-wrap text-xs">{JSON.stringify(c.qa?.failures, null, 2)}</pre>
         </section>
       )}
 
-      {resolved.length > 0 && (
+      {c.error && (
+        <section className="rounded-xl border border-flag-200 bg-flag-50 p-5">
+          <h2 className="font-semibold text-flag-700">The run stopped with an error</h2>
+          <p className="num mt-1 whitespace-pre-wrap text-xs">{c.error}</p>
+        </section>
+      )}
+
+      {done && c.summary && <div className="animate-rise"><ResultHero c={c} /></div>}
+
+      <div className="grid gap-6 lg:grid-cols-[1fr_1.15fr]">
+        <section className="card h-fit">
+          <div className="flex items-center justify-between">
+            <h2 className="font-semibold">Case timeline</h2>
+            {revealing && <button className="text-xs text-stone-400 hover:text-ink" onClick={skip}>Skip animation</button>}
+          </div>
+          <div className="mt-2"><EventLog c={c} events={events} running={running} /></div>
+          <div className="mt-4 border-t border-stone-100 pt-3">
+            <button className="text-xs font-medium text-stone-500 hover:text-ink" onClick={() => setShowCalls((s) => !s)}>
+              {showCalls ? "Hide" : "Show"} model calls ({c.llm_calls?.length ?? 0})
+            </button>
+            {showCalls && <div className="mt-2"><ModelCalls calls={c.llm_calls} /></div>}
+          </div>
+        </section>
+
+        <div className="space-y-6">
+          <section className="grid grid-cols-3 gap-3">
+            <Metric label="Documents read" value={String(c.documents)} />
+            <Metric label="Bank lines matched" value={`${c.bank_matched} / ${c.bank_lines}`} />
+            <Metric label="Sent to a person" value={String(touched)} hint={c.documents ? `of ${c.documents + c.bank_lines} items` : undefined} />
+          </section>
+
+          {done && (
+            <section className="card animate-rise space-y-4">
+              <h2 className="font-semibold">Deliverables</h2>
+              <Downloads c={c} />
+            </section>
+          )}
+
+          {done && (
+            <section className="card animate-rise">
+              <h2 className="font-semibold">Is it right? Check it yourself</h2>
+              <div className="mt-3"><VerifyPanel c={c} /></div>
+            </section>
+          )}
+
+          {!done && !running && open.length === 0 && openNonBlocking.length === 0 && c.status !== "qa_failed" && (
+            <p className="text-sm text-stone-500">Waiting for the case to finish…</p>
+          )}
+        </div>
+      </div>
+
+      {done && (
+        <div className="grid gap-6 lg:grid-cols-2">
+          <section className="card animate-rise"><p className="eyebrow mb-3">Note to the owner</p><OwnerNote c={c} /></section>
+          <section className="card animate-rise"><p className="eyebrow mb-3">Profit and loss, {periodLabel(c.business.period)}</p><PnL c={c} /></section>
+        </div>
+      )}
+
+      {!running && <Documents c={c} />}
+
+      {resolved.length > 0 && !running && (
         <section className="card">
-          <h2 className="font-semibold">Decisions on record</h2>
-          <ul className="mt-2 space-y-1 text-sm text-stone-600">
-            {resolved.map((i) => <li key={i.id}>{i.question} <b>{i.options.find((o) => o.key === i.answer)?.label}</b></li>)}
+          <div className="flex items-center justify-between">
+            <h2 className="font-semibold">Decisions on record</h2>
+            <Link href={`/cases/${c.case_id}/review`} className="text-xs text-stone-500 hover:text-ink">Open in console</Link>
+          </div>
+          <ul className="mt-3 divide-y divide-stone-100">
+            {resolved.map((i) => (
+              <li key={i.id} className="flex flex-wrap items-baseline justify-between gap-2 py-2 text-sm">
+                <span className="min-w-0 flex-1 text-stone-700"><span className="chip mr-2 bg-stone-100 text-stone-600">{itemLabel(i.type)}</span>{i.question}</span>
+                <span className="font-medium">{i.options.find((o) => o.key === i.answer)?.label} <span className="text-xs font-normal text-stone-400">· {i.answered_by}</span></span>
+              </li>
+            ))}
           </ul>
         </section>
       )}
+    </div>
+  );
+}
 
-      <section className="card">
-        <h2 className="font-semibold">Timeline</h2>
-        <ul className="mt-2 space-y-1 text-sm text-stone-600">
-          {c.timeline.map((t, n) => <li key={n}><span className="num text-stone-400">{new Date(t.at * 1000).toLocaleTimeString()}</span> {t.state}{t.note ? `: ${t.note}` : ""}</li>)}
-        </ul>
-      </section>
-      {error && <p className="text-sm text-flag-500">{error}</p>}
+function Metric({ label, value, hint }: { label: string; value: string; hint?: string }) {
+  return (
+    <div className="card p-4">
+      <div className="text-xs text-stone-500">{label}</div>
+      <div className="num mt-1 text-xl sm:text-2xl">{value}</div>
+      {hint && <div className="text-[11px] text-stone-400">{hint}</div>}
     </div>
   );
 }

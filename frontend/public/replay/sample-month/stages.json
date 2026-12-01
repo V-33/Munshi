@@ -1,0 +1,3352 @@
+{
+ "case_id": "sample-month",
+ "stages": [
+  {
+   "view": {
+    "case_id": "sample-electronics-101-7ea6",
+    "status": "awaiting_review",
+    "error": null,
+    "business": {
+     "name": "Hayer Electronics",
+     "gstin": "24OBVFQ3934P3ZV",
+     "state_code": "24",
+     "period": "2026-11",
+     "business_type": "Electronics and repair shop"
+    },
+    "timeline": [
+     {
+      "state": "intake",
+      "at": 1796108818.7899609,
+      "note": "17 invoice files, 41 bank lines"
+     },
+     {
+      "state": "extract",
+      "at": 1796108818.9571571,
+      "note": "49 documents"
+     },
+     {
+      "state": "categorise",
+      "at": 1796108818.9582443,
+      "note": ""
+     },
+     {
+      "state": "reconcile",
+      "at": 1796108818.9594717,
+      "note": "37 of 41 bank lines matched"
+     }
+    ],
+    "files": [
+     "bank_statement.csv",
+     "business.json",
+     "gstr2b.json",
+     "invoices/IMG_wa_03_copy.pdf",
+     "invoices/purchase_01.pdf",
+     "invoices/purchase_02.pdf",
+     "invoices/purchase_03.pdf",
+     "invoices/purchase_04.pdf",
+     "invoices/purchase_05.pdf",
+     "invoices/purchase_06.pdf",
+     "invoices/purchase_07.pdf",
+     "invoices/purchase_08.jpg",
+     "invoices/purchase_09.pdf",
+     "invoices/purchase_10.pdf",
+     "invoices/purchase_11.pdf",
+     "invoices/sales_01.pdf",
+     "invoices/sales_02.pdf",
+     "invoices/sales_03.pdf",
+     "invoices/sales_04.pdf",
+     "invoices/sales_credit_note_01.pdf",
+     "sales_register.csv"
+    ],
+    "documents_detail": [
+     {
+      "key": "register:B-0001",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=2",
+      "number": "B-0001",
+      "date": "2026-11-10",
+      "party": "Walk-in customer",
+      "taxable": "117260.00",
+      "total": "138366.80",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0002",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=3,4,5",
+      "number": "B-0002",
+      "date": "2026-11-22",
+      "party": "Walk-in customer",
+      "taxable": "116790.00",
+      "total": "137812.20",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0003",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=6,7,8",
+      "number": "B-0003",
+      "date": "2026-11-05",
+      "party": "Walk-in customer",
+      "taxable": "73780.00",
+      "total": "87060.40",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0004",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=9",
+      "number": "B-0004",
+      "date": "2026-11-14",
+      "party": "Walk-in customer",
+      "taxable": "21240.00",
+      "total": "25063.20",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0005",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=10,11,12",
+      "number": "B-0005",
+      "date": "2026-11-08",
+      "party": "Walk-in customer",
+      "taxable": "36800.00",
+      "total": "43424.00",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0006",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=13,14,15",
+      "number": "B-0006",
+      "date": "2026-11-01",
+      "party": "Walk-in customer",
+      "taxable": "74799.08",
+      "total": "88262.92",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0007",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=16",
+      "number": "B-0007",
+      "date": "2026-11-05",
+      "party": "Walk-in customer",
+      "taxable": "27730.00",
+      "total": "32721.40",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0008",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=17,18,19",
+      "number": "B-0008",
+      "date": "2026-11-08",
+      "party": "Walk-in customer",
+      "taxable": "97790.00",
+      "total": "115392.20",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0009",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=20,21",
+      "number": "B-0009",
+      "date": "2026-11-05",
+      "party": "Walk-in customer",
+      "taxable": "43940.00",
+      "total": "51849.20",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0010",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=22,23,24",
+      "number": "B-0010",
+      "date": "2026-11-25",
+      "party": "Walk-in customer",
+      "taxable": "199230.00",
+      "total": "235091.40",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0011",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=25,26",
+      "number": "B-0011",
+      "date": "2026-11-28",
+      "party": "Walk-in customer",
+      "taxable": "24630.00",
+      "total": "29063.40",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0012",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=27,28",
+      "number": "B-0012",
+      "date": "2026-11-02",
+      "party": "Walk-in customer",
+      "taxable": "63100.00",
+      "total": "74458.00",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0013",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=29",
+      "number": "B-0013",
+      "date": "2026-11-27",
+      "party": "Walk-in customer",
+      "taxable": "48940.00",
+      "total": "57749.20",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0014",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=30,31",
+      "number": "B-0014",
+      "date": "2026-11-24",
+      "party": "Walk-in customer",
+      "taxable": "55000.00",
+      "total": "64900.00",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0015",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=32",
+      "number": "B-0015",
+      "date": "2026-11-29",
+      "party": "Walk-in customer",
+      "taxable": "57660.00",
+      "total": "68038.80",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0016",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=33,34",
+      "number": "B-0016",
+      "date": "2026-11-23",
+      "party": "Walk-in customer",
+      "taxable": "43640.00",
+      "total": "51495.20",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0017",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=35,36",
+      "number": "B-0017",
+      "date": "2026-11-15",
+      "party": "Walk-in customer",
+      "taxable": "107640.00",
+      "total": "127015.20",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0018",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=37,38",
+      "number": "B-0018",
+      "date": "2026-11-27",
+      "party": "Walk-in customer",
+      "taxable": "131460.00",
+      "total": "155122.80",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0019",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=39,40",
+      "number": "B-0019",
+      "date": "2026-11-30",
+      "party": "Walk-in customer",
+      "taxable": "78790.00",
+      "total": "92972.20",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0020",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=41,42",
+      "number": "B-0020",
+      "date": "2026-11-05",
+      "party": "Walk-in customer",
+      "taxable": "34420.00",
+      "total": "40615.60",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0021",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=43",
+      "number": "B-0021",
+      "date": "2026-11-07",
+      "party": "Walk-in customer",
+      "taxable": "31780.00",
+      "total": "37500.40",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0022",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=44,45",
+      "number": "B-0022",
+      "date": "2026-11-06",
+      "party": "Walk-in customer",
+      "taxable": "25870.00",
+      "total": "30526.60",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0023",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=46",
+      "number": "B-0023",
+      "date": "2026-11-01",
+      "party": "Walk-in customer",
+      "taxable": "3450.00",
+      "total": "4071.00",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0024",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=47,48",
+      "number": "B-0024",
+      "date": "2026-11-06",
+      "party": "Walk-in customer",
+      "taxable": "23140.00",
+      "total": "27305.20",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0025",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=49",
+      "number": "B-0025",
+      "date": "2026-11-23",
+      "party": "Walk-in customer",
+      "taxable": "59060.00",
+      "total": "69690.80",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0026",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=50",
+      "number": "B-0026",
+      "date": "2026-11-14",
+      "party": "Walk-in customer",
+      "taxable": "13420.00",
+      "total": "15835.60",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0027",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=51",
+      "number": "B-0027",
+      "date": "2026-11-04",
+      "party": "Walk-in customer",
+      "taxable": "17460.00",
+      "total": "20602.80",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0028",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=52,53",
+      "number": "B-0028",
+      "date": "2026-11-07",
+      "party": "Walk-in customer",
+      "taxable": "39750.00",
+      "total": "46905.00",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0029",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=54,55,56",
+      "number": "B-0029",
+      "date": "2026-11-02",
+      "party": "Walk-in customer",
+      "taxable": "148430.00",
+      "total": "175147.40",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0030",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=57,58,59",
+      "number": "B-0030",
+      "date": "2026-11-23",
+      "party": "Walk-in customer",
+      "taxable": "49280.00",
+      "total": "58150.40",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0031",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=60",
+      "number": "B-0031",
+      "date": "2026-11-29",
+      "party": "Walk-in customer",
+      "taxable": "30180.00",
+      "total": "35612.40",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0032",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=61",
+      "number": "B-0032",
+      "date": "2026-11-15",
+      "party": "Walk-in customer",
+      "taxable": "22760.00",
+      "total": "26856.80",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_01.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_01.pdf",
+      "number": "BW/5414",
+      "date": "2026-11-12",
+      "party": "Bains Wholesale",
+      "taxable": "307745.30",
+      "total": "363139.46",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_02.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_02.pdf",
+      "number": "GM/5324",
+      "date": "2026-11-16",
+      "party": "GANESH MARKETING",
+      "taxable": "300988.80",
+      "total": "355166.78",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_03.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_03.pdf",
+      "number": "ST/4068",
+      "date": "2026-11-02",
+      "party": "SATHVIK TRADERS",
+      "taxable": "203238.00",
+      "total": "239820.84",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_04.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_04.pdf",
+      "number": "CS/1991",
+      "date": "2026-11-06",
+      "party": "Chakrabarti Suppliers",
+      "taxable": "222033.60",
+      "total": "261999.66",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_05.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_05.pdf",
+      "number": "GM/5756",
+      "date": "2026-11-09",
+      "party": "GANESH MARKETING",
+      "taxable": "345083.20",
+      "total": "407198.18",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_06.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_06.pdf",
+      "number": "MA/5587",
+      "date": "2026-11-15",
+      "party": "MANI AGENCIES",
+      "taxable": "354240.00",
+      "total": "418003.20",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_07.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_07.pdf",
+      "number": "CS/5465",
+      "date": "2026-11-12",
+      "party": "Chakrabarti Suppliers",
+      "taxable": "369902.00",
+      "total": "436484.36",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_08.jpg",
+      "status": "needs_manual",
+      "kind": null,
+      "file": "invoices/purchase_08.jpg",
+      "number": null,
+      "date": null,
+      "party": null,
+      "taxable": null,
+      "total": null,
+      "method": null,
+      "flags": [
+       "no recorded response for extract_invoice"
+      ]
+     },
+     {
+      "key": "file:invoices/purchase_09.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_09.pdf",
+      "number": "HE/3101",
+      "date": "2026-11-17",
+      "party": "HANS ENTERPRISES",
+      "taxable": "36980.00",
+      "total": "43636.40",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_10.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_10.pdf",
+      "number": "NF/4310",
+      "date": "2026-11-22",
+      "party": "Netlink Fibre Pvt Ltd",
+      "taxable": "1160.00",
+      "total": "1368.80",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_11.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_11.pdf",
+      "number": "CC/3237",
+      "date": "2026-11-12",
+      "party": "CHANDRAN CATERERS",
+      "taxable": "1190.00",
+      "total": "1249.50",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/sales_01.pdf",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "invoices/sales_01.pdf",
+      "number": "INV/2627/0101",
+      "date": "2026-11-07",
+      "party": "Ganesan Enterprises",
+      "taxable": "28800.00",
+      "total": "33984.00",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/sales_02.pdf",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "invoices/sales_02.pdf",
+      "number": "INV/2627/0102",
+      "date": "2026-11-11",
+      "party": "Ganesan Enterprises",
+      "taxable": "611040.00",
+      "total": "721027.20",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/sales_03.pdf",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "invoices/sales_03.pdf",
+      "number": "INV/2627/0103",
+      "date": "2026-11-01",
+      "party": "Gola Distributors",
+      "taxable": "163830.00",
+      "total": "193319.40",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/sales_04.pdf",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "invoices/sales_04.pdf",
+      "number": "INV/2627/0104",
+      "date": "2026-11-08",
+      "party": "Ganga & Sons",
+      "taxable": "385700.00",
+      "total": "455126.00",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/sales_credit_note_01.pdf",
+      "status": "active",
+      "kind": "credit_note_issued",
+      "file": "invoices/sales_credit_note_01.pdf",
+      "number": "CN/2627/0004",
+      "date": "2026-11-10",
+      "party": "Ganga & Sons",
+      "taxable": "157.00",
+      "total": "185.26",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/IMG_wa_03_copy.pdf",
+      "status": "duplicate",
+      "kind": null,
+      "file": "invoices/IMG_wa_03_copy.pdf",
+      "number": null,
+      "date": null,
+      "party": null,
+      "taxable": null,
+      "total": null,
+      "method": null,
+      "flags": []
+     }
+    ],
+    "review": [
+     {
+      "id": "unreadable_document:invoices/purchase_08.jpg",
+      "type": "unreadable_document",
+      "question": "Munshi could not read invoices/purchase_08.jpg with enough confidence. Please key in the invoice fields.",
+      "options": [
+       {
+        "key": "manual",
+        "label": "Enter the fields"
+       },
+       {
+        "key": "discard",
+        "label": "Not a bill for this month, discard"
+       }
+      ],
+      "suggested": "manual",
+      "impact": 0.0,
+      "confidence": 0.0,
+      "refs": [
+       "invoices/purchase_08.jpg"
+      ],
+      "blocking": true,
+      "status": "open",
+      "answer": null,
+      "answered_by": null,
+      "payload": null
+     },
+     {
+      "id": "duplicate:invoices/IMG_wa_03_copy.pdf",
+      "type": "duplicate",
+      "question": "invoices/IMG_wa_03_copy.pdf is byte-for-byte the same file as invoices/purchase_03.pdf. Discard the copy?",
+      "options": [
+       {
+        "key": "discard",
+        "label": "Discard the copy"
+       },
+       {
+        "key": "keep",
+        "label": "Keep both (they are different bills)"
+       }
+      ],
+      "suggested": "discard",
+      "impact": 0.0,
+      "confidence": 0.99,
+      "refs": [
+       "invoices/IMG_wa_03_copy.pdf",
+       "invoices/purchase_03.pdf"
+      ],
+      "blocking": true,
+      "status": "open",
+      "answer": null,
+      "answered_by": null,
+      "payload": null
+     }
+    ],
+    "summary": null,
+    "gstr3b": null,
+    "qa": null,
+    "outputs": {},
+    "llm_calls": [
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8075228
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8180704
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8275535
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8406417
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8516736
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8628101
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8725367
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.872939
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8811383
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8907468
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8992321
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.9097917
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.9203413
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.9356713
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.9467206
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.9568956
+     },
+     {
+      "task": "categorise_bank_txn",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.9594345
+     },
+     {
+      "task": "categorise_bank_txn",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.9594615
+     }
+    ],
+    "timings": {},
+    "documents": 47,
+    "bank_lines": 41,
+    "bank_matched": 37
+   },
+   "answers": [
+    {
+     "id": "unreadable_document:invoices/purchase_08.jpg",
+     "answer": "manual",
+     "payload": {
+      "title": "invoice",
+      "number": "CS/6008",
+      "date": "2026-11-24",
+      "seller_name": "Chakrabarti Suppliers",
+      "seller_gstin": "24OJGCD9546Z2ZH",
+      "buyer_name": "Hayer Electronics",
+      "buyer_gstin": "24OBVFQ3934P3ZV",
+      "place_of_supply": "24",
+      "original_number": null,
+      "lines": [
+       {
+        "description": "Printers",
+        "hsn": "8443",
+        "qty": 10.0,
+        "uqc": "NOS",
+        "taxable_value": "113793.00",
+        "rate_printed": "18"
+       },
+       {
+        "description": "Television sets",
+        "hsn": "8528",
+        "qty": 4.0,
+        "uqc": "NOS",
+        "taxable_value": "109151.20",
+        "rate_printed": "18"
+       }
+      ]
+     },
+     "by": "reviewer"
+    },
+    {
+     "id": "duplicate:invoices/IMG_wa_03_copy.pdf",
+     "answer": "discard",
+     "payload": null,
+     "by": "reviewer"
+    }
+   ]
+  },
+  {
+   "view": {
+    "case_id": "sample-electronics-101-7ea6",
+    "status": "awaiting_review",
+    "error": null,
+    "business": {
+     "name": "Hayer Electronics",
+     "gstin": "24OBVFQ3934P3ZV",
+     "state_code": "24",
+     "period": "2026-11",
+     "business_type": "Electronics and repair shop"
+    },
+    "timeline": [
+     {
+      "state": "intake",
+      "at": 1796108818.7899609,
+      "note": "17 invoice files, 41 bank lines"
+     },
+     {
+      "state": "extract",
+      "at": 1796108818.9571571,
+      "note": "49 documents"
+     },
+     {
+      "state": "categorise",
+      "at": 1796108818.9582443,
+      "note": ""
+     },
+     {
+      "state": "reconcile",
+      "at": 1796108818.9594717,
+      "note": "37 of 41 bank lines matched"
+     },
+     {
+      "state": "categorise",
+      "at": 1796108818.975576,
+      "note": ""
+     },
+     {
+      "state": "reconcile",
+      "at": 1796108818.9764962,
+      "note": "38 of 41 bank lines matched"
+     }
+    ],
+    "files": [
+     "bank_statement.csv",
+     "business.json",
+     "gstr2b.json",
+     "invoices/IMG_wa_03_copy.pdf",
+     "invoices/purchase_01.pdf",
+     "invoices/purchase_02.pdf",
+     "invoices/purchase_03.pdf",
+     "invoices/purchase_04.pdf",
+     "invoices/purchase_05.pdf",
+     "invoices/purchase_06.pdf",
+     "invoices/purchase_07.pdf",
+     "invoices/purchase_08.jpg",
+     "invoices/purchase_09.pdf",
+     "invoices/purchase_10.pdf",
+     "invoices/purchase_11.pdf",
+     "invoices/sales_01.pdf",
+     "invoices/sales_02.pdf",
+     "invoices/sales_03.pdf",
+     "invoices/sales_04.pdf",
+     "invoices/sales_credit_note_01.pdf",
+     "sales_register.csv"
+    ],
+    "documents_detail": [
+     {
+      "key": "register:B-0001",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=2",
+      "number": "B-0001",
+      "date": "2026-11-10",
+      "party": "Walk-in customer",
+      "taxable": "117260.00",
+      "total": "138366.80",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0002",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=3,4,5",
+      "number": "B-0002",
+      "date": "2026-11-22",
+      "party": "Walk-in customer",
+      "taxable": "116790.00",
+      "total": "137812.20",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0003",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=6,7,8",
+      "number": "B-0003",
+      "date": "2026-11-05",
+      "party": "Walk-in customer",
+      "taxable": "73780.00",
+      "total": "87060.40",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0004",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=9",
+      "number": "B-0004",
+      "date": "2026-11-14",
+      "party": "Walk-in customer",
+      "taxable": "21240.00",
+      "total": "25063.20",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0005",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=10,11,12",
+      "number": "B-0005",
+      "date": "2026-11-08",
+      "party": "Walk-in customer",
+      "taxable": "36800.00",
+      "total": "43424.00",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0006",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=13,14,15",
+      "number": "B-0006",
+      "date": "2026-11-01",
+      "party": "Walk-in customer",
+      "taxable": "74799.08",
+      "total": "88262.92",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0007",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=16",
+      "number": "B-0007",
+      "date": "2026-11-05",
+      "party": "Walk-in customer",
+      "taxable": "27730.00",
+      "total": "32721.40",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0008",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=17,18,19",
+      "number": "B-0008",
+      "date": "2026-11-08",
+      "party": "Walk-in customer",
+      "taxable": "97790.00",
+      "total": "115392.20",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0009",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=20,21",
+      "number": "B-0009",
+      "date": "2026-11-05",
+      "party": "Walk-in customer",
+      "taxable": "43940.00",
+      "total": "51849.20",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0010",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=22,23,24",
+      "number": "B-0010",
+      "date": "2026-11-25",
+      "party": "Walk-in customer",
+      "taxable": "199230.00",
+      "total": "235091.40",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0011",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=25,26",
+      "number": "B-0011",
+      "date": "2026-11-28",
+      "party": "Walk-in customer",
+      "taxable": "24630.00",
+      "total": "29063.40",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0012",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=27,28",
+      "number": "B-0012",
+      "date": "2026-11-02",
+      "party": "Walk-in customer",
+      "taxable": "63100.00",
+      "total": "74458.00",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0013",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=29",
+      "number": "B-0013",
+      "date": "2026-11-27",
+      "party": "Walk-in customer",
+      "taxable": "48940.00",
+      "total": "57749.20",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0014",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=30,31",
+      "number": "B-0014",
+      "date": "2026-11-24",
+      "party": "Walk-in customer",
+      "taxable": "55000.00",
+      "total": "64900.00",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0015",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=32",
+      "number": "B-0015",
+      "date": "2026-11-29",
+      "party": "Walk-in customer",
+      "taxable": "57660.00",
+      "total": "68038.80",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0016",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=33,34",
+      "number": "B-0016",
+      "date": "2026-11-23",
+      "party": "Walk-in customer",
+      "taxable": "43640.00",
+      "total": "51495.20",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0017",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=35,36",
+      "number": "B-0017",
+      "date": "2026-11-15",
+      "party": "Walk-in customer",
+      "taxable": "107640.00",
+      "total": "127015.20",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0018",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=37,38",
+      "number": "B-0018",
+      "date": "2026-11-27",
+      "party": "Walk-in customer",
+      "taxable": "131460.00",
+      "total": "155122.80",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0019",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=39,40",
+      "number": "B-0019",
+      "date": "2026-11-30",
+      "party": "Walk-in customer",
+      "taxable": "78790.00",
+      "total": "92972.20",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0020",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=41,42",
+      "number": "B-0020",
+      "date": "2026-11-05",
+      "party": "Walk-in customer",
+      "taxable": "34420.00",
+      "total": "40615.60",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0021",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=43",
+      "number": "B-0021",
+      "date": "2026-11-07",
+      "party": "Walk-in customer",
+      "taxable": "31780.00",
+      "total": "37500.40",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0022",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=44,45",
+      "number": "B-0022",
+      "date": "2026-11-06",
+      "party": "Walk-in customer",
+      "taxable": "25870.00",
+      "total": "30526.60",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0023",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=46",
+      "number": "B-0023",
+      "date": "2026-11-01",
+      "party": "Walk-in customer",
+      "taxable": "3450.00",
+      "total": "4071.00",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0024",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=47,48",
+      "number": "B-0024",
+      "date": "2026-11-06",
+      "party": "Walk-in customer",
+      "taxable": "23140.00",
+      "total": "27305.20",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0025",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=49",
+      "number": "B-0025",
+      "date": "2026-11-23",
+      "party": "Walk-in customer",
+      "taxable": "59060.00",
+      "total": "69690.80",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0026",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=50",
+      "number": "B-0026",
+      "date": "2026-11-14",
+      "party": "Walk-in customer",
+      "taxable": "13420.00",
+      "total": "15835.60",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0027",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=51",
+      "number": "B-0027",
+      "date": "2026-11-04",
+      "party": "Walk-in customer",
+      "taxable": "17460.00",
+      "total": "20602.80",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0028",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=52,53",
+      "number": "B-0028",
+      "date": "2026-11-07",
+      "party": "Walk-in customer",
+      "taxable": "39750.00",
+      "total": "46905.00",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0029",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=54,55,56",
+      "number": "B-0029",
+      "date": "2026-11-02",
+      "party": "Walk-in customer",
+      "taxable": "148430.00",
+      "total": "175147.40",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0030",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=57,58,59",
+      "number": "B-0030",
+      "date": "2026-11-23",
+      "party": "Walk-in customer",
+      "taxable": "49280.00",
+      "total": "58150.40",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0031",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=60",
+      "number": "B-0031",
+      "date": "2026-11-29",
+      "party": "Walk-in customer",
+      "taxable": "30180.00",
+      "total": "35612.40",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0032",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=61",
+      "number": "B-0032",
+      "date": "2026-11-15",
+      "party": "Walk-in customer",
+      "taxable": "22760.00",
+      "total": "26856.80",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_01.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_01.pdf",
+      "number": "BW/5414",
+      "date": "2026-11-12",
+      "party": "Bains Wholesale",
+      "taxable": "307745.30",
+      "total": "363139.46",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_02.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_02.pdf",
+      "number": "GM/5324",
+      "date": "2026-11-16",
+      "party": "GANESH MARKETING",
+      "taxable": "300988.80",
+      "total": "355166.78",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_03.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_03.pdf",
+      "number": "ST/4068",
+      "date": "2026-11-02",
+      "party": "SATHVIK TRADERS",
+      "taxable": "203238.00",
+      "total": "239820.84",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_04.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_04.pdf",
+      "number": "CS/1991",
+      "date": "2026-11-06",
+      "party": "Chakrabarti Suppliers",
+      "taxable": "222033.60",
+      "total": "261999.66",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_05.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_05.pdf",
+      "number": "GM/5756",
+      "date": "2026-11-09",
+      "party": "GANESH MARKETING",
+      "taxable": "345083.20",
+      "total": "407198.18",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_06.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_06.pdf",
+      "number": "MA/5587",
+      "date": "2026-11-15",
+      "party": "MANI AGENCIES",
+      "taxable": "354240.00",
+      "total": "418003.20",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_07.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_07.pdf",
+      "number": "CS/5465",
+      "date": "2026-11-12",
+      "party": "Chakrabarti Suppliers",
+      "taxable": "369902.00",
+      "total": "436484.36",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_08.jpg",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_08.jpg",
+      "number": "CS/6008",
+      "date": "2026-11-24",
+      "party": "Chakrabarti Suppliers",
+      "taxable": "222944.20",
+      "total": "263074.16",
+      "method": "manual",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_09.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_09.pdf",
+      "number": "HE/3101",
+      "date": "2026-11-17",
+      "party": "HANS ENTERPRISES",
+      "taxable": "36980.00",
+      "total": "43636.40",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_10.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_10.pdf",
+      "number": "NF/4310",
+      "date": "2026-11-22",
+      "party": "Netlink Fibre Pvt Ltd",
+      "taxable": "1160.00",
+      "total": "1368.80",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_11.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_11.pdf",
+      "number": "CC/3237",
+      "date": "2026-11-12",
+      "party": "CHANDRAN CATERERS",
+      "taxable": "1190.00",
+      "total": "1249.50",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/sales_01.pdf",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "invoices/sales_01.pdf",
+      "number": "INV/2627/0101",
+      "date": "2026-11-07",
+      "party": "Ganesan Enterprises",
+      "taxable": "28800.00",
+      "total": "33984.00",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/sales_02.pdf",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "invoices/sales_02.pdf",
+      "number": "INV/2627/0102",
+      "date": "2026-11-11",
+      "party": "Ganesan Enterprises",
+      "taxable": "611040.00",
+      "total": "721027.20",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/sales_03.pdf",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "invoices/sales_03.pdf",
+      "number": "INV/2627/0103",
+      "date": "2026-11-01",
+      "party": "Gola Distributors",
+      "taxable": "163830.00",
+      "total": "193319.40",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/sales_04.pdf",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "invoices/sales_04.pdf",
+      "number": "INV/2627/0104",
+      "date": "2026-11-08",
+      "party": "Ganga & Sons",
+      "taxable": "385700.00",
+      "total": "455126.00",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/sales_credit_note_01.pdf",
+      "status": "active",
+      "kind": "credit_note_issued",
+      "file": "invoices/sales_credit_note_01.pdf",
+      "number": "CN/2627/0004",
+      "date": "2026-11-10",
+      "party": "Ganga & Sons",
+      "taxable": "157.00",
+      "total": "185.26",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/IMG_wa_03_copy.pdf",
+      "status": "discarded",
+      "kind": null,
+      "file": "invoices/IMG_wa_03_copy.pdf",
+      "number": null,
+      "date": null,
+      "party": null,
+      "taxable": null,
+      "total": null,
+      "method": null,
+      "flags": []
+     }
+    ],
+    "review": [
+     {
+      "id": "unreadable_document:invoices/purchase_08.jpg",
+      "type": "unreadable_document",
+      "question": "Munshi could not read invoices/purchase_08.jpg with enough confidence. Please key in the invoice fields.",
+      "options": [
+       {
+        "key": "manual",
+        "label": "Enter the fields"
+       },
+       {
+        "key": "discard",
+        "label": "Not a bill for this month, discard"
+       }
+      ],
+      "suggested": "manual",
+      "impact": 0.0,
+      "confidence": 0.0,
+      "refs": [
+       "invoices/purchase_08.jpg"
+      ],
+      "blocking": true,
+      "status": "resolved",
+      "answer": "manual",
+      "answered_by": "reviewer",
+      "payload": {
+       "title": "invoice",
+       "number": "CS/6008",
+       "date": "2026-11-24",
+       "seller_name": "Chakrabarti Suppliers",
+       "seller_gstin": "24OJGCD9546Z2ZH",
+       "buyer_name": "Hayer Electronics",
+       "buyer_gstin": "24OBVFQ3934P3ZV",
+       "place_of_supply": "24",
+       "original_number": null,
+       "lines": [
+        {
+         "description": "Printers",
+         "hsn": "8443",
+         "qty": 10.0,
+         "uqc": "NOS",
+         "taxable_value": "113793.00",
+         "rate_printed": "18"
+        },
+        {
+         "description": "Television sets",
+         "hsn": "8528",
+         "qty": 4.0,
+         "uqc": "NOS",
+         "taxable_value": "109151.20",
+         "rate_printed": "18"
+        }
+       ]
+      }
+     },
+     {
+      "id": "duplicate:invoices/IMG_wa_03_copy.pdf",
+      "type": "duplicate",
+      "question": "invoices/IMG_wa_03_copy.pdf is byte-for-byte the same file as invoices/purchase_03.pdf. Discard the copy?",
+      "options": [
+       {
+        "key": "discard",
+        "label": "Discard the copy"
+       },
+       {
+        "key": "keep",
+        "label": "Keep both (they are different bills)"
+       }
+      ],
+      "suggested": "discard",
+      "impact": 0.0,
+      "confidence": 0.99,
+      "refs": [
+       "invoices/IMG_wa_03_copy.pdf",
+       "invoices/purchase_03.pdf"
+      ],
+      "blocking": true,
+      "status": "resolved",
+      "answer": "discard",
+      "answered_by": "reviewer",
+      "payload": null
+     },
+     {
+      "id": "payment_without_invoice:U8494610248",
+      "type": "payment_without_invoice",
+      "question": "Rs 13017.00 paid on 2026-11-12 ('UPI DR GANG ENTERPRI') has no invoice. What was it?",
+      "options": [
+       {
+        "key": "expense_no_itc",
+        "label": "Business purchase, no GST credit"
+       },
+       {
+        "key": "drawings",
+        "label": "Personal / owner drawings"
+       },
+       {
+        "key": "ask_invoice",
+        "label": "I will get the invoice"
+       }
+      ],
+      "suggested": "expense_no_itc",
+      "impact": 13017.0,
+      "confidence": 0.0,
+      "refs": [
+       "U8494610248"
+      ],
+      "blocking": true,
+      "status": "open",
+      "answer": null,
+      "answered_by": null,
+      "payload": null
+     }
+    ],
+    "summary": null,
+    "gstr3b": null,
+    "qa": null,
+    "outputs": {},
+    "llm_calls": [
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8075228
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8180704
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8275535
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8406417
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8516736
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8628101
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8725367
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.872939
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8811383
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8907468
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8992321
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.9097917
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.9203413
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.9356713
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.9467206
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.9568956
+     },
+     {
+      "task": "categorise_bank_txn",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.9594345
+     },
+     {
+      "task": "categorise_bank_txn",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.9594615
+     },
+     {
+      "task": "categorise_bank_txn",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.9764485
+     }
+    ],
+    "timings": {},
+    "documents": 48,
+    "bank_lines": 41,
+    "bank_matched": 38
+   },
+   "answers": [
+    {
+     "id": "payment_without_invoice:U8494610248",
+     "answer": "expense_no_itc",
+     "payload": null,
+     "by": "reviewer"
+    }
+   ]
+  },
+  {
+   "view": {
+    "case_id": "sample-electronics-101-7ea6",
+    "status": "done",
+    "error": null,
+    "business": {
+     "name": "Hayer Electronics",
+     "gstin": "24OBVFQ3934P3ZV",
+     "state_code": "24",
+     "period": "2026-11",
+     "business_type": "Electronics and repair shop"
+    },
+    "timeline": [
+     {
+      "state": "intake",
+      "at": 1796108818.7899609,
+      "note": "17 invoice files, 41 bank lines"
+     },
+     {
+      "state": "extract",
+      "at": 1796108818.9571571,
+      "note": "49 documents"
+     },
+     {
+      "state": "categorise",
+      "at": 1796108818.9582443,
+      "note": ""
+     },
+     {
+      "state": "reconcile",
+      "at": 1796108818.9594717,
+      "note": "37 of 41 bank lines matched"
+     },
+     {
+      "state": "categorise",
+      "at": 1796108818.975576,
+      "note": ""
+     },
+     {
+      "state": "reconcile",
+      "at": 1796108818.9764962,
+      "note": "38 of 41 bank lines matched"
+     },
+     {
+      "state": "categorise",
+      "at": 1796108818.9840002,
+      "note": ""
+     },
+     {
+      "state": "reconcile",
+      "at": 1796108818.984932,
+      "note": "38 of 41 bank lines matched"
+     },
+     {
+      "state": "tax",
+      "at": 1796108818.9878414,
+      "note": "cash payable Rs 133941.04"
+     },
+     {
+      "state": "qa",
+      "at": 1796108818.9961152,
+      "note": "passed"
+     },
+     {
+      "state": "deliver",
+      "at": 1796108818.997493,
+      "note": "10 files"
+     }
+    ],
+    "files": [
+     "bank_statement.csv",
+     "business.json",
+     "gstr2b.json",
+     "invoices/IMG_wa_03_copy.pdf",
+     "invoices/purchase_01.pdf",
+     "invoices/purchase_02.pdf",
+     "invoices/purchase_03.pdf",
+     "invoices/purchase_04.pdf",
+     "invoices/purchase_05.pdf",
+     "invoices/purchase_06.pdf",
+     "invoices/purchase_07.pdf",
+     "invoices/purchase_08.jpg",
+     "invoices/purchase_09.pdf",
+     "invoices/purchase_10.pdf",
+     "invoices/purchase_11.pdf",
+     "invoices/sales_01.pdf",
+     "invoices/sales_02.pdf",
+     "invoices/sales_03.pdf",
+     "invoices/sales_04.pdf",
+     "invoices/sales_credit_note_01.pdf",
+     "sales_register.csv"
+    ],
+    "documents_detail": [
+     {
+      "key": "register:B-0001",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=2",
+      "number": "B-0001",
+      "date": "2026-11-10",
+      "party": "Walk-in customer",
+      "taxable": "117260.00",
+      "total": "138366.80",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0002",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=3,4,5",
+      "number": "B-0002",
+      "date": "2026-11-22",
+      "party": "Walk-in customer",
+      "taxable": "116790.00",
+      "total": "137812.20",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0003",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=6,7,8",
+      "number": "B-0003",
+      "date": "2026-11-05",
+      "party": "Walk-in customer",
+      "taxable": "73780.00",
+      "total": "87060.40",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0004",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=9",
+      "number": "B-0004",
+      "date": "2026-11-14",
+      "party": "Walk-in customer",
+      "taxable": "21240.00",
+      "total": "25063.20",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0005",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=10,11,12",
+      "number": "B-0005",
+      "date": "2026-11-08",
+      "party": "Walk-in customer",
+      "taxable": "36800.00",
+      "total": "43424.00",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0006",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=13,14,15",
+      "number": "B-0006",
+      "date": "2026-11-01",
+      "party": "Walk-in customer",
+      "taxable": "74799.08",
+      "total": "88262.92",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0007",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=16",
+      "number": "B-0007",
+      "date": "2026-11-05",
+      "party": "Walk-in customer",
+      "taxable": "27730.00",
+      "total": "32721.40",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0008",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=17,18,19",
+      "number": "B-0008",
+      "date": "2026-11-08",
+      "party": "Walk-in customer",
+      "taxable": "97790.00",
+      "total": "115392.20",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0009",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=20,21",
+      "number": "B-0009",
+      "date": "2026-11-05",
+      "party": "Walk-in customer",
+      "taxable": "43940.00",
+      "total": "51849.20",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0010",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=22,23,24",
+      "number": "B-0010",
+      "date": "2026-11-25",
+      "party": "Walk-in customer",
+      "taxable": "199230.00",
+      "total": "235091.40",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0011",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=25,26",
+      "number": "B-0011",
+      "date": "2026-11-28",
+      "party": "Walk-in customer",
+      "taxable": "24630.00",
+      "total": "29063.40",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0012",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=27,28",
+      "number": "B-0012",
+      "date": "2026-11-02",
+      "party": "Walk-in customer",
+      "taxable": "63100.00",
+      "total": "74458.00",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0013",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=29",
+      "number": "B-0013",
+      "date": "2026-11-27",
+      "party": "Walk-in customer",
+      "taxable": "48940.00",
+      "total": "57749.20",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0014",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=30,31",
+      "number": "B-0014",
+      "date": "2026-11-24",
+      "party": "Walk-in customer",
+      "taxable": "55000.00",
+      "total": "64900.00",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0015",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=32",
+      "number": "B-0015",
+      "date": "2026-11-29",
+      "party": "Walk-in customer",
+      "taxable": "57660.00",
+      "total": "68038.80",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0016",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=33,34",
+      "number": "B-0016",
+      "date": "2026-11-23",
+      "party": "Walk-in customer",
+      "taxable": "43640.00",
+      "total": "51495.20",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0017",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=35,36",
+      "number": "B-0017",
+      "date": "2026-11-15",
+      "party": "Walk-in customer",
+      "taxable": "107640.00",
+      "total": "127015.20",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0018",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=37,38",
+      "number": "B-0018",
+      "date": "2026-11-27",
+      "party": "Walk-in customer",
+      "taxable": "131460.00",
+      "total": "155122.80",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0019",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=39,40",
+      "number": "B-0019",
+      "date": "2026-11-30",
+      "party": "Walk-in customer",
+      "taxable": "78790.00",
+      "total": "92972.20",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0020",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=41,42",
+      "number": "B-0020",
+      "date": "2026-11-05",
+      "party": "Walk-in customer",
+      "taxable": "34420.00",
+      "total": "40615.60",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0021",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=43",
+      "number": "B-0021",
+      "date": "2026-11-07",
+      "party": "Walk-in customer",
+      "taxable": "31780.00",
+      "total": "37500.40",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0022",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=44,45",
+      "number": "B-0022",
+      "date": "2026-11-06",
+      "party": "Walk-in customer",
+      "taxable": "25870.00",
+      "total": "30526.60",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0023",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=46",
+      "number": "B-0023",
+      "date": "2026-11-01",
+      "party": "Walk-in customer",
+      "taxable": "3450.00",
+      "total": "4071.00",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0024",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=47,48",
+      "number": "B-0024",
+      "date": "2026-11-06",
+      "party": "Walk-in customer",
+      "taxable": "23140.00",
+      "total": "27305.20",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0025",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=49",
+      "number": "B-0025",
+      "date": "2026-11-23",
+      "party": "Walk-in customer",
+      "taxable": "59060.00",
+      "total": "69690.80",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0026",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=50",
+      "number": "B-0026",
+      "date": "2026-11-14",
+      "party": "Walk-in customer",
+      "taxable": "13420.00",
+      "total": "15835.60",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0027",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=51",
+      "number": "B-0027",
+      "date": "2026-11-04",
+      "party": "Walk-in customer",
+      "taxable": "17460.00",
+      "total": "20602.80",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0028",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=52,53",
+      "number": "B-0028",
+      "date": "2026-11-07",
+      "party": "Walk-in customer",
+      "taxable": "39750.00",
+      "total": "46905.00",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0029",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=54,55,56",
+      "number": "B-0029",
+      "date": "2026-11-02",
+      "party": "Walk-in customer",
+      "taxable": "148430.00",
+      "total": "175147.40",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0030",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=57,58,59",
+      "number": "B-0030",
+      "date": "2026-11-23",
+      "party": "Walk-in customer",
+      "taxable": "49280.00",
+      "total": "58150.40",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0031",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=60",
+      "number": "B-0031",
+      "date": "2026-11-29",
+      "party": "Walk-in customer",
+      "taxable": "30180.00",
+      "total": "35612.40",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "register:B-0032",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "sales_register.csv#rows=61",
+      "number": "B-0032",
+      "date": "2026-11-15",
+      "party": "Walk-in customer",
+      "taxable": "22760.00",
+      "total": "26856.80",
+      "method": "register",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_01.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_01.pdf",
+      "number": "BW/5414",
+      "date": "2026-11-12",
+      "party": "Bains Wholesale",
+      "taxable": "307745.30",
+      "total": "363139.46",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_02.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_02.pdf",
+      "number": "GM/5324",
+      "date": "2026-11-16",
+      "party": "GANESH MARKETING",
+      "taxable": "300988.80",
+      "total": "355166.78",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_03.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_03.pdf",
+      "number": "ST/4068",
+      "date": "2026-11-02",
+      "party": "SATHVIK TRADERS",
+      "taxable": "203238.00",
+      "total": "239820.84",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_04.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_04.pdf",
+      "number": "CS/1991",
+      "date": "2026-11-06",
+      "party": "Chakrabarti Suppliers",
+      "taxable": "222033.60",
+      "total": "261999.66",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_05.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_05.pdf",
+      "number": "GM/5756",
+      "date": "2026-11-09",
+      "party": "GANESH MARKETING",
+      "taxable": "345083.20",
+      "total": "407198.18",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_06.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_06.pdf",
+      "number": "MA/5587",
+      "date": "2026-11-15",
+      "party": "MANI AGENCIES",
+      "taxable": "354240.00",
+      "total": "418003.20",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_07.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_07.pdf",
+      "number": "CS/5465",
+      "date": "2026-11-12",
+      "party": "Chakrabarti Suppliers",
+      "taxable": "369902.00",
+      "total": "436484.36",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_08.jpg",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_08.jpg",
+      "number": "CS/6008",
+      "date": "2026-11-24",
+      "party": "Chakrabarti Suppliers",
+      "taxable": "222944.20",
+      "total": "263074.16",
+      "method": "manual",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_09.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_09.pdf",
+      "number": "HE/3101",
+      "date": "2026-11-17",
+      "party": "HANS ENTERPRISES",
+      "taxable": "36980.00",
+      "total": "43636.40",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_10.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_10.pdf",
+      "number": "NF/4310",
+      "date": "2026-11-22",
+      "party": "Netlink Fibre Pvt Ltd",
+      "taxable": "1160.00",
+      "total": "1368.80",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/purchase_11.pdf",
+      "status": "active",
+      "kind": "purchase_invoice",
+      "file": "invoices/purchase_11.pdf",
+      "number": "CC/3237",
+      "date": "2026-11-12",
+      "party": "CHANDRAN CATERERS",
+      "taxable": "1190.00",
+      "total": "1249.50",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/sales_01.pdf",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "invoices/sales_01.pdf",
+      "number": "INV/2627/0101",
+      "date": "2026-11-07",
+      "party": "Ganesan Enterprises",
+      "taxable": "28800.00",
+      "total": "33984.00",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/sales_02.pdf",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "invoices/sales_02.pdf",
+      "number": "INV/2627/0102",
+      "date": "2026-11-11",
+      "party": "Ganesan Enterprises",
+      "taxable": "611040.00",
+      "total": "721027.20",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/sales_03.pdf",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "invoices/sales_03.pdf",
+      "number": "INV/2627/0103",
+      "date": "2026-11-01",
+      "party": "Gola Distributors",
+      "taxable": "163830.00",
+      "total": "193319.40",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/sales_04.pdf",
+      "status": "active",
+      "kind": "sales_invoice",
+      "file": "invoices/sales_04.pdf",
+      "number": "INV/2627/0104",
+      "date": "2026-11-08",
+      "party": "Ganga & Sons",
+      "taxable": "385700.00",
+      "total": "455126.00",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/sales_credit_note_01.pdf",
+      "status": "active",
+      "kind": "credit_note_issued",
+      "file": "invoices/sales_credit_note_01.pdf",
+      "number": "CN/2627/0004",
+      "date": "2026-11-10",
+      "party": "Ganga & Sons",
+      "taxable": "157.00",
+      "total": "185.26",
+      "method": "parser",
+      "flags": []
+     },
+     {
+      "key": "file:invoices/IMG_wa_03_copy.pdf",
+      "status": "discarded",
+      "kind": null,
+      "file": "invoices/IMG_wa_03_copy.pdf",
+      "number": null,
+      "date": null,
+      "party": null,
+      "taxable": null,
+      "total": null,
+      "method": null,
+      "flags": []
+     }
+    ],
+    "review": [
+     {
+      "id": "unreadable_document:invoices/purchase_08.jpg",
+      "type": "unreadable_document",
+      "question": "Munshi could not read invoices/purchase_08.jpg with enough confidence. Please key in the invoice fields.",
+      "options": [
+       {
+        "key": "manual",
+        "label": "Enter the fields"
+       },
+       {
+        "key": "discard",
+        "label": "Not a bill for this month, discard"
+       }
+      ],
+      "suggested": "manual",
+      "impact": 0.0,
+      "confidence": 0.0,
+      "refs": [
+       "invoices/purchase_08.jpg"
+      ],
+      "blocking": true,
+      "status": "resolved",
+      "answer": "manual",
+      "answered_by": "reviewer",
+      "payload": {
+       "title": "invoice",
+       "number": "CS/6008",
+       "date": "2026-11-24",
+       "seller_name": "Chakrabarti Suppliers",
+       "seller_gstin": "24OJGCD9546Z2ZH",
+       "buyer_name": "Hayer Electronics",
+       "buyer_gstin": "24OBVFQ3934P3ZV",
+       "place_of_supply": "24",
+       "original_number": null,
+       "lines": [
+        {
+         "description": "Printers",
+         "hsn": "8443",
+         "qty": 10.0,
+         "uqc": "NOS",
+         "taxable_value": "113793.00",
+         "rate_printed": "18"
+        },
+        {
+         "description": "Television sets",
+         "hsn": "8528",
+         "qty": 4.0,
+         "uqc": "NOS",
+         "taxable_value": "109151.20",
+         "rate_printed": "18"
+        }
+       ]
+      }
+     },
+     {
+      "id": "duplicate:invoices/IMG_wa_03_copy.pdf",
+      "type": "duplicate",
+      "question": "invoices/IMG_wa_03_copy.pdf is byte-for-byte the same file as invoices/purchase_03.pdf. Discard the copy?",
+      "options": [
+       {
+        "key": "discard",
+        "label": "Discard the copy"
+       },
+       {
+        "key": "keep",
+        "label": "Keep both (they are different bills)"
+       }
+      ],
+      "suggested": "discard",
+      "impact": 0.0,
+      "confidence": 0.99,
+      "refs": [
+       "invoices/IMG_wa_03_copy.pdf",
+       "invoices/purchase_03.pdf"
+      ],
+      "blocking": true,
+      "status": "resolved",
+      "answer": "discard",
+      "answered_by": "reviewer",
+      "payload": null
+     },
+     {
+      "id": "payment_without_invoice:U8494610248",
+      "type": "payment_without_invoice",
+      "question": "Rs 13017.00 paid on 2026-11-12 ('UPI DR GANG ENTERPRI') has no invoice. What was it?",
+      "options": [
+       {
+        "key": "expense_no_itc",
+        "label": "Business purchase, no GST credit"
+       },
+       {
+        "key": "drawings",
+        "label": "Personal / owner drawings"
+       },
+       {
+        "key": "ask_invoice",
+        "label": "I will get the invoice"
+       }
+      ],
+      "suggested": "expense_no_itc",
+      "impact": 13017.0,
+      "confidence": 0.0,
+      "refs": [
+       "U8494610248"
+      ],
+      "blocking": true,
+      "status": "resolved",
+      "answer": "expense_no_itc",
+      "answered_by": "reviewer",
+      "payload": null
+     }
+    ],
+    "summary": {
+     "cash_payable": {
+      "igst": 0.0,
+      "cgst": 50597.06,
+      "sgst": 83343.98
+     },
+     "cash_payable_total": 133941.04,
+     "credit_carried_forward": {
+      "igst": 0.0,
+      "cgst": 0.0,
+      "sgst": 0.0
+     },
+     "itc_used": {
+      "cgst->cgst": 126944.81,
+      "igst->cgst": 32746.92,
+      "igst->igst": 138940.2,
+      "sgst->sgst": 126944.81
+     },
+     "itc_deferred_total": 0.0,
+     "itc_deferred_docs": []
+    },
+    "gstr3b": {
+     "gstin": "24OBVFQ3934P3ZV",
+     "ret_period": "112026",
+     "sup_details": {
+      "osup_det": {
+       "txval": 3108432.08,
+       "iamt": 138940.2,
+       "camt": 210288.79,
+       "samt": 210288.79,
+       "csamt": 0.0
+      },
+      "osup_zero": {
+       "txval": 0.0,
+       "iamt": 0.0,
+       "csamt": 0.0
+      },
+      "osup_nil_exmp": {
+       "txval": 0.0
+      },
+      "isup_rev": {
+       "txval": 0.0,
+       "iamt": 0.0,
+       "camt": 0.0,
+       "samt": 0.0,
+       "csamt": 0.0
+      },
+      "osup_nongst": {
+       "txval": 0.0
+      }
+     },
+     "inter_sup": {
+      "unreg_details": [
+       {
+        "pos": "07",
+        "txval": 202680.0,
+        "iamt": 36482.4
+       },
+       {
+        "pos": "09",
+        "txval": 171790.0,
+        "iamt": 30922.2
+       },
+       {
+        "pos": "19",
+        "txval": 48940.0,
+        "iamt": 8809.2
+       },
+       {
+        "pos": "27",
+        "txval": 60990.0,
+        "iamt": 10978.2
+       },
+       {
+        "pos": "33",
+        "txval": 25870.0,
+        "iamt": 4656.6
+       },
+       {
+        "pos": "36",
+        "txval": 97790.0,
+        "iamt": 17602.2
+       }
+      ],
+      "comp_details": [],
+      "uin_details": []
+     },
+     "itc_elg": {
+      "itc_avl": [
+       {
+        "ty": "IMPG",
+        "iamt": 0.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0.0
+       },
+       {
+        "ty": "IMPS",
+        "iamt": 0.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0.0
+       },
+       {
+        "ty": "ISRC",
+        "iamt": 0.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0.0
+       },
+       {
+        "ty": "ISD",
+        "iamt": 0.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0.0
+       },
+       {
+        "ty": "OTH",
+        "iamt": 171687.12,
+        "camt": 126974.56,
+        "samt": 126974.56,
+        "csamt": 0.0
+       }
+      ],
+      "itc_rev": [
+       {
+        "ty": "RUL",
+        "iamt": 0.0,
+        "camt": 29.75,
+        "samt": 29.75,
+        "csamt": 0.0
+       },
+       {
+        "ty": "OTH",
+        "iamt": 0.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0.0
+       }
+      ],
+      "itc_net": {
+       "iamt": 171687.12,
+       "camt": 126944.81,
+       "samt": 126944.81,
+       "csamt": 0.0
+      },
+      "itc_inelg": [
+       {
+        "ty": "RUL",
+        "iamt": 0.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0.0
+       },
+       {
+        "ty": "OTH",
+        "iamt": 0.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0.0
+       }
+      ]
+     },
+     "inward_sup": {
+      "isup_details": [
+       {
+        "ty": "GST",
+        "inter": 0.0,
+        "intra": 0.0
+       },
+       {
+        "ty": "NONGST",
+        "inter": 0.0,
+        "intra": 0.0
+       }
+      ]
+     }
+    },
+    "qa": {
+     "passed": true,
+     "failures": [],
+     "checks_passed": [
+      "gstr1 matches its JSON Schema",
+      "gstr3b matches its JSON Schema",
+      "month matches its JSON Schema",
+      "GSTR-1 taxable outward supplies equal GSTR-3B 3.1(a)",
+      "tax type follows supplier state and place of supply",
+      "net ITC <= ITC available",
+      "credit is claimed only on documents found in GSTR-2B (or approved by a reviewer)",
+      "every ledger document traces to an uploaded file",
+      "every bank line is categorised or matched",
+      "cash payable is never negative",
+      "no blocking review items left open"
+     ]
+    },
+    "outputs": {
+     "ledger": "ledger.json",
+     "gstr1": "gstr1.json",
+     "gstr3b": "gstr3b.json",
+     "summary": "summary.json",
+     "qa": "qa.json",
+     "review_log": "review_log.json",
+     "ledger_csv": "ledger.csv",
+     "bank": "bank_reconciliation.csv",
+     "pnl": "pnl.csv",
+     "owner_note": "owner_note.md"
+    },
+    "llm_calls": [
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8075228
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8180704
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8275535
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8406417
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8516736
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8628101
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8725367
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.872939
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8811383
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8907468
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.8992321
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.9097917
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.9203413
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.9356713
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.9467206
+     },
+     {
+      "task": "extract_invoice",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.9568956
+     },
+     {
+      "task": "categorise_bank_txn",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.9594345
+     },
+     {
+      "task": "categorise_bank_txn",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.9594615
+     },
+     {
+      "task": "categorise_bank_txn",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.9764485
+     },
+     {
+      "task": "categorise_bank_txn",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.9849102
+     },
+     {
+      "task": "owner_note",
+      "provider": "none",
+      "model": "none",
+      "ok": false,
+      "latency_ms": 0,
+      "cached": false,
+      "fallback_from": null,
+      "error": "no recording",
+      "at": 1796108818.9974551
+     }
+    ],
+    "timings": {
+     "seconds": 0.01
+    },
+    "documents": 48,
+    "bank_lines": 41,
+    "bank_matched": 38
+   },
+   "answers": []
+  }
+ ]
+}
