@@ -1,0 +1,196 @@
+[
+  {
+    "id": "unreadable_document:invoices/purchase_03.jpg",
+    "type": "unreadable_document",
+    "question": "Munshi could not read invoices/purchase_03.jpg with enough confidence. Please key in the invoice fields.",
+    "options": [
+      {
+        "key": "manual",
+        "label": "Enter the fields"
+      },
+      {
+        "key": "discard",
+        "label": "Not a bill for this month, discard"
+      }
+    ],
+    "suggested": "manual",
+    "impact": 0.0,
+    "confidence": 0.0,
+    "refs": [
+      "invoices/purchase_03.jpg"
+    ],
+    "blocking": true,
+    "status": "resolved",
+    "answer": "manual",
+    "answered_by": "reviewer",
+    "payload": {
+      "title": "invoice",
+      "number": "SI/258",
+      "date": "2026-11-18",
+      "seller_name": "Shree Industries",
+      "seller_gstin": "36RDMCC8495S1ZQ",
+      "buyer_name": "Choudhury Tech Solutions",
+      "buyer_gstin": "36XIHFH2181S2ZN",
+      "place_of_supply": "36",
+      "original_number": null,
+      "lines": [
+        {
+          "description": "Computer parts and accessori",
+          "hsn": "8473",
+          "qty": 2.0,
+          "uqc": "NOS",
+          "taxable_value": "1583.96",
+          "rate_printed": "18"
+        }
+      ]
+    }
+  },
+  {
+    "id": "unreadable_document:invoices/purchase_04.jpg",
+    "type": "unreadable_document",
+    "question": "Munshi could not read invoices/purchase_04.jpg with enough confidence. Please key in the invoice fields.",
+    "options": [
+      {
+        "key": "manual",
+        "label": "Enter the fields"
+      },
+      {
+        "key": "discard",
+        "label": "Not a bill for this month, discard"
+      }
+    ],
+    "suggested": "manual",
+    "impact": 0.0,
+    "confidence": 0.0,
+    "refs": [
+      "invoices/purchase_04.jpg"
+    ],
+    "blocking": true,
+    "status": "resolved",
+    "answer": "manual",
+    "answered_by": "reviewer",
+    "payload": {
+      "title": "invoice",
+      "number": "GS/6845",
+      "date": "2026-11-26",
+      "seller_name": "Ganesh Suppliers",
+      "seller_gstin": "36KIECG5116D2Z8",
+      "buyer_name": "Choudhury Tech Solutions",
+      "buyer_gstin": "36XIHFH2181S2ZN",
+      "place_of_supply": "36",
+      "original_number": null,
+      "lines": [
+        {
+          "description": "Laptops and computers",
+          "hsn": "8471",
+          "qty": 2.0,
+          "uqc": "NOS",
+          "taxable_value": "101968.00",
+          "rate_printed": "18"
+        }
+      ]
+    }
+  },
+  {
+    "id": "unreadable_document:invoices/purchase_08.jpg",
+    "type": "unreadable_document",
+    "question": "Munshi could not read invoices/purchase_08.jpg with enough confidence. Please key in the invoice fields.",
+    "options": [
+      {
+        "key": "manual",
+        "label": "Enter the fields"
+      },
+      {
+        "key": "discard",
+        "label": "Not a bill for this month, discard"
+      }
+    ],
+    "suggested": "manual",
+    "impact": 0.0,
+    "confidence": 0.0,
+    "refs": [
+      "invoices/purchase_08.jpg"
+    ],
+    "blocking": true,
+    "status": "resolved",
+    "answer": "manual",
+    "answered_by": "reviewer",
+    "payload": {
+      "title": "invoice",
+      "number": "BC/2981",
+      "date": "2026-11-08",
+      "seller_name": "Bhatt Caterers",
+      "seller_gstin": "36USGCW6763E3ZE",
+      "buyer_name": "Choudhury Tech Solutions",
+      "buyer_gstin": "36XIHFH2181S2ZN",
+      "place_of_supply": "36",
+      "original_number": null,
+      "lines": [
+        {
+          "description": "Staff lunch",
+          "hsn": "996331",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "taxable_value": "1450.00",
+          "rate_printed": "5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "not_in_2b:invoices/purchase_03.jpg",
+    "type": "not_in_2b",
+    "question": "SI/258 from Shree Industries (GST Rs 285.12) is not in your GSTR-2B. The supplier may not have filed yet. Defer the credit to a later month?",
+    "options": [
+      {
+        "key": "defer",
+        "label": "Defer the credit"
+      },
+      {
+        "key": "claim",
+        "label": "Claim it anyway"
+      }
+    ],
+    "suggested": "defer",
+    "impact": 285.12,
+    "confidence": 0.95,
+    "refs": [
+      "invoices/purchase_03.jpg"
+    ],
+    "blocking": true,
+    "status": "resolved",
+    "answer": "defer",
+    "answered_by": "reviewer",
+    "payload": null
+  },
+  {
+    "id": "payment_without_invoice:U9373467065",
+    "type": "payment_without_invoice",
+    "question": "Rs 22836.00 paid on 2026-11-22 ('UPI DR ADVAY PVT') has no invoice. What was it?",
+    "options": [
+      {
+        "key": "expense_no_itc",
+        "label": "Business purchase, no GST credit"
+      },
+      {
+        "key": "drawings",
+        "label": "Personal / owner drawings"
+      },
+      {
+        "key": "ask_invoice",
+        "label": "I will get the invoice"
+      }
+    ],
+    "suggested": "expense_no_itc",
+    "impact": 22836.0,
+    "confidence": 0.0,
+    "refs": [
+      "U9373467065"
+    ],
+    "blocking": true,
+    "status": "resolved",
+    "answer": "expense_no_itc",
+    "answered_by": "reviewer",
+    "payload": null
+  }
+]

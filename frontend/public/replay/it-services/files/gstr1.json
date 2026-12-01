@@ -1,0 +1,202 @@
+{
+  "gstin": "36XIHFH2181S2ZN",
+  "fp": "112026",
+  "b2b": [
+    {
+      "ctin": "29ADLCZ4303S1Z9",
+      "inv": [
+        {
+          "inum": "INV/2627/0101",
+          "idt": "08-11-2026",
+          "val": 63259.8,
+          "pos": "29",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18.0,
+                "txval": 53610.0,
+                "iamt": 9649.8,
+                "camt": 0.0,
+                "samt": 0.0,
+                "csamt": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ctin": "36NSMCL3287C1ZZ",
+      "inv": [
+        {
+          "inum": "INV/2627/0103",
+          "idt": "25-11-2026",
+          "val": 101126.0,
+          "pos": "36",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18.0,
+                "txval": 85700.0,
+                "iamt": 0.0,
+                "camt": 7713.0,
+                "samt": 7713.0,
+                "csamt": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "INV/2627/0105",
+          "idt": "02-11-2026",
+          "val": 159654.0,
+          "pos": "36",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18.0,
+                "txval": 135300.0,
+                "iamt": 0.0,
+                "camt": 12177.0,
+                "samt": 12177.0,
+                "csamt": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ctin": "36TCMCM9784R1ZG",
+      "inv": [
+        {
+          "inum": "INV/2627/0102",
+          "idt": "04-11-2026",
+          "val": 3540.0,
+          "pos": "36",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18.0,
+                "txval": 3000.0,
+                "iamt": 0.0,
+                "camt": 270.0,
+                "samt": 270.0,
+                "csamt": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "INV/2627/0104",
+          "idt": "13-11-2026",
+          "val": 6619.8,
+          "pos": "36",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18.0,
+                "txval": 5610.0,
+                "iamt": 0.0,
+                "camt": 504.9,
+                "samt": 504.9,
+                "csamt": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "b2cl": [],
+  "b2cs": [
+    {
+      "sply_ty": "INTRA",
+      "pos": "36",
+      "typ": "OE",
+      "rt": 18.0,
+      "txval": 155050.0,
+      "iamt": 0.0,
+      "camt": 13954.5,
+      "samt": 13954.5,
+      "csamt": 0.0
+    }
+  ],
+  "cdnr": [],
+  "nil": {
+    "inv": []
+  },
+  "hsn": {
+    "hsn_b2b": [
+      {
+        "num": 1,
+        "hsn_sc": "998314",
+        "desc": "IT design and development se",
+        "uqc": "OTH",
+        "qty": 3.0,
+        "rt": 18.0,
+        "txval": 270720.0,
+        "iamt": 9649.8,
+        "camt": 19539.9,
+        "samt": 19539.9,
+        "csamt": 0.0
+      },
+      {
+        "num": 2,
+        "hsn_sc": "9987",
+        "desc": "Maintenance and repair servi",
+        "uqc": "OTH",
+        "qty": 3.0,
+        "rt": 18.0,
+        "txval": 12500.0,
+        "iamt": 0.0,
+        "camt": 1125.0,
+        "samt": 1125.0,
+        "csamt": 0.0
+      }
+    ],
+    "hsn_b2c": [
+      {
+        "num": 1,
+        "hsn_sc": "998314",
+        "desc": "IT design and development se",
+        "uqc": "OTH",
+        "qty": 1.0,
+        "rt": 18.0,
+        "txval": 145540.0,
+        "iamt": 0.0,
+        "camt": 13098.6,
+        "samt": 13098.6,
+        "csamt": 0.0
+      },
+      {
+        "num": 2,
+        "hsn_sc": "9987",
+        "desc": "Maintenance and repair servi",
+        "uqc": "OTH",
+        "qty": 2.0,
+        "rt": 18.0,
+        "txval": 9510.0,
+        "iamt": 0.0,
+        "camt": 855.9,
+        "samt": 855.9,
+        "csamt": 0.0
+      }
+    ]
+  }
+}

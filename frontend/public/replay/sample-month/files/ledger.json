@@ -1,0 +1,1671 @@
+{
+  "business": {
+    "name": "Hayer Electronics",
+    "gstin": "24OBVFQ3934P3ZV",
+    "state_code": "24"
+  },
+  "period": "2026-11",
+  "documents": [
+    {
+      "doc_id": "file:invoices/sales_03.pdf",
+      "kind": "sales_invoice",
+      "number": "INV/2627/0103",
+      "date": "2026-11-01",
+      "counterparty": {
+        "name": "Gola Distributors",
+        "gstin": "19QCGCE1251L1ZZ",
+        "state_code": "19"
+      },
+      "place_of_supply": "19",
+      "lines": [
+        {
+          "description": "Computer parts and accessori",
+          "hsn": "8473",
+          "qty": 25.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "72750.00"
+        },
+        {
+          "description": "Printers",
+          "hsn": "8443",
+          "qty": 12.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "91080.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/sales_03.pdf",
+        "locator": "invoices/sales_03.pdf",
+        "sha256": "e05ed7d38b2257df27b5aeff6e7512e1edc1c591894dde07860060088c680016",
+        "method": "parser"
+      }
+    },
+    {
+      "doc_id": "register:B-0006",
+      "kind": "sales_invoice",
+      "number": "B-0006",
+      "date": "2026-11-01",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Computer parts and accessori",
+          "hsn": "8473",
+          "qty": 2.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "1569.08"
+        },
+        {
+          "description": "Air conditioners",
+          "hsn": "8415",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "31380.00"
+        },
+        {
+          "description": "Television sets",
+          "hsn": "8528",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "41850.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=13,14,15",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "register:B-0023",
+      "kind": "sales_invoice",
+      "number": "B-0023",
+      "date": "2026-11-01",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "07"
+      },
+      "place_of_supply": "07",
+      "lines": [
+        {
+          "description": "Computer parts and accessori",
+          "hsn": "8473",
+          "qty": 3.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "3450.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=46",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "file:invoices/purchase_03.pdf",
+      "kind": "purchase_invoice",
+      "number": "ST/4068",
+      "date": "2026-11-02",
+      "counterparty": {
+        "name": "SATHVIK TRADERS",
+        "gstin": "24OGRCD5055A2Z4",
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Laptops and computers",
+          "hsn": "8471",
+          "qty": 7.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "203238.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_03.pdf",
+        "locator": "invoices/purchase_03.pdf",
+        "sha256": "426bdc0b0354c7074c45c4a7cf016e9cafaab0659c1f1f228daabe273ec729c8",
+        "method": "parser"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "register:B-0012",
+      "kind": "sales_invoice",
+      "number": "B-0012",
+      "date": "2026-11-02",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Laptops and computers",
+          "hsn": "8471",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "40340.00"
+        },
+        {
+          "description": "Mobile phones",
+          "hsn": "8517",
+          "qty": 2.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "22760.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=27,28",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "register:B-0029",
+      "kind": "sales_invoice",
+      "number": "B-0029",
+      "date": "2026-11-02",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Mobile phones",
+          "hsn": "8517",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "12890.00"
+        },
+        {
+          "description": "Air conditioners",
+          "hsn": "8415",
+          "qty": 2.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "70760.00"
+        },
+        {
+          "description": "Laptops and computers",
+          "hsn": "8471",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "64780.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=54,55,56",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "register:B-0027",
+      "kind": "sales_invoice",
+      "number": "B-0027",
+      "date": "2026-11-04",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Mobile phones",
+          "hsn": "8517",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "17460.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=51",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "register:B-0003",
+      "kind": "sales_invoice",
+      "number": "B-0003",
+      "date": "2026-11-05",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Laptops and computers",
+          "hsn": "8471",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "56880.00"
+        },
+        {
+          "description": "Maintenance and repair servi",
+          "hsn": "9987",
+          "qty": 2.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "5120.00"
+        },
+        {
+          "description": "Mobile phones",
+          "hsn": "8517",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "11780.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=6,7,8",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "register:B-0007",
+      "kind": "sales_invoice",
+      "number": "B-0007",
+      "date": "2026-11-05",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Mobile phones",
+          "hsn": "8517",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "27730.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=16",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "register:B-0009",
+      "kind": "sales_invoice",
+      "number": "B-0009",
+      "date": "2026-11-05",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Television sets",
+          "hsn": "8528",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "39210.00"
+        },
+        {
+          "description": "Maintenance and repair servi",
+          "hsn": "9987",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "4730.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=20,21",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "register:B-0020",
+      "kind": "sales_invoice",
+      "number": "B-0020",
+      "date": "2026-11-05",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Air conditioners",
+          "hsn": "8415",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "32620.00"
+        },
+        {
+          "description": "Maintenance and repair servi",
+          "hsn": "9987",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "1800.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=41,42",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "file:invoices/purchase_04.pdf",
+      "kind": "purchase_invoice",
+      "number": "CS/1991",
+      "date": "2026-11-06",
+      "counterparty": {
+        "name": "Chakrabarti Suppliers",
+        "gstin": "24OJGCD9546Z2ZH",
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Laptops and computers",
+          "hsn": "8471",
+          "qty": 2.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "83790.00"
+        },
+        {
+          "description": "Television sets",
+          "hsn": "8528",
+          "qty": 4.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "73880.40"
+        },
+        {
+          "description": "Air conditioners",
+          "hsn": "8415",
+          "qty": 2.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "64363.20"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_04.pdf",
+        "locator": "invoices/purchase_04.pdf",
+        "sha256": "e132c819a03edfbda6c680f7ef8a5e4a34517ff1bf85a1c46d5089fa9349626f",
+        "method": "parser"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "register:B-0022",
+      "kind": "sales_invoice",
+      "number": "B-0022",
+      "date": "2026-11-06",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "33"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "Television sets",
+          "hsn": "8528",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "22110.00"
+        },
+        {
+          "description": "Maintenance and repair servi",
+          "hsn": "9987",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "3760.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=44,45",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "register:B-0024",
+      "kind": "sales_invoice",
+      "number": "B-0024",
+      "date": "2026-11-06",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Computer parts and accessori",
+          "hsn": "8473",
+          "qty": 2.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "2840.00"
+        },
+        {
+          "description": "Printers",
+          "hsn": "8443",
+          "qty": 2.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "20300.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=47,48",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "file:invoices/sales_01.pdf",
+      "kind": "sales_invoice",
+      "number": "INV/2627/0101",
+      "date": "2026-11-07",
+      "counterparty": {
+        "name": "Ganesan Enterprises",
+        "gstin": "24IUFCA0697U3ZK",
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Computer parts and accessori",
+          "hsn": "8473",
+          "qty": 20.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "28800.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/sales_01.pdf",
+        "locator": "invoices/sales_01.pdf",
+        "sha256": "456c9aecfbb6dc8916452b0005962705123f81b4fa32540bca332e11af5a3c84",
+        "method": "parser"
+      }
+    },
+    {
+      "doc_id": "register:B-0021",
+      "kind": "sales_invoice",
+      "number": "B-0021",
+      "date": "2026-11-07",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Air conditioners",
+          "hsn": "8415",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "31780.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=43",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "register:B-0028",
+      "kind": "sales_invoice",
+      "number": "B-0028",
+      "date": "2026-11-07",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Printers",
+          "hsn": "8443",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "9720.00"
+        },
+        {
+          "description": "Television sets",
+          "hsn": "8528",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "30030.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=52,53",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "file:invoices/sales_04.pdf",
+      "kind": "sales_invoice",
+      "number": "INV/2627/0104",
+      "date": "2026-11-08",
+      "counterparty": {
+        "name": "Ganga & Sons",
+        "gstin": "24OBGCI5142I2Z7",
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Maintenance and repair servi",
+          "hsn": "9987",
+          "qty": 2.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "3140.00"
+        },
+        {
+          "description": "Television sets",
+          "hsn": "8528",
+          "qty": 12.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "382560.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/sales_04.pdf",
+        "locator": "invoices/sales_04.pdf",
+        "sha256": "b5ab2468a7b0cec9c93e095ecbfe71c1c962aaaf7c5084a0855366570093c950",
+        "method": "parser"
+      }
+    },
+    {
+      "doc_id": "register:B-0005",
+      "kind": "sales_invoice",
+      "number": "B-0005",
+      "date": "2026-11-08",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Computer parts and accessori",
+          "hsn": "8473",
+          "qty": 2.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "3620.00"
+        },
+        {
+          "description": "Maintenance and repair servi",
+          "hsn": "9987",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "5920.00"
+        },
+        {
+          "description": "Air conditioners",
+          "hsn": "8415",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "27260.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=10,11,12",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "register:B-0008",
+      "kind": "sales_invoice",
+      "number": "B-0008",
+      "date": "2026-11-08",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "36"
+      },
+      "place_of_supply": "36",
+      "lines": [
+        {
+          "description": "Air conditioners",
+          "hsn": "8415",
+          "qty": 2.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "68720.00"
+        },
+        {
+          "description": "Television sets",
+          "hsn": "8528",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "25310.00"
+        },
+        {
+          "description": "Computer parts and accessori",
+          "hsn": "8473",
+          "qty": 2.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "3760.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=17,18,19",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "file:invoices/purchase_05.pdf",
+      "kind": "purchase_invoice",
+      "number": "GM/5756",
+      "date": "2026-11-09",
+      "counterparty": {
+        "name": "GANESH MARKETING",
+        "gstin": "36VACCC0958W2Z9",
+        "state_code": "36"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Computer parts and accessori",
+          "hsn": "8473",
+          "qty": 47.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "124644.00"
+        },
+        {
+          "description": "Television sets",
+          "hsn": "8528",
+          "qty": 3.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "95839.20"
+        },
+        {
+          "description": "Air conditioners",
+          "hsn": "8415",
+          "qty": 5.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "124600.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_05.pdf",
+        "locator": "invoices/purchase_05.pdf",
+        "sha256": "55beb284eef46b5d554fa08955bfda5c7ba7fb64841a28c9aa8d43d469bb71ec",
+        "method": "parser"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "file:invoices/sales_credit_note_01.pdf",
+      "kind": "credit_note_issued",
+      "number": "CN/2627/0004",
+      "date": "2026-11-10",
+      "counterparty": {
+        "name": "Ganga & Sons",
+        "gstin": "24OBGCI5142I2Z7",
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Maintenance and repair servi",
+          "hsn": "9987",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "157.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/sales_credit_note_01.pdf",
+        "locator": "invoices/sales_credit_note_01.pdf",
+        "sha256": "7be9709c9c40b7d14691f55388d5361d6b53d2ba4fec260f980ed8509c4f570e",
+        "method": "parser"
+      },
+      "original_number": "INV/2627/0104"
+    },
+    {
+      "doc_id": "register:B-0001",
+      "kind": "sales_invoice",
+      "number": "B-0001",
+      "date": "2026-11-10",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Laptops and computers",
+          "hsn": "8471",
+          "qty": 2.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "117260.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=2",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "file:invoices/sales_02.pdf",
+      "kind": "sales_invoice",
+      "number": "INV/2627/0102",
+      "date": "2026-11-11",
+      "counterparty": {
+        "name": "Ganesan Enterprises",
+        "gstin": "24IUFCA0697U3ZK",
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Laptops and computers",
+          "hsn": "8471",
+          "qty": 12.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "611040.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/sales_02.pdf",
+        "locator": "invoices/sales_02.pdf",
+        "sha256": "c0e10d705cff62f3a0f0881e01f4a38e1cb5235479a99eb7f13a91256e82ee0f",
+        "method": "parser"
+      }
+    },
+    {
+      "doc_id": "file:invoices/purchase_01.pdf",
+      "kind": "purchase_invoice",
+      "number": "BW/5414",
+      "date": "2026-11-12",
+      "counterparty": {
+        "name": "Bains Wholesale",
+        "gstin": "32ZGXCR7212J2ZY",
+        "state_code": "32"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Air conditioners",
+          "hsn": "8415",
+          "qty": 3.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "96211.50"
+        },
+        {
+          "description": "Television sets",
+          "hsn": "8528",
+          "qty": 4.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "101127.20"
+        },
+        {
+          "description": "Printers",
+          "hsn": "8443",
+          "qty": 18.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "110406.60"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_01.pdf",
+        "locator": "invoices/purchase_01.pdf",
+        "sha256": "2ebf8730ff0d3e9905d56b6b2efcfebbe851bc4d132a66b36546b8806e30f5b6",
+        "method": "parser"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "file:invoices/purchase_07.pdf",
+      "kind": "purchase_invoice",
+      "number": "CS/5465",
+      "date": "2026-11-12",
+      "counterparty": {
+        "name": "Chakrabarti Suppliers",
+        "gstin": "24OJGCD9546Z2ZH",
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Laptops and computers",
+          "hsn": "8471",
+          "qty": 10.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "369902.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_07.pdf",
+        "locator": "invoices/purchase_07.pdf",
+        "sha256": "11a5580eb14faf11a56f021debed8e9d6688828c81a7bdd3edca9384f1838945",
+        "method": "parser"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "file:invoices/purchase_11.pdf",
+      "kind": "purchase_invoice",
+      "number": "CC/3237",
+      "date": "2026-11-12",
+      "counterparty": {
+        "name": "CHANDRAN CATERERS",
+        "gstin": "24QYPCB7162H1ZO",
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Staff lunch",
+          "hsn": "996331",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "5",
+          "taxable_value": "1190.00",
+          "itc_blocked": true
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_11.pdf",
+        "locator": "invoices/purchase_11.pdf",
+        "sha256": "e911fa0dc876191887f1b8f17c9ba36295a3460abafbb9a2c69b9d94b3c858ab",
+        "method": "parser"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "register:B-0004",
+      "kind": "sales_invoice",
+      "number": "B-0004",
+      "date": "2026-11-14",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Mobile phones",
+          "hsn": "8517",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "21240.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=9",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "register:B-0026",
+      "kind": "sales_invoice",
+      "number": "B-0026",
+      "date": "2026-11-14",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Printers",
+          "hsn": "8443",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "13420.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=50",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "file:invoices/purchase_06.pdf",
+      "kind": "purchase_invoice",
+      "number": "MA/5587",
+      "date": "2026-11-15",
+      "counterparty": {
+        "name": "MANI AGENCIES",
+        "gstin": "24GFCCO8537Z2ZU",
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Mobile phones",
+          "hsn": "8517",
+          "qty": 16.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "354240.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_06.pdf",
+        "locator": "invoices/purchase_06.pdf",
+        "sha256": "e289b1b8f150a0b0251cb21c6d1bcbe5dd9828265b2623e32d2bdb070cf72c70",
+        "method": "parser"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "register:B-0017",
+      "kind": "sales_invoice",
+      "number": "B-0017",
+      "date": "2026-11-15",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Laptops and computers",
+          "hsn": "8471",
+          "qty": 2.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "71020.00"
+        },
+        {
+          "description": "Air conditioners",
+          "hsn": "8415",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "36620.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=35,36",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "register:B-0032",
+      "kind": "sales_invoice",
+      "number": "B-0032",
+      "date": "2026-11-15",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Printers",
+          "hsn": "8443",
+          "qty": 2.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "22760.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=61",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "file:invoices/purchase_02.pdf",
+      "kind": "purchase_invoice",
+      "number": "GM/5324",
+      "date": "2026-11-16",
+      "counterparty": {
+        "name": "GANESH MARKETING",
+        "gstin": "36VACCC0958W2Z9",
+        "state_code": "36"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Printers",
+          "hsn": "8443",
+          "qty": 16.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "148608.00"
+        },
+        {
+          "description": "Computer parts and accessori",
+          "hsn": "8473",
+          "qty": 78.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "152380.80"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_02.pdf",
+        "locator": "invoices/purchase_02.pdf",
+        "sha256": "6d7355563d0b949ac9e648e6672bd78f67aca822996d2c29ee66019ae5654bb3",
+        "method": "parser"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "file:invoices/purchase_09.pdf",
+      "kind": "purchase_invoice",
+      "number": "HE/3101",
+      "date": "2026-11-17",
+      "counterparty": {
+        "name": "HANS ENTERPRISES",
+        "gstin": "24KRWPW5621H1ZX",
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Shop rent Nov 2026",
+          "hsn": "997212",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "36980.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_09.pdf",
+        "locator": "invoices/purchase_09.pdf",
+        "sha256": "5640c570b12df131c12a6172757ed4d47f8c9f304d3cdaeb57b118f9f2588b47",
+        "method": "parser"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "file:invoices/purchase_10.pdf",
+      "kind": "purchase_invoice",
+      "number": "NF/4310",
+      "date": "2026-11-22",
+      "counterparty": {
+        "name": "Netlink Fibre Pvt Ltd",
+        "gstin": "24ALICH2318X2Z9",
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Broadband Nov 2026",
+          "hsn": "9984",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "1160.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_10.pdf",
+        "locator": "invoices/purchase_10.pdf",
+        "sha256": "d8d89975ce2b757f992ade425866e33d361e858f7cb23d9cf68963a1ad7e6b2b",
+        "method": "parser"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "register:B-0002",
+      "kind": "sales_invoice",
+      "number": "B-0002",
+      "date": "2026-11-22",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "09"
+      },
+      "place_of_supply": "09",
+      "lines": [
+        {
+          "description": "Computer parts and accessori",
+          "hsn": "8473",
+          "qty": 5.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "16300.00"
+        },
+        {
+          "description": "Laptops and computers",
+          "hsn": "8471",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "32470.00"
+        },
+        {
+          "description": "Television sets",
+          "hsn": "8528",
+          "qty": 2.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "68020.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=3,4,5",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "register:B-0016",
+      "kind": "sales_invoice",
+      "number": "B-0016",
+      "date": "2026-11-23",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Printers",
+          "hsn": "8443",
+          "qty": 2.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "16440.00"
+        },
+        {
+          "description": "Mobile phones",
+          "hsn": "8517",
+          "qty": 2.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "27200.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=33,34",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "register:B-0025",
+      "kind": "sales_invoice",
+      "number": "B-0025",
+      "date": "2026-11-23",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Air conditioners",
+          "hsn": "8415",
+          "qty": 2.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "59060.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=49",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "register:B-0030",
+      "kind": "sales_invoice",
+      "number": "B-0030",
+      "date": "2026-11-23",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Maintenance and repair servi",
+          "hsn": "9987",
+          "qty": 2.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "8860.00"
+        },
+        {
+          "description": "Printers",
+          "hsn": "8443",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "14280.00"
+        },
+        {
+          "description": "Air conditioners",
+          "hsn": "8415",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "26140.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=57,58,59",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "file:invoices/purchase_08.jpg",
+      "kind": "purchase_invoice",
+      "number": "CS/6008",
+      "date": "2026-11-24",
+      "counterparty": {
+        "name": "Chakrabarti Suppliers",
+        "gstin": "24OJGCD9546Z2ZH",
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Printers",
+          "hsn": "8443",
+          "qty": 10.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "113793.00"
+        },
+        {
+          "description": "Television sets",
+          "hsn": "8528",
+          "qty": 4.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "109151.20"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_08.jpg",
+        "locator": "invoices/purchase_08.jpg",
+        "sha256": "f54d21f46ffc0810d847812e00871a6cf71696884031949e19e59ebe5fbe9710",
+        "method": "manual"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "register:B-0014",
+      "kind": "sales_invoice",
+      "number": "B-0014",
+      "date": "2026-11-24",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "09"
+      },
+      "place_of_supply": "09",
+      "lines": [
+        {
+          "description": "Maintenance and repair servi",
+          "hsn": "9987",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "4740.00"
+        },
+        {
+          "description": "Television sets",
+          "hsn": "8528",
+          "qty": 2.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "50260.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=30,31",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "register:B-0010",
+      "kind": "sales_invoice",
+      "number": "B-0010",
+      "date": "2026-11-25",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "07"
+      },
+      "place_of_supply": "07",
+      "lines": [
+        {
+          "description": "Mobile phones",
+          "hsn": "8517",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "13830.00"
+        },
+        {
+          "description": "Laptops and computers",
+          "hsn": "8471",
+          "qty": 2.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "119780.00"
+        },
+        {
+          "description": "Television sets",
+          "hsn": "8528",
+          "qty": 2.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "65620.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=22,23,24",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "register:B-0013",
+      "kind": "sales_invoice",
+      "number": "B-0013",
+      "date": "2026-11-27",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "19"
+      },
+      "place_of_supply": "19",
+      "lines": [
+        {
+          "description": "Television sets",
+          "hsn": "8528",
+          "qty": 2.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "48940.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=29",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "register:B-0018",
+      "kind": "sales_invoice",
+      "number": "B-0018",
+      "date": "2026-11-27",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Computer parts and accessori",
+          "hsn": "8473",
+          "qty": 5.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "14200.00"
+        },
+        {
+          "description": "Laptops and computers",
+          "hsn": "8471",
+          "qty": 2.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "117260.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=37,38",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "register:B-0011",
+      "kind": "sales_invoice",
+      "number": "B-0011",
+      "date": "2026-11-28",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Printers",
+          "hsn": "8443",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "8580.00"
+        },
+        {
+          "description": "Mobile phones",
+          "hsn": "8517",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "16050.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=25,26",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "register:B-0015",
+      "kind": "sales_invoice",
+      "number": "B-0015",
+      "date": "2026-11-29",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Laptops and computers",
+          "hsn": "8471",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "57660.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=32",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "register:B-0031",
+      "kind": "sales_invoice",
+      "number": "B-0031",
+      "date": "2026-11-29",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Mobile phones",
+          "hsn": "8517",
+          "qty": 2.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "30180.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=60",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "register:B-0019",
+      "kind": "sales_invoice",
+      "number": "B-0019",
+      "date": "2026-11-30",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Printers",
+          "hsn": "8443",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "7110.00"
+        },
+        {
+          "description": "Air conditioners",
+          "hsn": "8415",
+          "qty": 2.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "71680.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=39,40",
+        "sha256": "70b02f770a2e49d37d8ee0dedc98042abd491a3fc1fa58c073c3516b3e2eb5f7",
+        "method": "register"
+      }
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "unreadable_document:invoices/purchase_08.jpg",
+    "type": "unreadable_document",
+    "question": "Munshi could not read invoices/purchase_08.jpg with enough confidence. Please key in the invoice fields.",
+    "options": [
+      {
+        "key": "manual",
+        "label": "Enter the fields"
+      },
+      {
+        "key": "discard",
+        "label": "Not a bill for this month, discard"
+      }
+    ],
+    "suggested": "manual",
+    "impact": 0.0,
+    "confidence": 0.0,
+    "refs": [
+      "invoices/purchase_08.jpg"
+    ],
+    "blocking": true,
+    "status": "resolved",
+    "answer": "manual",
+    "answered_by": "reviewer",
+    "payload": {
+      "title": "invoice",
+      "number": "CS/6008",
+      "date": "2026-11-24",
+      "seller_name": "Chakrabarti Suppliers",
+      "seller_gstin": "24OJGCD9546Z2ZH",
+      "buyer_name": "Hayer Electronics",
+      "buyer_gstin": "24OBVFQ3934P3ZV",
+      "place_of_supply": "24",
+      "original_number": null,
+      "lines": [
+        {
+          "description": "Printers",
+          "hsn": "8443",
+          "qty": 10.0,
+          "uqc": "NOS",
+          "taxable_value": "113793.00",
+          "rate_printed": "18"
+        },
+        {
+          "description": "Television sets",
+          "hsn": "8528",
+          "qty": 4.0,
+          "uqc": "NOS",
+          "taxable_value": "109151.20",
+          "rate_printed": "18"
+        }
+      ]
+    }
+  },
+  {
+    "id": "duplicate:invoices/IMG_wa_03_copy.pdf",
+    "type": "duplicate",
+    "question": "invoices/IMG_wa_03_copy.pdf is byte-for-byte the same file as invoices/purchase_03.pdf. Discard the copy?",
+    "options": [
+      {
+        "key": "discard",
+        "label": "Discard the copy"
+      },
+      {
+        "key": "keep",
+        "label": "Keep both (they are different bills)"
+      }
+    ],
+    "suggested": "discard",
+    "impact": 0.0,
+    "confidence": 0.99,
+    "refs": [
+      "invoices/IMG_wa_03_copy.pdf",
+      "invoices/purchase_03.pdf"
+    ],
+    "blocking": true,
+    "status": "resolved",
+    "answer": "discard",
+    "answered_by": "reviewer",
+    "payload": null
+  },
+  {
+    "id": "payment_without_invoice:U8494610248",
+    "type": "payment_without_invoice",
+    "question": "Rs 13017.00 paid on 2026-11-12 ('UPI DR GANG ENTERPRI') has no invoice. What was it?",
+    "options": [
+      {
+        "key": "expense_no_itc",
+        "label": "Business purchase, no GST credit"
+      },
+      {
+        "key": "drawings",
+        "label": "Personal / owner drawings"
+      },
+      {
+        "key": "ask_invoice",
+        "label": "I will get the invoice"
+      }
+    ],
+    "suggested": "expense_no_itc",
+    "impact": 13017.0,
+    "confidence": 0.0,
+    "refs": [
+      "U8494610248"
+    ],
+    "blocking": true,
+    "status": "resolved",
+    "answer": "expense_no_itc",
+    "answered_by": "reviewer",
+    "payload": null
+  }
+]

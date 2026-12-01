@@ -1,0 +1,11 @@
+# Hayer Electronics: GST for 2026-11
+
+**You owe Rs 133,941.04 in GST this month** (IGST 0.00, CGST 50,597.06, SGST 83,343.98).
+Input tax credit used: IGST 171,687.12, CGST 126,944.81, SGST 126,944.81.
+
+## Decisions made this month
+- Munshi could not read invoices/purchase_08.jpg with enough confidence. Please key in the invoice fields. **Enter the fields**
+- invoices/IMG_wa_03_copy.pdf is byte-for-byte the same file as invoices/purchase_03.pdf. Discard the copy? **Discard the copy**
+- Rs 13017.00 paid on 2026-11-12 ('UPI DR GANG ENTERPRI') has no invoice. What was it? **Business purchase, no GST credit**
+
+The GSTR-1 and GSTR-3B files are ready to upload. Please review them before filing; Munshi prepares returns and a human signs off, it does not file on your behalf.

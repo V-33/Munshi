@@ -1,0 +1,65 @@
+{
+ "verified": true,
+ "checks": [
+  {
+   "check": "gstr1 matches its JSON Schema",
+   "passed": true,
+   "details": []
+  },
+  {
+   "check": "gstr3b matches its JSON Schema",
+   "passed": true,
+   "details": []
+  },
+  {
+   "check": "month matches its JSON Schema",
+   "passed": true,
+   "details": []
+  },
+  {
+   "check": "GSTR-3B recomputed by the reference calculator matches",
+   "passed": true,
+   "details": []
+  },
+  {
+   "check": "GSTR-1 recomputed by the reference calculator matches",
+   "passed": true,
+   "details": []
+  },
+  {
+   "check": "tax payable and credit carried forward match",
+   "passed": true,
+   "details": []
+  },
+  {
+   "check": "all GSTINs valid; credit only on valid GSTINs",
+   "passed": true,
+   "details": []
+  },
+  {
+   "check": "every ledger document traces to an uploaded file (hash checked)",
+   "passed": true,
+   "details": []
+  },
+  {
+   "check": "credit claimed only on documents in GSTR-2B (or approved by a reviewer)",
+   "passed": true,
+   "details": []
+  },
+  {
+   "check": "no document is counted twice",
+   "passed": true,
+   "details": []
+  },
+  {
+   "check": "GSTR-1 and GSTR-3B agree on taxable outward supplies",
+   "passed": true,
+   "details": []
+  },
+  {
+   "check": "every uploaded invoice is in the ledger or was discarded by a reviewer",
+   "passed": true,
+   "details": []
+  }
+ ]
+}

@@ -1,0 +1,471 @@
+{
+  "business": {
+    "name": "Choudhury Tech Solutions",
+    "gstin": "36XIHFH2181S2ZN",
+    "state_code": "36"
+  },
+  "period": "2026-11",
+  "documents": [
+    {
+      "doc_id": "file:invoices/purchase_05.pdf",
+      "kind": "purchase_invoice",
+      "number": "LP/1876",
+      "date": "2026-11-02",
+      "counterparty": {
+        "name": "Lakshmi Pvt Ltd",
+        "gstin": "36ARGCW8637S2Z7",
+        "state_code": "36"
+      },
+      "place_of_supply": "36",
+      "lines": [
+        {
+          "description": "Computer parts and accessori",
+          "hsn": "8473",
+          "qty": 2.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "1790.34"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_05.pdf",
+        "locator": "invoices/purchase_05.pdf",
+        "sha256": "46247ddd90a547893a37a6a3f78b9c4164f487f0d7b6edb48513518fbfc40a3f",
+        "method": "parser"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "file:invoices/sales_05.pdf",
+      "kind": "sales_invoice",
+      "number": "INV/2627/0105",
+      "date": "2026-11-02",
+      "counterparty": {
+        "name": "Om Pvt Ltd",
+        "gstin": "36NSMCL3287C1ZZ",
+        "state_code": "36"
+      },
+      "place_of_supply": "36",
+      "lines": [
+        {
+          "description": "IT design and development se",
+          "hsn": "998314",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "131410.00"
+        },
+        {
+          "description": "Maintenance and repair servi",
+          "hsn": "9987",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "3890.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/sales_05.pdf",
+        "locator": "invoices/sales_05.pdf",
+        "sha256": "109ad3b1a8cd18ad1a14dcc5bc8e643fd227738799c250040f6fdf5fc8cbb26f",
+        "method": "parser"
+      }
+    },
+    {
+      "doc_id": "file:invoices/purchase_01.pdf",
+      "kind": "purchase_invoice",
+      "number": "GS/8908",
+      "date": "2026-11-03",
+      "counterparty": {
+        "name": "Ganesh Suppliers",
+        "gstin": "36KIECG5116D2Z8",
+        "state_code": "36"
+      },
+      "place_of_supply": "36",
+      "lines": [
+        {
+          "description": "Computer parts and accessori",
+          "hsn": "8473",
+          "qty": 1.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "1240.80"
+        },
+        {
+          "description": "Laptops and computers",
+          "hsn": "8471",
+          "qty": 1.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "27803.80"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_01.pdf",
+        "locator": "invoices/purchase_01.pdf",
+        "sha256": "9d632062ca6dde02ceeb34216a1e4d2c36ca310f8419bc46e9d183864a98b9ad",
+        "method": "parser"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "file:invoices/sales_02.pdf",
+      "kind": "sales_invoice",
+      "number": "INV/2627/0102",
+      "date": "2026-11-04",
+      "counterparty": {
+        "name": "Kadakia Suppliers",
+        "gstin": "36TCMCM9784R1ZG",
+        "state_code": "36"
+      },
+      "place_of_supply": "36",
+      "lines": [
+        {
+          "description": "Maintenance and repair servi",
+          "hsn": "9987",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "3000.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/sales_02.pdf",
+        "locator": "invoices/sales_02.pdf",
+        "sha256": "cd655041ffca72e2a536a3a4603d5abc85bdc577a59a6caf0879be752f2fbcf4",
+        "method": "parser"
+      }
+    },
+    {
+      "doc_id": "file:invoices/purchase_08.jpg",
+      "kind": "purchase_invoice",
+      "number": "BC/2981",
+      "date": "2026-11-08",
+      "counterparty": {
+        "name": "Bhatt Caterers",
+        "gstin": "36USGCW6763E3ZE",
+        "state_code": "36"
+      },
+      "place_of_supply": "36",
+      "lines": [
+        {
+          "description": "Staff lunch",
+          "hsn": "996331",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "5",
+          "taxable_value": "1450.00",
+          "itc_blocked": true
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_08.jpg",
+        "locator": "invoices/purchase_08.jpg",
+        "sha256": "925e27a6cf8f2ec6ae9a86a75bcd3a445badbd9fea5dcd647fe88cbeb206cecd",
+        "method": "manual"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "file:invoices/sales_01.pdf",
+      "kind": "sales_invoice",
+      "number": "INV/2627/0101",
+      "date": "2026-11-08",
+      "counterparty": {
+        "name": "Tara Industries",
+        "gstin": "29ADLCZ4303S1Z9",
+        "state_code": "29"
+      },
+      "place_of_supply": "29",
+      "lines": [
+        {
+          "description": "IT design and development se",
+          "hsn": "998314",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "53610.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/sales_01.pdf",
+        "locator": "invoices/sales_01.pdf",
+        "sha256": "eba302241293957340af9b2fb4ae78f1f84d14ce0cfca72b332825d268903135",
+        "method": "parser"
+      }
+    },
+    {
+      "doc_id": "file:invoices/purchase_02.pdf",
+      "kind": "purchase_invoice",
+      "number": "LP/4716",
+      "date": "2026-11-09",
+      "counterparty": {
+        "name": "Lakshmi Pvt Ltd",
+        "gstin": "36ARGCW8637S2Z7",
+        "state_code": "36"
+      },
+      "place_of_supply": "36",
+      "lines": [
+        {
+          "description": "Computer parts and accessori",
+          "hsn": "8473",
+          "qty": 1.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "2681.10"
+        },
+        {
+          "description": "Laptops and computers",
+          "hsn": "8471",
+          "qty": 1.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "55697.40"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_02.pdf",
+        "locator": "invoices/purchase_02.pdf",
+        "sha256": "9476a64579d2c48eb78ba81937667e9a2e1e0c1c0a867ed59bb2eb50192782e9",
+        "method": "parser"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "file:invoices/purchase_07.pdf",
+      "kind": "purchase_invoice",
+      "number": "NF/8545",
+      "date": "2026-11-10",
+      "counterparty": {
+        "name": "NETLINK FIBRE PVT LTD",
+        "gstin": "36ZSTCU5777V1ZX",
+        "state_code": "36"
+      },
+      "place_of_supply": "36",
+      "lines": [
+        {
+          "description": "Broadband Nov 2026",
+          "hsn": "9984",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "1980.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_07.pdf",
+        "locator": "invoices/purchase_07.pdf",
+        "sha256": "dd83610f827b6dfcfb962c2ed6839dcdfff4b4d5703ed772b36884edd67b2612",
+        "method": "parser"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "file:invoices/sales_04.pdf",
+      "kind": "sales_invoice",
+      "number": "INV/2627/0104",
+      "date": "2026-11-13",
+      "counterparty": {
+        "name": "Kadakia Suppliers",
+        "gstin": "36TCMCM9784R1ZG",
+        "state_code": "36"
+      },
+      "place_of_supply": "36",
+      "lines": [
+        {
+          "description": "Maintenance and repair servi",
+          "hsn": "9987",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "5610.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/sales_04.pdf",
+        "locator": "invoices/sales_04.pdf",
+        "sha256": "9c31994909f6373b28843f82ae8fcf0544a3e7f574e5d33e65993dbc90980da0",
+        "method": "parser"
+      }
+    },
+    {
+      "doc_id": "file:invoices/purchase_03.jpg",
+      "kind": "purchase_invoice",
+      "number": "SI/258",
+      "date": "2026-11-18",
+      "counterparty": {
+        "name": "Shree Industries",
+        "gstin": "36RDMCC8495S1ZQ",
+        "state_code": "36"
+      },
+      "place_of_supply": "36",
+      "lines": [
+        {
+          "description": "Computer parts and accessori",
+          "hsn": "8473",
+          "qty": 2.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "1583.96"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_03.jpg",
+        "locator": "invoices/purchase_03.jpg",
+        "sha256": "e214236e1542c208619440e693280c9127005640f00a20b83af92ad754d14773",
+        "method": "manual"
+      },
+      "in_gstr2b": false
+    },
+    {
+      "doc_id": "file:invoices/purchase_06.pdf",
+      "kind": "purchase_invoice",
+      "number": "GD/4944",
+      "date": "2026-11-23",
+      "counterparty": {
+        "name": "Ganga Distributors",
+        "gstin": "36LNCPV5951X2ZD",
+        "state_code": "36"
+      },
+      "place_of_supply": "36",
+      "lines": [
+        {
+          "description": "Shop rent Nov 2026",
+          "hsn": "997212",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "26800.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_06.pdf",
+        "locator": "invoices/purchase_06.pdf",
+        "sha256": "dd626e4435862ce408cb01db3b7d46b2be721f0b92b9d540fefd37008dbab2eb",
+        "method": "parser"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "file:invoices/sales_03.pdf",
+      "kind": "sales_invoice",
+      "number": "INV/2627/0103",
+      "date": "2026-11-25",
+      "counterparty": {
+        "name": "Om Pvt Ltd",
+        "gstin": "36NSMCL3287C1ZZ",
+        "state_code": "36"
+      },
+      "place_of_supply": "36",
+      "lines": [
+        {
+          "description": "IT design and development se",
+          "hsn": "998314",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "85700.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/sales_03.pdf",
+        "locator": "invoices/sales_03.pdf",
+        "sha256": "e0f2c610c39103ace594fa5ae22a3eab0b9c2006abb86e4c9ab0e96089f3033d",
+        "method": "parser"
+      }
+    },
+    {
+      "doc_id": "register:B-0001",
+      "kind": "sales_invoice",
+      "number": "B-0001",
+      "date": "2026-11-25",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "36"
+      },
+      "place_of_supply": "36",
+      "lines": [
+        {
+          "description": "Maintenance and repair servi",
+          "hsn": "9987",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "3540.00"
+        },
+        {
+          "description": "IT design and development se",
+          "hsn": "998314",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "145540.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=2,3",
+        "sha256": "e9fd328d02136efd52850b52654a0df88e126954c6882e4a577e635202ada7e7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "register:B-0002",
+      "kind": "sales_invoice",
+      "number": "B-0002",
+      "date": "2026-11-25",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "36"
+      },
+      "place_of_supply": "36",
+      "lines": [
+        {
+          "description": "Maintenance and repair servi",
+          "hsn": "9987",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "5970.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "locator": "sales_register.csv#rows=4",
+        "sha256": "e9fd328d02136efd52850b52654a0df88e126954c6882e4a577e635202ada7e7",
+        "method": "register"
+      }
+    },
+    {
+      "doc_id": "file:invoices/purchase_04.jpg",
+      "kind": "purchase_invoice",
+      "number": "GS/6845",
+      "date": "2026-11-26",
+      "counterparty": {
+        "name": "Ganesh Suppliers",
+        "gstin": "36KIECG5116D2Z8",
+        "state_code": "36"
+      },
+      "place_of_supply": "36",
+      "lines": [
+        {
+          "description": "Laptops and computers",
+          "hsn": "8471",
+          "qty": 2.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "101968.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_04.jpg",
+        "locator": "invoices/purchase_04.jpg",
+        "sha256": "620361ac1847f7789d9369ee40d98483afb45bcb8d4a38de432c64af999f7562",
+        "method": "manual"
+      },
+      "in_gstr2b": true
+    }
+  ]
+}

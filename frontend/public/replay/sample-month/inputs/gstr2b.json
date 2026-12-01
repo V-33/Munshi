@@ -1,0 +1,291 @@
+{
+  "data": {
+    "gstin": "24OBVFQ3934P3ZV",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "32ZGXCR7212J2ZY",
+          "trdnm": "Bains Wholesale",
+          "inv": [
+            {
+              "inum": "BW/5414",
+              "typ": "R",
+              "dt": "12-11-2026",
+              "val": 363139.46,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 307745.3,
+                  "igst": 55394.16,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36VACCC0958W2Z9",
+          "trdnm": "Ganesh Marketing",
+          "inv": [
+            {
+              "inum": "GM/5324",
+              "typ": "R",
+              "dt": "16-11-2026",
+              "val": 355166.78,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 300988.8,
+                  "igst": 54177.98,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "GM/5756",
+              "typ": "R",
+              "dt": "09-11-2026",
+              "val": 407198.18,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 345083.2,
+                  "igst": 62114.98,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24OGRCD5055A2Z4",
+          "trdnm": "Sathvik Traders",
+          "inv": [
+            {
+              "inum": "ST/4068",
+              "typ": "R",
+              "dt": "02-11-2026",
+              "val": 239820.84,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 203238.0,
+                  "igst": 0.0,
+                  "cgst": 18291.42,
+                  "sgst": 18291.42,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24OJGCD9546Z2ZH",
+          "trdnm": "Chakrabarti Suppliers",
+          "inv": [
+            {
+              "inum": "CS/1991",
+              "typ": "R",
+              "dt": "06-11-2026",
+              "val": 261999.66,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 222033.6,
+                  "igst": 0.0,
+                  "cgst": 19983.03,
+                  "sgst": 19983.03,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "CS/5465",
+              "typ": "R",
+              "dt": "12-11-2026",
+              "val": 436484.36,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 369902.0,
+                  "igst": 0.0,
+                  "cgst": 33291.18,
+                  "sgst": 33291.18,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "CS/6008",
+              "typ": "R",
+              "dt": "24-11-2026",
+              "val": 263074.16,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 222944.2,
+                  "igst": 0.0,
+                  "cgst": 20064.98,
+                  "sgst": 20064.98,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24GFCCO8537Z2ZU",
+          "trdnm": "Mani Agencies",
+          "inv": [
+            {
+              "inum": "MA/5587",
+              "typ": "R",
+              "dt": "15-11-2026",
+              "val": 418003.2,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 354240.0,
+                  "igst": 0.0,
+                  "cgst": 31881.6,
+                  "sgst": 31881.6,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24KRWPW5621H1ZX",
+          "trdnm": "Hans Enterprises",
+          "inv": [
+            {
+              "inum": "HE/3101",
+              "typ": "R",
+              "dt": "17-11-2026",
+              "val": 43636.4,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 36980.0,
+                  "igst": 0.0,
+                  "cgst": 3328.2,
+                  "sgst": 3328.2,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24ALICH2318X2Z9",
+          "trdnm": "Netlink Fibre Pvt Ltd",
+          "inv": [
+            {
+              "inum": "NF/4310",
+              "typ": "R",
+              "dt": "22-11-2026",
+              "val": 1368.8,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1160.0,
+                  "igst": 0.0,
+                  "cgst": 104.4,
+                  "sgst": 104.4,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24QYPCB7162H1ZO",
+          "trdnm": "Chandran Caterers",
+          "inv": [
+            {
+              "inum": "CC/3237",
+              "typ": "R",
+              "dt": "12-11-2026",
+              "val": 1249.5,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1190.0,
+                  "igst": 0.0,
+                  "cgst": 29.75,
+                  "sgst": 29.75,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": []
+    }
+  }
+}

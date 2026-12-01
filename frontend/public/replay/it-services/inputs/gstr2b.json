@@ -1,0 +1,189 @@
+{
+  "data": {
+    "gstin": "36XIHFH2181S2ZN",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "36KIECG5116D2Z8",
+          "trdnm": "Ganesh Suppliers",
+          "inv": [
+            {
+              "inum": "GS/8908",
+              "typ": "R",
+              "dt": "03-11-2026",
+              "val": 34272.62,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 29044.6,
+                  "igst": 0.0,
+                  "cgst": 2614.01,
+                  "sgst": 2614.01,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "GS/6845",
+              "typ": "R",
+              "dt": "26-11-2026",
+              "val": 120322.24,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 101968.0,
+                  "igst": 0.0,
+                  "cgst": 9177.12,
+                  "sgst": 9177.12,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36ARGCW8637S2Z7",
+          "trdnm": "Lakshmi Pvt Ltd",
+          "inv": [
+            {
+              "inum": "LP/4716",
+              "typ": "R",
+              "dt": "09-11-2026",
+              "val": 68886.64,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 58378.5,
+                  "igst": 0.0,
+                  "cgst": 5254.07,
+                  "sgst": 5254.07,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "LP/1876",
+              "typ": "R",
+              "dt": "02-11-2026",
+              "val": 2112.6,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1790.34,
+                  "igst": 0.0,
+                  "cgst": 161.13,
+                  "sgst": 161.13,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36LNCPV5951X2ZD",
+          "trdnm": "Ganga Distributors",
+          "inv": [
+            {
+              "inum": "GD/4944",
+              "typ": "R",
+              "dt": "23-11-2026",
+              "val": 31624.0,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 26800.0,
+                  "igst": 0.0,
+                  "cgst": 2412.0,
+                  "sgst": 2412.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36ZSTCU5777V1ZX",
+          "trdnm": "Netlink Fibre Pvt Ltd",
+          "inv": [
+            {
+              "inum": "NF/8545",
+              "typ": "R",
+              "dt": "10-11-2026",
+              "val": 2336.4,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1980.0,
+                  "igst": 0.0,
+                  "cgst": 178.2,
+                  "sgst": 178.2,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36USGCW6763E3ZE",
+          "trdnm": "Bhatt Caterers",
+          "inv": [
+            {
+              "inum": "BC/2981",
+              "typ": "R",
+              "dt": "08-11-2026",
+              "val": 1522.5,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1450.0,
+                  "igst": 0.0,
+                  "cgst": 36.25,
+                  "sgst": 36.25,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": []
+    }
+  }
+}
