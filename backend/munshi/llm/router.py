@@ -73,7 +73,7 @@ class Router:
                 first = first or name
                 continue
             ms = int((time.time() - t0) * 1000)
-            model = prov.model + (" (via local OCR)" if via_ocr else "")
+            model = getattr(prov, "last_model", prov.model) + (" (via local OCR)" if via_ocr else "")
             self._record(req, name, model, True, ms, False, first, None)
             self.recordings.put(req, name, model, data)
             return LLMResult(data, name, model, ms, fallback_from=first)

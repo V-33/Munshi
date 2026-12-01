@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "INV/2627/0102",
+    "date": "2026-11-16",
+    "seller_name": "Nadig Tech Solutions",
+    "seller_gstin": "24PHAFU9588W2Z0",
+    "buyer_name": "Nagar Agencies",
+    "buyer_gstin": "24OCYCU2573A1ZO",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "IT design and development se",
+        "hsn": "998314",
+        "qty": 1,
+        "uqc": "OTH",
+        "unit_price": 124350.0,
+        "taxable_value": 124350.0,
+        "rate_printed": "18",
+        "tax_printed": 22383.0
+      }
+    ],
+    "totals": {
+      "taxable": 124350.0,
+      "igst": null,
+      "cgst": 11191.5,
+      "sgst": 11191.5,
+      "total": 146733.0
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

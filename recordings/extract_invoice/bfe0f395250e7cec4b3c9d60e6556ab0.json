@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "GM/9388",
+    "date": "2026-11-13",
+    "seller_name": "Ganesh Marketing",
+    "seller_gstin": "33BQNCI0576H2ZI",
+    "buyer_name": "Nadig Tech Solutions",
+    "buyer_gstin": "24PHAFU9588W2Z0",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Computer parts and accessori",
+        "hsn": "8473",
+        "qty": 2,
+        "uqc": "NOS",
+        "unit_price": 1360.8,
+        "taxable_value": 2721.6,
+        "rate_printed": "18",
+        "tax_printed": 489.89
+      },
+      {
+        "description": "Laptops and computers",
+        "hsn": "8471",
+        "qty": 1,
+        "uqc": "NOS",
+        "unit_price": 30223.2,
+        "taxable_value": 30223.2,
+        "rate_printed": "18",
+        "tax_printed": 5440.18
+      }
+    ],
+    "totals": {
+      "taxable": 32944.8,
+      "igst": 5930.07,
+      "cgst": null,
+      "sgst": null,
+      "total": 38874.87
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

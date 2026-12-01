@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "data": {
+    "title": "invoice",
+    "number": "HF/7766",
+    "date": "2026-11-18",
+    "seller_name": "Highway Fuels",
+    "seller_gstin": "24IYGCO2792X1ZT",
+    "buyer_name": "Nadig Tech Solutions",
+    "buyer_gstin": "24PHAFU9588W2Z0",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Diesel",
+        "hsn": "2710",
+        "qty": 14,
+        "uqc": "LTR",
+        "unit_price": 94.73,
+        "taxable_value": 1326.22,
+        "rate_printed": "Non-GST",
+        "tax_printed": 0.0
+      }
+    ],
+    "totals": {
+      "taxable": 1326.22,
+      "igst": null,
+      "cgst": null,
+      "sgst": null,
+      "total": 1326.22
+    },
+    "notes": null,
+    "confidence": 0.95
+  }
+}

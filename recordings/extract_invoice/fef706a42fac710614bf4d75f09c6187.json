@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "INV/2627/0105",
+    "date": "2026-11-03",
+    "seller_name": "Nadig Tech Solutions",
+    "seller_gstin": "24PHAFU9588W2Z0",
+    "buyer_name": "Kiaan Traders",
+    "buyer_gstin": "24KEQCE7553W2ZW",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "IT design and development se",
+        "hsn": "998314",
+        "qty": 1,
+        "uqc": "OTH",
+        "unit_price": null,
+        "taxable_value": 89910.0,
+        "rate_printed": "18",
+        "tax_printed": 16183.8
+      }
+    ],
+    "totals": {
+      "taxable": 89910.0,
+      "igst": null,
+      "cgst": 8091.9,
+      "sgst": 8091.9,
+      "total": 106093.8
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

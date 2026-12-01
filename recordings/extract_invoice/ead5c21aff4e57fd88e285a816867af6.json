@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "INV/2627/0103",
+    "date": "2026-11-10",
+    "seller_name": "Nadig Tech Solutions",
+    "seller_gstin": "24PHAFU9588W2Z0",
+    "buyer_name": "Kiaan Traders",
+    "buyer_gstin": "24KEQCE7553W2ZW",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Maintenance and repair servi",
+        "hsn": "9987",
+        "qty": 1,
+        "uqc": "OTH",
+        "unit_price": null,
+        "taxable_value": 1740.0,
+        "rate_printed": "18",
+        "tax_printed": 313.2
+      }
+    ],
+    "totals": {
+      "taxable": 1740.0,
+      "igst": null,
+      "cgst": 156.6,
+      "sgst": 156.6,
+      "total": 2053.2
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "task": "owner_note",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "note": "**Nadig Tech Solutions \u2013 GST for November\u202f2026**\n\nYou need to pay **Rs\u202f40,053.81** in GST this month\n- IGST:\u202f0.00\n- CGST:\u202f16,142.70\n- SGST:\u202f23,911.11\n\nYou have already used the following input tax credits:\n- IGST:\u202fRs\u202f27,203.01\n- CGST:\u202fRs\u202f3,000.60\n- SGST:\u202fRs\u202f3,000.60\n\nA further **Rs\u202f19,938.50** of credit is still waiting for your suppliers to file their returns, so it can\u2019t be claimed yet.\n\n### Decisions made this month\n- No sales register was uploaded. **Continue without it**.\n- The GSTIN **24LYCCY7019R2Z0** on the invoice *purchase_02.pdf* (Wali Wholesale) is not valid (the check digit should be\u202f1). Because of that, we **Book it without claiming GST credit**.\n\nThe GSTR\u20111 and GSTR\u20113B files are ready for you to review and upload. Munshi prepares the returns, and a person signs them off \u2013 we don\u2019t file them on your behalf.\n\nPlease let us know if anything looks off or if you\u2019d like any changes before filing."
+  }
+}

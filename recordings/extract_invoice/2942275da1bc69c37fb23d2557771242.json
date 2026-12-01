@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "DC/541",
+    "date": "2026-11-03",
+    "seller_name": "Dass Caterers",
+    "seller_gstin": "24IOOCS0468G3Z5",
+    "buyer_name": "Nadig Tech Solutions",
+    "buyer_gstin": "24PHAFU9588W2Z0",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Staff lunch",
+        "hsn": "996331",
+        "qty": 1,
+        "uqc": "OTH",
+        "unit_price": 1580.0,
+        "taxable_value": 1580.0,
+        "rate_printed": "5",
+        "tax_printed": 79.0
+      }
+    ],
+    "totals": {
+      "taxable": 1580.0,
+      "igst": null,
+      "cgst": 39.5,
+      "sgst": 39.5,
+      "total": 1659.0
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

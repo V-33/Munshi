@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "credit_note",
+    "number": "CN-90",
+    "date": "2026-11-28",
+    "seller_name": "Ganesh Marketing",
+    "seller_gstin": "33BQNCI0576H2ZI",
+    "buyer_name": "Nadig Tech Solutions",
+    "buyer_gstin": "24PHAFU9588W2Z0",
+    "place_of_supply": "24",
+    "original_number": "GM/5134",
+    "lines": [
+      {
+        "description": "Computer parts and accessori",
+        "hsn": "8473",
+        "qty": 1,
+        "uqc": "NOS",
+        "unit_price": 587.83,
+        "taxable_value": 587.83,
+        "rate_printed": "18",
+        "tax_printed": 105.81
+      }
+    ],
+    "totals": {
+      "taxable": 587.83,
+      "igst": 105.81,
+      "cgst": null,
+      "sgst": null,
+      "total": 693.64
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

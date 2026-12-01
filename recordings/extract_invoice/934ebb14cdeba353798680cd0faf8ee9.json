@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "WW/2813",
+    "date": "2026-11-09",
+    "seller_name": "Wali Wholesale",
+    "seller_gstin": "24LYCCY7019R2Z0",
+    "buyer_name": "Nadig Tech Solutions",
+    "buyer_gstin": "24PHAFU9588W2Z0",
+    "place_of_supply": "24",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Computer parts and accessori",
+        "hsn": "8473",
+        "qty": 1,
+        "uqc": "NOS",
+        "unit_price": 877.4,
+        "taxable_value": 877.4,
+        "rate_printed": "18",
+        "tax_printed": 157.94
+      },
+      {
+        "description": "Laptops and computers",
+        "hsn": "8471",
+        "qty": 2,
+        "uqc": "NOS",
+        "unit_price": 54946.0,
+        "taxable_value": 109892.0,
+        "rate_printed": "18",
+        "tax_printed": 19780.56
+      }
+    ],
+    "totals": {
+      "taxable": 110769.4,
+      "igst": null,
+      "cgst": 9969.25,
+      "sgst": 9969.25,
+      "total": 130707.9
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

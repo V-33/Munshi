@@ -3,6 +3,8 @@ import base64
 import json
 import os
 
+import time
+
 import httpx
 
 from .base import LLMRequest, NotAvailable, ProviderError, RateLimited
@@ -15,12 +17,27 @@ class GeminiProvider:
     def __init__(self):
         self.key = os.getenv("GEMINI_API_KEY", "")
         self.model = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
+        # a second free model to try when the first is overloaded or out of quota
+        self.fallback_model = os.getenv("GEMINI_FALLBACK_MODEL", "gemini-3.5-flash")
+        self.last_model = self.model
         self.base = os.getenv("GEMINI_BASE_URL", "https://generativelanguage.googleapis.com/v1beta")
 
     def available(self) -> bool:
         return bool(self.key)
 
     def complete_json(self, req: LLMRequest) -> dict:
+        err = None
+        for model in dict.fromkeys([self.model, self.fallback_model]):
+            try:
+                self.last_model = model
+                return self._call(req, model)
+            except (RateLimited, ProviderError) as e:
+                if "network error" in str(e) or "invalid JSON" in str(e) or "unexpected body" in str(e):
+                    raise
+                err = e
+        raise err
+
+    def _call(self, req: LLMRequest, model: str) -> dict:
         if not self.available():
             raise NotAvailable("GEMINI_API_KEY not set")
         parts = [{"text": req.user}]
@@ -31,11 +48,15 @@ class GeminiProvider:
             "contents": [{"role": "user", "parts": parts}],
             "generationConfig": {"temperature": req.temperature, "responseMimeType": "application/json"},
         }
-        url = f"{self.base}/models/{self.model}:generateContent"
-        try:
-            r = httpx.post(url, json=body, headers={"x-goog-api-key": self.key}, timeout=90)
-        except httpx.HTTPError as e:
-            raise ProviderError(f"gemini network error: {e}") from e
+        url = f"{self.base}/models/{model}:generateContent"
+        for attempt in range(4):  # transient 5xx ("high demand"): back off and retry
+            try:
+                r = httpx.post(url, json=body, headers={"x-goog-api-key": self.key}, timeout=90)
+            except httpx.HTTPError as e:
+                raise ProviderError(f"gemini network error: {e}") from e
+            if r.status_code < 500 or attempt == 3:
+                break
+            time.sleep(2 * 2 ** attempt)
         if r.status_code == 429:
             raise RateLimited(r.text[:200])
         if r.status_code >= 400:

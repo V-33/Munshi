@@ -2,6 +2,8 @@
 import json
 import os
 
+import time
+
 import httpx
 
 from .base import LLMRequest, NotAvailable, ProviderError, RateLimited
@@ -30,10 +32,14 @@ class GroqProvider:
             "response_format": {"type": "json_object"},
             "messages": [{"role": "system", "content": req.system}, {"role": "user", "content": req.user}],
         }
-        try:
-            r = httpx.post(self.url, json=body, headers={"Authorization": f"Bearer {self.key}"}, timeout=60)
-        except httpx.HTTPError as e:
-            raise ProviderError(f"groq network error: {e}") from e
+        for attempt in range(4):  # transient 5xx ("high demand"): back off and retry
+            try:
+                r = httpx.post(self.url, json=body, headers={"Authorization": f"Bearer {self.key}"}, timeout=60)
+            except httpx.HTTPError as e:
+                raise ProviderError(f"groq network error: {e}") from e
+            if r.status_code < 500 or attempt == 3:
+                break
+            time.sleep(2 * 2 ** attempt)
         if r.status_code == 429:
             raise RateLimited(r.text[:200])
         if r.status_code >= 400:

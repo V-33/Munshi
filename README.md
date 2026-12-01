@@ -142,7 +142,7 @@ frontend/            Next.js + Tailwind web app
 
 | Kind | What | Used for |
 |---|---|---|
-| Model | Gemini 3.8 Flash (Google Gemini API, free tier) | Reading photographed and scanned invoices; fallback for text steps |
+| Model | Gemini 3.8 Flash, falling back to Gemini 3.5 Flash when busy (Google Gemini API, free tier) | Reading photographed and scanned invoices; fallback for text steps |
 | Model | gpt-oss-120b on Groq (free plan) | All text steps: invoice fields from PDF text, bank-line categories, owner note |
 | Local OCR | Tesseract (optional, via pytesseract) | Fallback for images when the vision model is rate limited |
 | Python | FastAPI, Uvicorn, Pydantic, httpx, pdfplumber, PyMuPDF, ReportLab, Pillow, jsonschema, RapidFuzz, Faker, openpyxl, pytest, Hypothesis | API, validation, documents, matching, synthetic data, tests |
