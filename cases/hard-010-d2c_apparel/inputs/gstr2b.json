@@ -1,0 +1,279 @@
+{
+  "data": {
+    "gstin": "27RNWFS8196S1ZA",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "08TOKCU1960V2ZX",
+          "trdnm": "Kadakia Enterprises",
+          "inv": [
+            {
+              "inum": "KE/1296",
+              "typ": "R",
+              "dt": "12-11-2026",
+              "val": 20730.0,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 19742.85,
+                  "igst": 987.15,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "KE/4582",
+              "typ": "R",
+              "dt": "02-11-2026",
+              "val": 13648.52,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 12998.59,
+                  "igst": 649.93,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27IAXCT9864I3ZV",
+          "trdnm": "Shankar Suppliers",
+          "inv": [
+            {
+              "inum": "SS/3720",
+              "typ": "R",
+              "dt": "07-11-2026",
+              "val": 12139.03,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 11560.99,
+                  "igst": 0.0,
+                  "cgst": 289.02,
+                  "sgst": 289.02,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "SS/3957",
+              "typ": "R",
+              "dt": "04-11-2026",
+              "val": 19843.21,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 18898.29,
+                  "igst": 0.0,
+                  "cgst": 472.46,
+                  "sgst": 472.46,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "SS/2871",
+              "typ": "R",
+              "dt": "05-11-2026",
+              "val": 24408.91,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 23246.59,
+                  "igst": 0.0,
+                  "cgst": 581.16,
+                  "sgst": 581.16,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "SS/305",
+              "typ": "R",
+              "dt": "24-11-2026",
+              "val": 3468.38,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2939.3,
+                  "igst": 0.0,
+                  "cgst": 264.54,
+                  "sgst": 264.54,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27LSYCG7307T1Z1",
+          "trdnm": "Meghana Pvt Ltd",
+          "inv": [
+            {
+              "inum": "MP/7013",
+              "typ": "R",
+              "dt": "01-11-2026",
+              "val": 21352.19,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 20335.41,
+                  "igst": 0.0,
+                  "cgst": 508.39,
+                  "sgst": 508.39,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "MP/9633",
+              "typ": "R",
+              "dt": "08-11-2026",
+              "val": 21352.19,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 20335.41,
+                  "igst": 0.0,
+                  "cgst": 508.39,
+                  "sgst": 508.39,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27ABOPL2418V3ZP",
+          "trdnm": "Sandhu & Sons",
+          "inv": [
+            {
+              "inum": "S&/371",
+              "typ": "R",
+              "dt": "19-11-2026",
+              "val": 31069.4,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 26330.0,
+                  "igst": 0.0,
+                  "cgst": 2369.7,
+                  "sgst": 2369.7,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27WMECS6272K1ZM",
+          "trdnm": "Netlink Fibre Pvt Ltd",
+          "inv": [
+            {
+              "inum": "NF/4133",
+              "typ": "R",
+              "dt": "09-11-2026",
+              "val": 2336.4,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1980.0,
+                  "igst": 0.0,
+                  "cgst": 178.2,
+                  "sgst": 178.2,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27LCHCG6683S2Z3",
+          "trdnm": "Saini Caterers",
+          "inv": [
+            {
+              "inum": "SC/6229",
+              "typ": "R",
+              "dt": "07-11-2026",
+              "val": 939.21,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 894.49,
+                  "igst": 0.0,
+                  "cgst": 22.36,
+                  "sgst": 22.36,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": []
+    }
+  }
+}

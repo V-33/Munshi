@@ -1,0 +1,22 @@
+[
+  {
+    "type": "tax_mismatch",
+    "ref": "invoices/purchase_02.pdf"
+  },
+  {
+    "type": "payment_name_mismatch",
+    "ref": "N2511069114"
+  },
+  {
+    "type": "invalid_gstin",
+    "ref": "invoices/purchase_06.pdf"
+  },
+  {
+    "type": "wrong_period",
+    "ref": "invoices/purchase_15.pdf"
+  },
+  {
+    "type": "payment_without_invoice",
+    "ref": "U0860226651"
+  }
+]

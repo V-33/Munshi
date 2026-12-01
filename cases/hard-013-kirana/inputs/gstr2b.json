@@ -1,0 +1,419 @@
+{
+  "data": {
+    "gstin": "27ITMPW1315U3ZF",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "27NGOCL9142V3ZI",
+          "trdnm": "Jyoti Agencies",
+          "inv": [
+            {
+              "inum": "JA/3900",
+              "typ": "R",
+              "dt": "15-11-2026",
+              "val": 1893.85,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": []
+            },
+            {
+              "inum": "JA/5749",
+              "typ": "R",
+              "dt": "17-11-2026",
+              "val": 1893.85,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": []
+            }
+          ]
+        },
+        {
+          "ctin": "19QLUCG0058W3Z9",
+          "trdnm": "Balaji Marketing",
+          "inv": [
+            {
+              "inum": "BM/3997",
+              "typ": "R",
+              "dt": "03-11-2026",
+              "val": 3601.55,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 2319.48,
+                  "igst": 115.97,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "BM/2592",
+              "typ": "R",
+              "dt": "22-11-2026",
+              "val": 2621.15,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 2496.33,
+                  "igst": 124.82,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33KQGCM9399B3Z0",
+          "trdnm": "Balaji Traders",
+          "inv": [
+            {
+              "inum": "BT/4778",
+              "typ": "R",
+              "dt": "14-11-2026",
+              "val": 4291.57,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 4087.21,
+                  "igst": 204.36,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "BT/815",
+              "typ": "R",
+              "dt": "24-11-2026",
+              "val": 2252.16,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": []
+            },
+            {
+              "inum": "BT/2415",
+              "typ": "R",
+              "dt": "21-11-2026",
+              "val": 3013.25,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 2869.76,
+                  "igst": 143.49,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27EWKCY8435R3ZR",
+          "trdnm": "Borra Industries",
+          "inv": [
+            {
+              "inum": "BI/314",
+              "typ": "R",
+              "dt": "07-11-2026",
+              "val": 3107.66,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 2959.68,
+                  "igst": 0.0,
+                  "cgst": 73.99,
+                  "sgst": 73.99,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "BI/3052",
+              "typ": "R",
+              "dt": "11-11-2026",
+              "val": 2887.8,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 2750.28,
+                  "igst": 0.0,
+                  "cgst": 68.76,
+                  "sgst": 68.76,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "BI/7128",
+              "typ": "R",
+              "dt": "13-11-2026",
+              "val": 2976.23,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 40.0,
+                  "txval": 830.2,
+                  "igst": 0.0,
+                  "cgst": 166.04,
+                  "sgst": 166.04,
+                  "cess": 0.0
+                },
+                {
+                  "num": 2,
+                  "rt": 5.0,
+                  "txval": 1727.57,
+                  "igst": 0.0,
+                  "cgst": 43.19,
+                  "sgst": 43.19,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "BI/8318",
+              "typ": "R",
+              "dt": "26-11-2026",
+              "val": 5023.62,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 4784.4,
+                  "igst": 0.0,
+                  "cgst": 119.61,
+                  "sgst": 119.61,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27YMACM0449D2ZH",
+          "trdnm": "Kala Suppliers",
+          "inv": [
+            {
+              "inum": "KS/1663",
+              "typ": "R",
+              "dt": "18-11-2026",
+              "val": 1704.99,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": []
+            },
+            {
+              "inum": "KS/3929",
+              "typ": "R",
+              "dt": "05-11-2026",
+              "val": 4422.88,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1450.5,
+                  "igst": 0.0,
+                  "cgst": 36.26,
+                  "sgst": 36.26,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27YKSPO8517R3Z7",
+          "trdnm": "Annapurna Agencies",
+          "inv": [
+            {
+              "inum": "AA/4780",
+              "typ": "R",
+              "dt": "18-11-2026",
+              "val": 25193.0,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 21350.0,
+                  "igst": 0.0,
+                  "cgst": 1921.5,
+                  "sgst": 1921.5,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27WQBCD2085V3ZD",
+          "trdnm": "Netlink Fibre Pvt Ltd",
+          "inv": [
+            {
+              "inum": "NF/8984",
+              "typ": "R",
+              "dt": "24-11-2026",
+              "val": 1427.8,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1210.0,
+                  "igst": 0.0,
+                  "cgst": 108.9,
+                  "sgst": 108.9,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27EEVCS5428R2ZT",
+          "trdnm": "Abdul Distributors",
+          "inv": [
+            {
+              "inum": "AD/7281",
+              "typ": "R",
+              "dt": "21-11-2026",
+              "val": 5056.35,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 4285.05,
+                  "igst": 0.0,
+                  "cgst": 385.65,
+                  "sgst": 385.65,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27NIJCJ8634H2ZB",
+          "trdnm": "Mani Caterers",
+          "inv": [
+            {
+              "inum": "MC/4199",
+              "typ": "R",
+              "dt": "06-11-2026",
+              "val": 756.61,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 720.59,
+                  "igst": 0.0,
+                  "cgst": 18.01,
+                  "sgst": 18.01,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": [
+        {
+          "ctin": "27EWKCY8435R3ZR",
+          "trdnm": "Borra Industries",
+          "nt": [
+            {
+              "ntnum": "CN-26",
+              "typ": "C",
+              "dt": "28-11-2026",
+              "val": 837.28,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 797.4,
+                  "igst": 0.0,
+                  "cgst": 19.94,
+                  "sgst": 19.94,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

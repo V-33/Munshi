@@ -1,0 +1,291 @@
+{
+  "data": {
+    "gstin": "27BSKFW9284V1ZJ",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "27DUICH2482Z3Z4",
+          "trdnm": "Ganga Industries",
+          "inv": [
+            {
+              "inum": "GI/6653",
+              "typ": "R",
+              "dt": "16-11-2026",
+              "val": 19232.6,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 18316.76,
+                  "igst": 0.0,
+                  "cgst": 457.92,
+                  "sgst": 457.92,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "GI/6943",
+              "typ": "R",
+              "dt": "20-11-2026",
+              "val": 16026.89,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 15263.69,
+                  "igst": 0.0,
+                  "cgst": 381.6,
+                  "sgst": 381.6,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "GI/341",
+              "typ": "R",
+              "dt": "09-11-2026",
+              "val": 2861.79,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2425.25,
+                  "igst": 0.0,
+                  "cgst": 218.27,
+                  "sgst": 218.27,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27BEWCS8866G1Z3",
+          "trdnm": "Kannan Wholesale",
+          "inv": [
+            {
+              "inum": "KW/9626",
+              "typ": "R",
+              "dt": "19-11-2026",
+              "val": 8097.05,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 7711.47,
+                  "igst": 0.0,
+                  "cgst": 192.79,
+                  "sgst": 192.79,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "KW/4002",
+              "typ": "R",
+              "dt": "21-11-2026",
+              "val": 13219.42,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 12589.92,
+                  "igst": 0.0,
+                  "cgst": 314.75,
+                  "sgst": 314.75,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27GWCCC5678Q1ZG",
+          "trdnm": "Balaji Traders",
+          "inv": [
+            {
+              "inum": "BT/4766",
+              "typ": "R",
+              "dt": "19-11-2026",
+              "val": 15624.27,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 14880.25,
+                  "igst": 0.0,
+                  "cgst": 372.01,
+                  "sgst": 372.01,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29ZJVCR2496P3ZR",
+          "trdnm": "Yauvani & Sons",
+          "inv": [
+            {
+              "inum": "Y&/4608",
+              "typ": "R",
+              "dt": "05-11-2026",
+              "val": 12120.65,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 11543.48,
+                  "igst": 577.17,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27EJAPJ9765X3ZS",
+          "trdnm": "Annapurna Industries",
+          "inv": [
+            {
+              "inum": "AI/4704",
+              "typ": "R",
+              "dt": "26-11-2026",
+              "val": 33264.2,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 28190.0,
+                  "igst": 0.0,
+                  "cgst": 2537.1,
+                  "sgst": 2537.1,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27APECH7772M1Z2",
+          "trdnm": "Skyline Broadband Pvt Ltd",
+          "inv": [
+            {
+              "inum": "SB/721",
+              "typ": "R",
+              "dt": "22-11-2026",
+              "val": 1510.4,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1280.0,
+                  "igst": 0.0,
+                  "cgst": 115.2,
+                  "sgst": 115.2,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27VBPCH2976W1ZJ",
+          "trdnm": "Sant Caterers",
+          "inv": [
+            {
+              "inum": "SC/4877",
+              "typ": "R",
+              "dt": "15-11-2026",
+              "val": 1690.5,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1610.0,
+                  "igst": 0.0,
+                  "cgst": 40.25,
+                  "sgst": 40.25,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": [
+        {
+          "ctin": "27DUICH2482Z3Z4",
+          "trdnm": "Ganga Industries",
+          "nt": [
+            {
+              "ntnum": "CN-38",
+              "typ": "C",
+              "dt": "28-11-2026",
+              "val": 1822.64,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1735.84,
+                  "igst": 0.0,
+                  "cgst": 43.4,
+                  "sgst": 43.4,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

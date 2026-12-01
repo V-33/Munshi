@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "data": {
+    "title": "invoice",
+    "number": "LI/4465",
+    "date": "2026-11-20",
+    "seller_name": "Lakshmi Industries",
+    "seller_gstin": "36KFGCO1167D2Z2",
+    "buyer_name": "ThreadLane Apparel",
+    "buyer_gstin": "36WNGFT8303E2ZW",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Men's trousers",
+        "hsn": "6203",
+        "qty": 3,
+        "uqc": "PCS",
+        "unit_price": 1049.2,
+        "taxable_value": 3147.6,
+        "rate_printed": "5",
+        "tax_printed": 157.38
+      },
+      {
+        "description": "Hair oil and shampoo",
+        "hsn": "3305",
+        "qty": 82,
+        "uqc": "BTL",
+        "unit_price": 47.08,
+        "taxable_value": 3860.56,
+        "rate_printed": "5",
+        "tax_printed": 193.02
+      },
+      {
+        "description": "T-shirts",
+        "hsn": "6109",
+        "qty": 15,
+        "uqc": "PCS",
+        "unit_price": 259.16,
+        "taxable_value": 3887.4,
+        "rate_printed": "5",
+        "tax_printed": 194.38
+      }
+    ],
+    "totals": {
+      "taxable": 10895.56,
+      "igst": null,
+      "cgst": 272.39,
+      "sgst": 272.39,
+      "total": 11440.34
+    },
+    "notes": null,
+    "confidence": 0.98
+  }
+}

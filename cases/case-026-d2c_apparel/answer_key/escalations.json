@@ -1,0 +1,14 @@
+[
+  {
+    "type": "suspicious_instruction",
+    "ref": "invoices/purchase_04.pdf"
+  },
+  {
+    "type": "invalid_gstin",
+    "ref": "invoices/purchase_07.pdf"
+  },
+  {
+    "type": "payment_without_invoice",
+    "ref": "U3170276128"
+  }
+]

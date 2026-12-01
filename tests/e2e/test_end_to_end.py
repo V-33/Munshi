@@ -16,8 +16,9 @@ from verifier.verify import verify
 def runs(tmp_path_factory):
     root = tmp_path_factory.mktemp("e2e")
     out = []
-    for i, arch in enumerate(["kirana", "d2c_apparel", "electronics", "it_services"]):
-        cd = write_case(root / "cases", f"t{i}-{arch}", 1000 + i, arch)
+    plan = [(arch, False) for arch in ["kirana", "d2c_apparel", "electronics", "it_services"]] + [("kirana", True), ("electronics", True)]
+    for i, (arch, hard) in enumerate(plan):
+        cd = write_case(root / "cases", f"t{i}-{arch}{'-hard' if hard else ''}", 1000 + i, arch, hard=hard)
         case = Case(cd / "inputs", root / "runs" / cd.name)
         status = case.run(Oracle(cd / "answer_key"))
         out.append((cd, case, status))

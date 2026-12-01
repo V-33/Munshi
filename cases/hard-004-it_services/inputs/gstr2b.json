@@ -1,0 +1,189 @@
+{
+  "data": {
+    "gstin": "24VATFX0100T2Z2",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "24LGSCP5529U3ZL",
+          "trdnm": "De Pvt Ltd",
+          "inv": [
+            {
+              "inum": "DP/531",
+              "typ": "R",
+              "dt": "03-11-2026",
+              "val": 98473.48,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 83452.1,
+                  "igst": 0.0,
+                  "cgst": 7510.69,
+                  "sgst": 7510.69,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "DP/4166",
+              "typ": "R",
+              "dt": "04-11-2026",
+              "val": 5496.44,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 4658.0,
+                  "igst": 0.0,
+                  "cgst": 419.22,
+                  "sgst": 419.22,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24MXZCL0733P2Z5",
+          "trdnm": "Balaji Wholesale",
+          "inv": [
+            {
+              "inum": "BW/7931",
+              "typ": "R",
+              "dt": "09-11-2026",
+              "val": 136340.27,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 115542.59,
+                  "igst": 0.0,
+                  "cgst": 10398.84,
+                  "sgst": 10398.84,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "BW/1018",
+              "typ": "R",
+              "dt": "16-11-2026",
+              "val": 136340.27,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 115542.59,
+                  "igst": 0.0,
+                  "cgst": 10398.84,
+                  "sgst": 10398.84,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24SRHPY5583M1ZE",
+          "trdnm": "Zacharia Traders",
+          "inv": [
+            {
+              "inum": "ZT/8726",
+              "typ": "R",
+              "dt": "02-11-2026",
+              "val": 37594.8,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 31860.0,
+                  "igst": 0.0,
+                  "cgst": 2867.4,
+                  "sgst": 2867.4,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24FSPCU9779H1Z9",
+          "trdnm": "Skyline Broadband Pvt Ltd",
+          "inv": [
+            {
+              "inum": "SB/4547",
+              "typ": "R",
+              "dt": "15-11-2026",
+              "val": 1675.6,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1420.0,
+                  "igst": 0.0,
+                  "cgst": 127.8,
+                  "sgst": 127.8,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": [
+        {
+          "ctin": "24MXZCL0733P2Z5",
+          "trdnm": "Balaji Wholesale",
+          "nt": [
+            {
+              "ntnum": "CN-93",
+              "typ": "C",
+              "dt": "28-11-2026",
+              "val": 67837.72,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 57489.6,
+                  "igst": 0.0,
+                  "cgst": 5174.06,
+                  "sgst": 5174.06,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

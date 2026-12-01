@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "data": {
+    "title": "invoice",
+    "number": "WW/3318",
+    "date": "2026-11-01",
+    "seller_name": "Wali Wholesale",
+    "seller_gstin": "33MARCQ9907I3ZF",
+    "buyer_name": "Parmar General Store",
+    "buyer_gstin": "33NGBPF1737Z1ZI",
+    "place_of_supply": "33",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Dried pulses",
+        "hsn": "0713",
+        "qty": 15,
+        "uqc": "KGS",
+        "unit_price": 109.02,
+        "taxable_value": 1635.3,
+        "rate_printed": "0",
+        "tax_printed": 0.0
+      },
+      {
+        "description": "Biscuits",
+        "hsn": "1905",
+        "qty": 71,
+        "uqc": "PAC",
+        "unit_price": 23.48,
+        "taxable_value": 1667.08,
+        "rate_printed": "5",
+        "tax_printed": 83.36
+      }
+    ],
+    "totals": {
+      "taxable": 3302.38,
+      "igst": null,
+      "cgst": 41.68,
+      "sgst": 41.68,
+      "total": 3385.74
+    },
+    "notes": null,
+    "confidence": 0.95
+  }
+}

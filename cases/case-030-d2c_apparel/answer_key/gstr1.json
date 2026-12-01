@@ -1,0 +1,247 @@
+{
+  "gstin": "24NEPFV5718J3Z1",
+  "fp": "112026",
+  "b2b": [
+    {
+      "ctin": "24QIBCO4477H2ZG",
+      "inv": [
+        {
+          "inum": "INV/2627/0102",
+          "idt": "08-11-2026",
+          "val": 2498.88,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 5.0,
+                "txval": 2379.88,
+                "iamt": 0.0,
+                "camt": 59.5,
+                "samt": 59.5,
+                "csamt": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "INV/2627/0103",
+          "idt": "02-11-2026",
+          "val": 21294.0,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 5.0,
+                "txval": 20280.0,
+                "iamt": 0.0,
+                "camt": 507.0,
+                "samt": 507.0,
+                "csamt": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ctin": "36WLZCV6466K3ZV",
+      "inv": [
+        {
+          "inum": "INV/2627/0101",
+          "idt": "25-11-2026",
+          "val": 9714.35,
+          "pos": "36",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 5.0,
+                "txval": 9251.76,
+                "iamt": 462.59,
+                "camt": 0.0,
+                "samt": 0.0,
+                "csamt": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "b2cl": [],
+  "b2cs": [
+    {
+      "sply_ty": "INTER",
+      "pos": "07",
+      "typ": "OE",
+      "rt": 5.0,
+      "txval": 2346.01,
+      "iamt": 117.3,
+      "camt": 0.0,
+      "samt": 0.0,
+      "csamt": 0.0
+    },
+    {
+      "sply_ty": "INTER",
+      "pos": "09",
+      "typ": "OE",
+      "rt": 5.0,
+      "txval": 12121.66,
+      "iamt": 606.09,
+      "camt": 0.0,
+      "samt": 0.0,
+      "csamt": 0.0
+    },
+    {
+      "sply_ty": "INTER",
+      "pos": "19",
+      "typ": "OE",
+      "rt": 5.0,
+      "txval": 13389.08,
+      "iamt": 669.47,
+      "camt": 0.0,
+      "samt": 0.0,
+      "csamt": 0.0
+    },
+    {
+      "sply_ty": "INTER",
+      "pos": "27",
+      "typ": "OE",
+      "rt": 5.0,
+      "txval": 4593.64,
+      "iamt": 229.68,
+      "camt": 0.0,
+      "samt": 0.0,
+      "csamt": 0.0
+    },
+    {
+      "sply_ty": "INTER",
+      "pos": "33",
+      "typ": "OE",
+      "rt": 5.0,
+      "txval": 17117.05,
+      "iamt": 855.84,
+      "camt": 0.0,
+      "samt": 0.0,
+      "csamt": 0.0
+    },
+    {
+      "sply_ty": "INTER",
+      "pos": "36",
+      "typ": "OE",
+      "rt": 5.0,
+      "txval": 8741.36,
+      "iamt": 437.08,
+      "camt": 0.0,
+      "samt": 0.0,
+      "csamt": 0.0
+    },
+    {
+      "sply_ty": "INTRA",
+      "pos": "24",
+      "typ": "OE",
+      "rt": 5.0,
+      "txval": 34855.38,
+      "iamt": 0.0,
+      "camt": 871.38,
+      "samt": 871.38,
+      "csamt": 0.0
+    }
+  ],
+  "cdnr": [],
+  "nil": {
+    "inv": []
+  },
+  "hsn": {
+    "hsn_b2b": [
+      {
+        "num": 1,
+        "hsn_sc": "6109",
+        "desc": "T-shirts",
+        "uqc": "PCS",
+        "qty": 7.0,
+        "rt": 5.0,
+        "txval": 5317.78,
+        "iamt": 146.9,
+        "camt": 59.5,
+        "samt": 59.5,
+        "csamt": 0.0
+      },
+      {
+        "num": 2,
+        "hsn_sc": "6203",
+        "desc": "Men's trousers",
+        "uqc": "PCS",
+        "qty": 21.0,
+        "rt": 5.0,
+        "txval": 26593.86,
+        "iamt": 315.69,
+        "camt": 507.0,
+        "samt": 507.0,
+        "csamt": 0.0
+      }
+    ],
+    "hsn_b2c": [
+      {
+        "num": 1,
+        "hsn_sc": "3305",
+        "desc": "Hair oil and shampoo",
+        "uqc": "BTL",
+        "qty": 54.0,
+        "rt": 5.0,
+        "txval": 9707.89,
+        "iamt": 338.67,
+        "camt": 73.36,
+        "samt": 73.36,
+        "csamt": 0.0
+      },
+      {
+        "num": 2,
+        "hsn_sc": "3401",
+        "desc": "Toilet soap",
+        "uqc": "NOS",
+        "qty": 50.0,
+        "rt": 5.0,
+        "txval": 2459.9,
+        "iamt": 72.56,
+        "camt": 25.22,
+        "samt": 25.22,
+        "csamt": 0.0
+      },
+      {
+        "num": 3,
+        "hsn_sc": "6109",
+        "desc": "T-shirts",
+        "uqc": "PCS",
+        "qty": 58.0,
+        "rt": 5.0,
+        "txval": 36728.6,
+        "iamt": 1053.21,
+        "camt": 391.61,
+        "samt": 391.61,
+        "csamt": 0.0
+      },
+      {
+        "num": 4,
+        "hsn_sc": "6203",
+        "desc": "Men's trousers",
+        "uqc": "PCS",
+        "qty": 40.0,
+        "rt": 5.0,
+        "txval": 44267.79,
+        "iamt": 1451.02,
+        "camt": 381.19,
+        "samt": 381.19,
+        "csamt": 0.0
+      }
+    ]
+  }
+}

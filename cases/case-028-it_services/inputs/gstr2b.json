@@ -1,0 +1,120 @@
+{
+  "data": {
+    "gstin": "29ZXXFW5787O3ZG",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "29ZWQCY9755B1ZM",
+          "trdnm": "Yashvi & Sons",
+          "inv": [
+            {
+              "inum": "Y&/7822",
+              "typ": "R",
+              "dt": "22-11-2026",
+              "val": 35158.22,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 29795.1,
+                  "igst": 0.0,
+                  "cgst": 2681.56,
+                  "sgst": 2681.56,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29XLTPW4711U3ZZ",
+          "trdnm": "Charan Wholesale",
+          "inv": [
+            {
+              "inum": "CW/7140",
+              "typ": "R",
+              "dt": "19-11-2026",
+              "val": 36745.2,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 31140.0,
+                  "igst": 0.0,
+                  "cgst": 2802.6,
+                  "sgst": 2802.6,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29SAVCE5957J2Z3",
+          "trdnm": "Skyline Broadband Pvt Ltd",
+          "inv": [
+            {
+              "inum": "SB/3668",
+              "typ": "R",
+              "dt": "11-11-2026",
+              "val": 1250.8,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1060.0,
+                  "igst": 0.0,
+                  "cgst": 95.4,
+                  "sgst": 95.4,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29TLDCU3790B3Z2",
+          "trdnm": "Patla Caterers",
+          "inv": [
+            {
+              "inum": "PC/6330",
+              "typ": "R",
+              "dt": "03-11-2026",
+              "val": 1050.0,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1000.0,
+                  "igst": 0.0,
+                  "cgst": 25.0,
+                  "sgst": 25.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": []
+    }
+  }
+}

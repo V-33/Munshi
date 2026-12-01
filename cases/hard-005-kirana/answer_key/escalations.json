@@ -1,0 +1,18 @@
+[
+  {
+    "type": "tax_mismatch",
+    "ref": "invoices/purchase_04.pdf"
+  },
+  {
+    "type": "payment_name_mismatch",
+    "ref": "U5737385626"
+  },
+  {
+    "type": "wrong_period",
+    "ref": "invoices/purchase_16.pdf"
+  },
+  {
+    "type": "duplicate",
+    "ref": "invoices/IMG_wa_09_copy.pdf"
+  }
+]

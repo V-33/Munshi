@@ -1,0 +1,291 @@
+{
+  "data": {
+    "gstin": "07BTPFI6419B1ZA",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "07UXFCC9339A1ZY",
+          "trdnm": "Annapurna Industries",
+          "inv": [
+            {
+              "inum": "AI/6010",
+              "typ": "R",
+              "dt": "07-11-2026",
+              "val": 251632.64,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 213248.0,
+                  "igst": 0.0,
+                  "cgst": 19192.32,
+                  "sgst": 19192.32,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33MFZCM3161T3ZT",
+          "trdnm": "Arora Wholesale",
+          "inv": [
+            {
+              "inum": "AW/755",
+              "typ": "R",
+              "dt": "03-11-2026",
+              "val": 307053.7,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 260215.0,
+                  "igst": 46838.7,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "AW/8563",
+              "typ": "R",
+              "dt": "23-11-2026",
+              "val": 352214.07,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 298486.5,
+                  "igst": 53727.57,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "AW/5790",
+              "typ": "R",
+              "dt": "03-11-2026",
+              "val": 372015.06,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 315267.0,
+                  "igst": 56748.06,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "32NHNCC5320U3ZD",
+          "trdnm": "Mohan Enterprises",
+          "inv": [
+            {
+              "inum": "ME/398",
+              "typ": "R",
+              "dt": "10-11-2026",
+              "val": 283191.5,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 239992.8,
+                  "igst": 43198.7,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "ME/5875",
+              "typ": "R",
+              "dt": "17-11-2026",
+              "val": 389192.32,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 329824.0,
+                  "igst": 59368.32,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "07QAECJ3893Z2ZS",
+          "trdnm": "Qasim Enterprises",
+          "inv": [
+            {
+              "inum": "QE/6060",
+              "typ": "R",
+              "dt": "25-11-2026",
+              "val": 167580.76,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 142017.6,
+                  "igst": 0.0,
+                  "cgst": 12781.58,
+                  "sgst": 12781.58,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "07YJKCG6905D3ZF",
+          "trdnm": "Chahal Wholesale",
+          "inv": [
+            {
+              "inum": "CW/1218",
+              "typ": "R",
+              "dt": "08-11-2026",
+              "val": 309798.8,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 262541.36,
+                  "igst": 0.0,
+                  "cgst": 23628.72,
+                  "sgst": 23628.72,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "07ZRIPK6457Z3ZP",
+          "trdnm": "Aadhya & Sons",
+          "inv": [
+            {
+              "inum": "A&/4307",
+              "typ": "R",
+              "dt": "25-11-2026",
+              "val": 45725.0,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 38750.0,
+                  "igst": 0.0,
+                  "cgst": 3487.5,
+                  "sgst": 3487.5,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "07XWSCN0864X1ZA",
+          "trdnm": "Skyline Broadband Pvt Ltd",
+          "inv": [
+            {
+              "inum": "SB/6090",
+              "typ": "R",
+              "dt": "04-11-2026",
+              "val": 2537.0,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2150.0,
+                  "igst": 0.0,
+                  "cgst": 193.5,
+                  "sgst": 193.5,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "07QWQCR7527F1ZA",
+          "trdnm": "Sama Caterers",
+          "inv": [
+            {
+              "inum": "SC/4131",
+              "typ": "R",
+              "dt": "12-11-2026",
+              "val": 271.74,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 258.8,
+                  "igst": 0.0,
+                  "cgst": 6.47,
+                  "sgst": 6.47,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": []
+    }
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "gstin": "27ARWPO1997B1Z6",
+  "fp": "112026",
+  "b2b": [
+    {
+      "ctin": "27KHCCM4879J3Z8",
+      "inv": [
+        {
+          "inum": "INV/2627/0102",
+          "idt": "20-11-2026",
+          "val": 670.58,
+          "pos": "27",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 5.0,
+                "txval": 638.64,
+                "iamt": 0.0,
+                "camt": 15.97,
+                "samt": 15.97,
+                "csamt": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ctin": "33BXHCU5722X3Z2",
+      "inv": [
+        {
+          "inum": "INV/2627/0101",
+          "idt": "02-11-2026",
+          "val": 3308.51,
+          "pos": "33",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 5.0,
+                "txval": 3150.96,
+                "iamt": 157.55,
+                "camt": 0.0,
+                "samt": 0.0,
+                "csamt": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "b2cl": [],
+  "b2cs": [
+    {
+      "sply_ty": "INTRA",
+      "pos": "27",
+      "typ": "OE",
+      "rt": 5.0,
+      "txval": 27118.25,
+      "iamt": 0.0,
+      "camt": 677.98,
+      "samt": 677.98,
+      "csamt": 0.0
+    },
+    {
+      "sply_ty": "INTRA",
+      "pos": "27",
+      "typ": "OE",
+      "rt": 40.0,
+      "txval": 575.33,
+      "iamt": 0.0,
+      "camt": 115.07,
+      "samt": 115.07,
+      "csamt": 0.0
+    }
+  ],
+  "cdnr": [],
+  "nil": {
+    "inv": [
+      {
+        "sply_ty": "INTRAB2C",
+        "nil_amt": 0.0,
+        "expt_amt": 4725.92,
+        "ngsup_amt": 0.0
+      }
+    ]
+  },
+  "hsn": {
+    "hsn_b2b": [
+      {
+        "num": 1,
+        "hsn_sc": "0405",
+        "desc": "Ghee and butter",
+        "uqc": "KGS",
+        "qty": 6.0,
+        "rt": 5.0,
+        "txval": 3150.96,
+        "iamt": 157.55,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0.0
+      },
+      {
+        "num": 2,
+        "hsn_sc": "1006",
+        "desc": "Rice",
+        "uqc": "KGS",
+        "qty": 6.0,
+        "rt": 5.0,
+        "txval": 391.02,
+        "iamt": 0.0,
+        "camt": 9.78,
+        "samt": 9.78,
+        "csamt": 0.0
+      },
+      {
+        "num": 3,
+        "hsn_sc": "1701",
+        "desc": "Sugar",
+        "uqc": "KGS",
+        "qty": 6.0,
+        "rt": 5.0,
+        "txval": 247.62,
+        "iamt": 0.0,
+        "camt": 6.19,
+        "samt": 6.19,
+        "csamt": 0.0
+      }
+    ],
+    "hsn_b2c": [
+      {
+        "num": 1,
+        "hsn_sc": "0401",
+        "desc": "Fresh milk",
+        "uqc": "LTR",
+        "qty": 30.0,
+        "rt": 0.0,
+        "txval": 1863.05,
+        "iamt": 0.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0.0
+      },
+      {
+        "num": 2,
+        "hsn_sc": "0405",
+        "desc": "Ghee and butter",
+        "uqc": "KGS",
+        "qty": 6.0,
+        "rt": 5.0,
+        "txval": 3567.57,
+        "iamt": 0.0,
+        "camt": 89.2,
+        "samt": 89.2,
+        "csamt": 0.0
+      },
+      {
+        "num": 3,
+        "hsn_sc": "0701",
+        "desc": "Potatoes",
+        "uqc": "KGS",
+        "qty": 13.0,
+        "rt": 0.0,
+        "txval": 456.47,
+        "iamt": 0.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0.0
+      },
+      {
+        "num": 4,
+        "hsn_sc": "0713",
+        "desc": "Dried pulses",
+        "uqc": "KGS",
+        "qty": 22.0,
+        "rt": 0.0,
+        "txval": 2406.4,
+        "iamt": 0.0,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0.0
+      },
+      {
+        "num": 5,
+        "hsn_sc": "0902",
+        "desc": "Tea",
+        "uqc": "KGS",
+        "qty": 20.0,
+        "rt": 5.0,
+        "txval": 8841.7,
+        "iamt": 0.0,
+        "camt": 221.05,
+        "samt": 221.05,
+        "csamt": 0.0
+      },
+      {
+        "num": 6,
+        "hsn_sc": "1006",
+        "desc": "Rice",
+        "uqc": "KGS",
+        "qty": 9.0,
+        "rt": 5.0,
+        "txval": 689.3,
+        "iamt": 0.0,
+        "camt": 17.24,
+        "samt": 17.24,
+        "csamt": 0.0
+      },
+      {
+        "num": 7,
+        "hsn_sc": "1101",
+        "desc": "Wheat flour (atta)",
+        "uqc": "KGS",
+        "qty": 27.0,
+        "rt": 5.0,
+        "txval": 1194.21,
+        "iamt": 0.0,
+        "camt": 29.85,
+        "samt": 29.85,
+        "csamt": 0.0
+      },
+      {
+        "num": 8,
+        "hsn_sc": "1701",
+        "desc": "Sugar",
+        "uqc": "KGS",
+        "qty": 14.0,
+        "rt": 5.0,
+        "txval": 629.97,
+        "iamt": 0.0,
+        "camt": 15.75,
+        "samt": 15.75,
+        "csamt": 0.0
+      },
+      {
+        "num": 9,
+        "hsn_sc": "1905",
+        "desc": "Biscuits",
+        "uqc": "PAC",
+        "qty": 26.0,
+        "rt": 5.0,
+        "txval": 641.2,
+        "iamt": 0.0,
+        "camt": 16.03,
+        "samt": 16.03,
+        "csamt": 0.0
+      },
+      {
+        "num": 10,
+        "hsn_sc": "2106",
+        "desc": "Namkeen and bhujia",
+        "uqc": "PAC",
+        "qty": 12.0,
+        "rt": 5.0,
+        "txval": 478.16,
+        "iamt": 0.0,
+        "camt": 11.95,
+        "samt": 11.95,
+        "csamt": 0.0
+      },
+      {
+        "num": 11,
+        "hsn_sc": "2202",
+        "desc": "Aerated drinks with added su",
+        "uqc": "BTL",
+        "qty": 9.0,
+        "rt": 40.0,
+        "txval": 575.33,
+        "iamt": 0.0,
+        "camt": 115.07,
+        "samt": 115.07,
+        "csamt": 0.0
+      },
+      {
+        "num": 12,
+        "hsn_sc": "3305",
+        "desc": "Hair oil and shampoo",
+        "uqc": "BTL",
+        "qty": 31.0,
+        "rt": 5.0,
+        "txval": 6253.57,
+        "iamt": 0.0,
+        "camt": 156.34,
+        "samt": 156.34,
+        "csamt": 0.0
+      },
+      {
+        "num": 13,
+        "hsn_sc": "3306",
+        "desc": "Toothpaste",
+        "uqc": "NOS",
+        "qty": 52.0,
+        "rt": 5.0,
+        "txval": 3999.67,
+        "iamt": 0.0,
+        "camt": 100.0,
+        "samt": 100.0,
+        "csamt": 0.0
+      },
+      {
+        "num": 14,
+        "hsn_sc": "3401",
+        "desc": "Toilet soap",
+        "uqc": "NOS",
+        "qty": 16.0,
+        "rt": 5.0,
+        "txval": 822.9,
+        "iamt": 0.0,
+        "camt": 20.57,
+        "samt": 20.57,
+        "csamt": 0.0
+      }
+    ]
+  }
+}

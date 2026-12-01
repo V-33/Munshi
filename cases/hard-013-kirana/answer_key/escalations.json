@@ -1,0 +1,26 @@
+[
+  {
+    "type": "not_in_2b",
+    "ref": "invoices/purchase_03.pdf"
+  },
+  {
+    "type": "invalid_gstin",
+    "ref": "invoices/purchase_04.pdf"
+  },
+  {
+    "type": "payment_name_mismatch",
+    "ref": "U5150638207"
+  },
+  {
+    "type": "tax_mismatch",
+    "ref": "invoices/purchase_10.pdf"
+  },
+  {
+    "type": "wrong_period",
+    "ref": "invoices/purchase_20.pdf"
+  },
+  {
+    "type": "payment_without_invoice",
+    "ref": "U5108631983"
+  }
+]

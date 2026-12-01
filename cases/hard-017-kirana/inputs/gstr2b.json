@@ -1,0 +1,321 @@
+{
+  "data": {
+    "gstin": "07CROPN1302Y1ZX",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "07RQTCM0990I3ZH",
+          "trdnm": "Arjun Industries",
+          "inv": [
+            {
+              "inum": "AI/7072",
+              "typ": "R",
+              "dt": "23-11-2026",
+              "val": 4909.07,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 3115.29,
+                  "igst": 0.0,
+                  "cgst": 77.89,
+                  "sgst": 77.89,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "07RJSCO3503Z2ZA",
+          "trdnm": "Salvi Distributors",
+          "inv": [
+            {
+              "inum": "SD/1441",
+              "typ": "R",
+              "dt": "03-11-2026",
+              "val": 7984.09,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 7603.89,
+                  "igst": 0.0,
+                  "cgst": 190.1,
+                  "sgst": 190.1,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "SD/4117",
+              "typ": "R",
+              "dt": "18-11-2026",
+              "val": 8461.13,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 5436.27,
+                  "igst": 0.0,
+                  "cgst": 135.91,
+                  "sgst": 135.91,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36HDYCC1430P2ZO",
+          "trdnm": "Abeer Marketing",
+          "inv": [
+            {
+              "inum": "AM/956",
+              "typ": "R",
+              "dt": "07-11-2026",
+              "val": 8324.98,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 7928.55,
+                  "igst": 396.43,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "AM/163",
+              "typ": "R",
+              "dt": "05-11-2026",
+              "val": 8156.61,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 7768.2,
+                  "igst": 388.41,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "AM/3550",
+              "typ": "R",
+              "dt": "11-11-2026",
+              "val": 8324.98,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 7928.55,
+                  "igst": 396.43,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "AM/1287",
+              "typ": "R",
+              "dt": "09-11-2026",
+              "val": 2335.43,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1979.18,
+                  "igst": 356.25,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "07ABZCV8842W2ZG",
+          "trdnm": "Shah & Sons",
+          "inv": [
+            {
+              "inum": "S&/9525",
+              "typ": "R",
+              "dt": "11-11-2026",
+              "val": 5634.67,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 40.0,
+                  "txval": 4024.77,
+                  "igst": 0.0,
+                  "cgst": 804.95,
+                  "sgst": 804.95,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24LGMCL4993K1Z7",
+          "trdnm": "Bera Traders",
+          "inv": [
+            {
+              "inum": "BT/661",
+              "typ": "R",
+              "dt": "12-11-2026",
+              "val": 7927.5,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 40.0,
+                  "txval": 2232.6,
+                  "igst": 893.04,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                },
+                {
+                  "num": 2,
+                  "rt": 5.0,
+                  "txval": 4573.2,
+                  "igst": 228.66,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "07UERPR8062J2Z5",
+          "trdnm": "Kaveri Agencies",
+          "inv": [
+            {
+              "inum": "KA/1530",
+              "typ": "R",
+              "dt": "13-11-2026",
+              "val": 35293.8,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 29910.0,
+                  "igst": 0.0,
+                  "cgst": 2691.9,
+                  "sgst": 2691.9,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "07JVSCR3035X1ZT",
+          "trdnm": "Netlink Fibre Pvt Ltd",
+          "inv": [
+            {
+              "inum": "NF/1070",
+              "typ": "R",
+              "dt": "06-11-2026",
+              "val": 1180.0,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1000.0,
+                  "igst": 0.0,
+                  "cgst": 90.0,
+                  "sgst": 90.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "07GVMCG6556I1ZR",
+          "trdnm": "Gulati Caterers",
+          "inv": [
+            {
+              "inum": "GC/4485",
+              "typ": "R",
+              "dt": "07-11-2026",
+              "val": 1554.0,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1480.0,
+                  "igst": 0.0,
+                  "cgst": 37.0,
+                  "sgst": 37.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": []
+    }
+  }
+}

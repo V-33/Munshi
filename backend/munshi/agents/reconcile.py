@@ -42,7 +42,9 @@ def match_b2c_receipts(bank, sales_docs):
         if d.payment_mode == "UPI":
             upi[int(d.date[8:10])].append(rec)
         elif d.payment_mode == "CASH":
-            cash.append(rec)
+            cash.append({**rec, "signed": rec["total"]})
+        elif d.payment_mode == "REFUND":  # cash paid back from the till, so that week's deposit is smaller
+            cash.append({**rec, "signed": -rec["total"]})
     used_cash = set()
     for t in bank:
         if t.matched_docs or t.deposit <= 0:
@@ -62,7 +64,7 @@ def match_b2c_receipts(bank, sales_docs):
             day = int(t.date[8:10])
             window = [c for c in pending if day - 7 < int(c["doc"].date[8:10]) <= day]
             for group in (window, pending):
-                if group and sum(c["total"] for c in group) == t.deposit:
+                if group and sum(c["signed"] for c in group) == t.deposit:
                     t.matched_docs = [c["doc"].number for c in group]
                     used_cash.update(t.matched_docs)
                     t.category = "Sales receipts"
@@ -74,24 +76,44 @@ def match_party_payments(bank, docs, direction):
     """Match NEFT/UPI receipts (direction='in') or payments ('out') to invoices: exact amount or a 2-3 part split."""
     side = "deposit" if direction == "in" else "withdrawal"
     open_docs = [r for r in docs if r["total"] > 0]
-    for rec in sorted(open_docs, key=lambda r: -r["total"]):
-        name = rec["doc"].buyer_name if direction == "in" else rec["doc"].seller_name
-        cands = [t for t in bank if not t.matched_docs and getattr(t, side) > 0 and t.date >= rec["doc"].date[:8] + "01"
-                 and name_score(t.narration, name) >= NAME_THRESHOLD]
-        hit = next(([t] for t in cands if getattr(t, side) == rec["total"]), None)
-        if hit is None:
-            for k in (2, 3):
-                hit = next((list(c) for c in combinations(cands, k)
-                            if sum(getattr(t, side) for t in c) == rec["total"]), None)
-                if hit:
-                    break
+    # Earlier bills first among equal amounts, and the earliest payment on or after the bill date first, so two
+    # bills of the same amount from one party each take their own payment.
+    for rec in sorted(open_docs, key=lambda r: (-r["total"], r["doc"].date)):
+        d = rec["doc"]
+        name = d.buyer_name if direction == "in" else d.seller_name
+        cands = sorted((t for t in bank if not t.matched_docs and getattr(t, side) > 0 and t.date >= d.date[:8] + "01"
+                        and name_score(t.narration, name) >= NAME_THRESHOLD), key=lambda t: (t.date < d.date, t.date))
+        # The party pays (or is paid) what the bill says, even when the bill's printed tax is wrong.
+        amounts = [rec["total"]] + ([d.totals.total] if d.totals.total and d.totals.total != rec["total"] else [])
+        hit, amt = None, None
+        for amt in amounts:
+            hit = next(([t] for t in cands if getattr(t, side) == amt), None)
+            if hit is None:
+                for k in (2, 3):
+                    hit = next((list(c) for c in combinations(cands, k)
+                                if sum(getattr(t, side) for t in c) == amt), None)
+                    if hit:
+                        break
+            if hit:
+                break
         if hit:
             for t in hit:
                 t.matched_docs = [rec["doc"].number]
                 t.category = rec["account"]
                 t.match_note = f"{'part ' if len(hit) > 1 else ''}payment for {rec['doc'].number} ({len(hit)} parts)" \
                     if len(hit) > 1 else f"payment for {rec['doc'].number}"
+            if amt != rec["total"]:
+                for t in hit:
+                    t.match_note += f" (the printed total {amt} was paid; the correct total is {rec['total']})"
             rec["paid_via"] = [t.ref for t in hit]
+
+
+def unpaid_with_amount(bank_line, docs) -> list:
+    """Purchases nobody has paid yet whose total (computed or printed) is exactly this payment: candidates for a
+    payee whose bank name has nothing in common with the name on the bill."""
+    amt = bank_line.withdrawal
+    return [r for r in docs if not r.get("paid_via") and r["total"] > 0 and r["doc"].date <= bank_line.date
+            and amt in (r["total"], r["doc"].totals.total)]
 
 
 def match_2b(purchase_docs, gstr2b: dict) -> None:

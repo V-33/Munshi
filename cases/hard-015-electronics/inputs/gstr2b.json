@@ -1,0 +1,306 @@
+{
+  "data": {
+    "gstin": "33WRZFH0314B3Z5",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "33XFLCQ1917J3ZC",
+          "trdnm": "Jhaveri Agencies",
+          "inv": [
+            {
+              "inum": "JA/4246",
+              "typ": "R",
+              "dt": "11-11-2026",
+              "val": 175206.3,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 148479.9,
+                  "igst": 0.0,
+                  "cgst": 13363.2,
+                  "sgst": 13363.2,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "JA/5053",
+              "typ": "R",
+              "dt": "18-11-2026",
+              "val": 207302.62,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 175680.2,
+                  "igst": 0.0,
+                  "cgst": 15811.21,
+                  "sgst": 15811.21,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "JA/1518",
+              "typ": "R",
+              "dt": "15-11-2026",
+              "val": 132315.76,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 112132.0,
+                  "igst": 0.0,
+                  "cgst": 10091.88,
+                  "sgst": 10091.88,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "JA/5759",
+              "typ": "R",
+              "dt": "24-11-2026",
+              "val": 205963.1,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 174545.0,
+                  "igst": 0.0,
+                  "cgst": 15709.05,
+                  "sgst": 15709.05,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "JA/5589",
+              "typ": "R",
+              "dt": "17-11-2026",
+              "val": 175206.3,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 148479.9,
+                  "igst": 0.0,
+                  "cgst": 13363.2,
+                  "sgst": 13363.2,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33TXOCL0733T3Z1",
+          "trdnm": "Tank Traders",
+          "inv": [
+            {
+              "inum": "TT/199",
+              "typ": "R",
+              "dt": "17-11-2026",
+              "val": 155391.84,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 131688.0,
+                  "igst": 0.0,
+                  "cgst": 11851.92,
+                  "sgst": 11851.92,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "TT/5201",
+              "typ": "R",
+              "dt": "25-11-2026",
+              "val": 215004.0,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 182206.8,
+                  "igst": 0.0,
+                  "cgst": 16398.6,
+                  "sgst": 16398.6,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33LBKCQ9647I3ZG",
+          "trdnm": "Tripti Traders",
+          "inv": [
+            {
+              "inum": "TT/8315",
+              "typ": "R",
+              "dt": "22-11-2026",
+              "val": 90703.9,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 76867.7,
+                  "igst": 0.0,
+                  "cgst": 6918.1,
+                  "sgst": 6918.1,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33PEYCV9544Z1ZV",
+          "trdnm": "Dave Marketing",
+          "inv": [
+            {
+              "inum": "DM/6250",
+              "typ": "R",
+              "dt": "24-11-2026",
+              "val": 193542.66,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 164019.2,
+                  "igst": 0.0,
+                  "cgst": 14761.73,
+                  "sgst": 14761.73,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33UJWPC2243T1Z3",
+          "trdnm": "Sagar Wholesale",
+          "inv": [
+            {
+              "inum": "SW/8625",
+              "typ": "R",
+              "dt": "07-11-2026",
+              "val": 34326.2,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 29090.0,
+                  "igst": 0.0,
+                  "cgst": 2618.1,
+                  "sgst": 2618.1,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33KLYCC6571V1ZF",
+          "trdnm": "Skyline Broadband Pvt Ltd",
+          "inv": [
+            {
+              "inum": "SB/3553",
+              "typ": "R",
+              "dt": "18-11-2026",
+              "val": 2253.8,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1910.0,
+                  "igst": 0.0,
+                  "cgst": 171.9,
+                  "sgst": 171.9,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": [
+        {
+          "ctin": "33TXOCL0733T3Z1",
+          "trdnm": "Tank Traders",
+          "nt": [
+            {
+              "ntnum": "CN-91",
+              "typ": "C",
+              "dt": "28-11-2026",
+              "val": 12517.44,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 10608.0,
+                  "igst": 0.0,
+                  "cgst": 954.72,
+                  "sgst": 954.72,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

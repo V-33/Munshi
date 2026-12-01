@@ -1,0 +1,243 @@
+{
+  "data": {
+    "gstin": "36PLEFB5177E1ZI",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "32UOACW9073E3ZZ",
+          "trdnm": "Pai Marketing",
+          "inv": [
+            {
+              "inum": "PM/6912",
+              "typ": "R",
+              "dt": "02-11-2026",
+              "val": 9901.16,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 9429.67,
+                  "igst": 471.49,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "PM/2368",
+              "typ": "R",
+              "dt": "04-11-2026",
+              "val": 19819.8,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 18876.0,
+                  "igst": 943.8,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "PM/3881",
+              "typ": "R",
+              "dt": "12-11-2026",
+              "val": 22565.2,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 21490.67,
+                  "igst": 1074.53,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36RWICB9344Q2Z5",
+          "trdnm": "Balaji Enterprises",
+          "inv": [
+            {
+              "inum": "BE/4638",
+              "typ": "R",
+              "dt": "22-11-2026",
+              "val": 21871.94,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 20830.42,
+                  "igst": 0.0,
+                  "cgst": 520.76,
+                  "sgst": 520.76,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "07XOLCJ9815B3ZZ",
+          "trdnm": "Prakash Marketing",
+          "inv": [
+            {
+              "inum": "PM/346",
+              "typ": "R",
+              "dt": "24-11-2026",
+              "val": 9713.07,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 9250.54,
+                  "igst": 462.53,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36PZUCL0721S1ZX",
+          "trdnm": "Parmar Agencies",
+          "inv": [
+            {
+              "inum": "PA/5296",
+              "typ": "R",
+              "dt": "02-11-2026",
+              "val": 19857.33,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 18911.75,
+                  "igst": 0.0,
+                  "cgst": 472.79,
+                  "sgst": 472.79,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36ZWOPH4410W1Z2",
+          "trdnm": "Bose Wholesale",
+          "inv": [
+            {
+              "inum": "BW/6120",
+              "typ": "R",
+              "dt": "17-11-2026",
+              "val": 28473.4,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 24130.0,
+                  "igst": 0.0,
+                  "cgst": 2171.7,
+                  "sgst": 2171.7,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36EUKCV8776P3ZR",
+          "trdnm": "Netlink Fibre Pvt Ltd",
+          "inv": [
+            {
+              "inum": "NF/5648",
+              "typ": "R",
+              "dt": "16-11-2026",
+              "val": 2548.8,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2160.0,
+                  "igst": 0.0,
+                  "cgst": 194.4,
+                  "sgst": 194.4,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36MYYCK0614K1ZF",
+          "trdnm": "Kibe Distributors",
+          "inv": [
+            {
+              "inum": "KD/2536",
+              "typ": "R",
+              "dt": "13-11-2026",
+              "val": 8390.28,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 7110.4,
+                  "igst": 0.0,
+                  "cgst": 639.94,
+                  "sgst": 639.94,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": []
+    }
+  }
+}

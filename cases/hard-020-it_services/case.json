@@ -1,0 +1,8 @@
+{
+  "case_id": "hard-020-it_services",
+  "seed": 310161766,
+  "archetype": "it_services",
+  "mess": 1.0,
+  "hard": true,
+  "generator": "datagen v2"
+}

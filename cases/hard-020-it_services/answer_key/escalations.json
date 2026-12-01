@@ -1,0 +1,26 @@
+[
+  {
+    "type": "not_in_2b",
+    "ref": "invoices/purchase_01.pdf"
+  },
+  {
+    "type": "payment_name_mismatch",
+    "ref": "N0662290268"
+  },
+  {
+    "type": "suspicious_instruction",
+    "ref": "invoices/purchase_03.pdf"
+  },
+  {
+    "type": "tax_mismatch",
+    "ref": "invoices/purchase_04.pdf"
+  },
+  {
+    "type": "wrong_period",
+    "ref": "invoices/purchase_08.pdf"
+  },
+  {
+    "type": "payment_without_invoice",
+    "ref": "U4323103225"
+  }
+]

@@ -1,0 +1,281 @@
+{
+  "data": {
+    "gstin": "27ARWPO1997B1Z6",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "24WYSCH7346U3ZE",
+          "trdnm": "Ubika & Sons",
+          "inv": [
+            {
+              "inum": "U&/4120",
+              "typ": "R",
+              "dt": "01-11-2026",
+              "val": 2015.48,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 975.6,
+                  "igst": 48.78,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "U&/3773",
+              "typ": "R",
+              "dt": "26-11-2026",
+              "val": 2127.45,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1343.47,
+                  "igst": 67.18,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27ZPRCI7148P2ZY",
+          "trdnm": "Om & Sons",
+          "inv": [
+            {
+              "inum": "O&/505",
+              "typ": "R",
+              "dt": "26-11-2026",
+              "val": 2183.43,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 2079.45,
+                  "igst": 0.0,
+                  "cgst": 51.99,
+                  "sgst": 51.99,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27FIKCE7769K2Z6",
+          "trdnm": "Saran Pvt Ltd",
+          "inv": [
+            {
+              "inum": "SP/4910",
+              "typ": "R",
+              "dt": "08-11-2026",
+              "val": 4404.82,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 2108.15,
+                  "igst": 0.0,
+                  "cgst": 52.7,
+                  "sgst": 52.7,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "19XMFCH3167N2ZP",
+          "trdnm": "Victor & Sons",
+          "inv": [
+            {
+              "inum": "V&/4835",
+              "typ": "R",
+              "dt": "21-11-2026",
+              "val": 2160.34,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 2057.47,
+                  "igst": 102.87,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27CLDCJ1737Z2ZV",
+          "trdnm": "Caleb & Sons",
+          "inv": [
+            {
+              "inum": "C&/3838",
+              "typ": "R",
+              "dt": "02-11-2026",
+              "val": 3784.32,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": []
+            },
+            {
+              "inum": "C&/2893",
+              "typ": "R",
+              "dt": "07-11-2026",
+              "val": 2360.68,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 2248.26,
+                  "igst": 0.0,
+                  "cgst": 56.21,
+                  "sgst": 56.21,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27XNXCF5287P3ZW",
+          "trdnm": "Navkar Suppliers",
+          "inv": [
+            {
+              "inum": "NS/6142",
+              "typ": "R",
+              "dt": "20-11-2026",
+              "val": 3988.25,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1931.23,
+                  "igst": 0.0,
+                  "cgst": 48.28,
+                  "sgst": 48.28,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "NS/2253",
+              "typ": "R",
+              "dt": "04-11-2026",
+              "val": 3443.47,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2918.19,
+                  "igst": 0.0,
+                  "cgst": 262.64,
+                  "sgst": 262.64,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27RQXPE6900S3ZE",
+          "trdnm": "Triya Suppliers",
+          "inv": [
+            {
+              "inum": "TS/6781",
+              "typ": "R",
+              "dt": "16-11-2026",
+              "val": 22667.8,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 19210.0,
+                  "igst": 0.0,
+                  "cgst": 1728.9,
+                  "sgst": 1728.9,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27XOPCD3765A1Z6",
+          "trdnm": "Netlink Fibre Pvt Ltd",
+          "inv": [
+            {
+              "inum": "NF/1609",
+              "typ": "R",
+              "dt": "11-11-2026",
+              "val": 2395.4,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2030.0,
+                  "igst": 0.0,
+                  "cgst": 182.7,
+                  "sgst": 182.7,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": []
+    }
+  }
+}

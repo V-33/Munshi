@@ -1,0 +1,459 @@
+{
+  "business": {
+    "name": "Patel Tech Solutions",
+    "gstin": "33WJCFY0276Y2Z4",
+    "state_code": "33",
+    "archetype": "it_services"
+  },
+  "period": "2026-11",
+  "documents": [
+    {
+      "doc_id": "S-INV/2627/0106",
+      "kind": "sales_invoice",
+      "number": "INV/2627/0106",
+      "date": "2026-11-02",
+      "counterparty": {
+        "name": "Kamdar Agencies",
+        "gstin": "29WFVCK8313G3Z1",
+        "state_code": "29"
+      },
+      "place_of_supply": "29",
+      "lines": [
+        {
+          "description": "IT design and development se",
+          "hsn": "998314",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "137650.00"
+        },
+        {
+          "description": "Maintenance and repair servi",
+          "hsn": "9987",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "4730.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/sales_06.pdf"
+      }
+    },
+    {
+      "doc_id": "P-06",
+      "kind": "purchase_invoice",
+      "number": "CF/1810",
+      "date": "2026-11-06",
+      "counterparty": {
+        "name": "City Fuels",
+        "gstin": "33GKNCD7653T3ZW",
+        "state_code": "33"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "Diesel",
+          "hsn": "2710",
+          "qty": 23.0,
+          "uqc": "LTR",
+          "rate": "NONGST",
+          "taxable_value": "2129.34"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_06.jpg"
+      },
+      "in_gstr2b": false
+    },
+    {
+      "doc_id": "S-INV/2627/0105",
+      "kind": "sales_invoice",
+      "number": "INV/2627/0105",
+      "date": "2026-11-08",
+      "counterparty": {
+        "name": "Kamdar Agencies",
+        "gstin": "29WFVCK8313G3Z1",
+        "state_code": "29"
+      },
+      "place_of_supply": "29",
+      "lines": [
+        {
+          "description": "IT design and development se",
+          "hsn": "998314",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "123460.00"
+        },
+        {
+          "description": "Maintenance and repair servi",
+          "hsn": "9987",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "4500.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/sales_05.pdf"
+      }
+    },
+    {
+      "doc_id": "P-02",
+      "kind": "purchase_invoice",
+      "number": "DP/8842",
+      "date": "2026-11-09",
+      "counterparty": {
+        "name": "Devi Pvt Ltd",
+        "gstin": "07LEYCE3691B3ZQ",
+        "state_code": "07"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "Laptops and computers",
+          "hsn": "8471",
+          "qty": 1.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "47009.60"
+        },
+        {
+          "description": "Computer parts and accessori",
+          "hsn": "8473",
+          "qty": 1.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "2424.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_02.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "P-01",
+      "kind": "purchase_invoice",
+      "number": "JT/3303",
+      "date": "2026-11-10",
+      "counterparty": {
+        "name": "Jagrati Traders",
+        "gstin": "33AKACK8433N1ZQ",
+        "state_code": "33"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "Laptops and computers",
+          "hsn": "8471",
+          "qty": 2.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "98950.20"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_01.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "P-04",
+      "kind": "purchase_invoice",
+      "number": "BA/6626",
+      "date": "2026-11-10",
+      "counterparty": {
+        "name": "Balaji Agencies",
+        "gstin": "33LVUPK0651T1ZI",
+        "state_code": "33"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "Shop rent Nov 2026",
+          "hsn": "997212",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "40420.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_04.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "P-05",
+      "kind": "purchase_invoice",
+      "number": "SB/3895",
+      "date": "2026-11-10",
+      "counterparty": {
+        "name": "Skyline Broadband Pvt Ltd",
+        "gstin": "33VBDCS8197U3ZK",
+        "state_code": "33"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "Broadband Nov 2026",
+          "hsn": "9984",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "1860.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_05.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "S-INV/2627/0107",
+      "kind": "sales_invoice",
+      "number": "INV/2627/0107",
+      "date": "2026-11-10",
+      "counterparty": {
+        "name": "George & Sons",
+        "gstin": "33VGXCP0309N2Z2",
+        "state_code": "33"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "IT design and development se",
+          "hsn": "998314",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "71890.00"
+        },
+        {
+          "description": "Maintenance and repair servi",
+          "hsn": "9987",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "4430.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/sales_07.pdf"
+      }
+    },
+    {
+      "doc_id": "S-B-0001",
+      "kind": "sales_invoice",
+      "number": "B-0001",
+      "date": "2026-11-11",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "33"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "IT design and development se",
+          "hsn": "998314",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "68610.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          2
+        ]
+      }
+    },
+    {
+      "doc_id": "S-INV/2627/0102",
+      "kind": "sales_invoice",
+      "number": "INV/2627/0102",
+      "date": "2026-11-16",
+      "counterparty": {
+        "name": "Jagdish Industries",
+        "gstin": "36TZZCN6573S3ZY",
+        "state_code": "36"
+      },
+      "place_of_supply": "36",
+      "lines": [
+        {
+          "description": "IT design and development se",
+          "hsn": "998314",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "118250.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/sales_02.pdf"
+      }
+    },
+    {
+      "doc_id": "S-INV/2627/0104",
+      "kind": "sales_invoice",
+      "number": "INV/2627/0104",
+      "date": "2026-11-16",
+      "counterparty": {
+        "name": "Kamdar Agencies",
+        "gstin": "29WFVCK8313G3Z1",
+        "state_code": "29"
+      },
+      "place_of_supply": "29",
+      "lines": [
+        {
+          "description": "Maintenance and repair servi",
+          "hsn": "9987",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "4840.00"
+        },
+        {
+          "description": "IT design and development se",
+          "hsn": "998314",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "90970.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/sales_04.pdf"
+      }
+    },
+    {
+      "doc_id": "P-03",
+      "kind": "purchase_invoice",
+      "number": "PS/2467",
+      "date": "2026-11-17",
+      "counterparty": {
+        "name": "Pandit Suppliers",
+        "gstin": "33BRVCY7301Q2ZJ",
+        "state_code": "33"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "Laptops and computers",
+          "hsn": "8471",
+          "qty": 2.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "101844.00"
+        },
+        {
+          "description": "Computer parts and accessori",
+          "hsn": "8473",
+          "qty": 2.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "1267.44"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_03.jpg"
+      },
+      "in_gstr2b": false
+    },
+    {
+      "doc_id": "S-INV/2627/0103",
+      "kind": "sales_invoice",
+      "number": "INV/2627/0103",
+      "date": "2026-11-19",
+      "counterparty": {
+        "name": "Balaji Enterprises",
+        "gstin": "33AIRCY4098G1Z9",
+        "state_code": "33"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "Maintenance and repair servi",
+          "hsn": "9987",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "2830.00"
+        },
+        {
+          "description": "IT design and development se",
+          "hsn": "998314",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "54410.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/sales_03.pdf"
+      }
+    },
+    {
+      "doc_id": "S-INV/2627/0108",
+      "kind": "sales_invoice",
+      "number": "INV/2627/0108",
+      "date": "2026-11-19",
+      "counterparty": {
+        "name": "George & Sons",
+        "gstin": "33VGXCP0309N2Z2",
+        "state_code": "33"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "Maintenance and repair servi",
+          "hsn": "9987",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "1760.00"
+        },
+        {
+          "description": "IT design and development se",
+          "hsn": "998314",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "88060.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/sales_08.pdf"
+      }
+    },
+    {
+      "doc_id": "S-INV/2627/0101",
+      "kind": "sales_invoice",
+      "number": "INV/2627/0101",
+      "date": "2026-11-24",
+      "counterparty": {
+        "name": "Balaji Enterprises",
+        "gstin": "33AIRCY4098G1Z9",
+        "state_code": "33"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "IT design and development se",
+          "hsn": "998314",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "123220.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/sales_01.pdf"
+      }
+    }
+  ]
+}

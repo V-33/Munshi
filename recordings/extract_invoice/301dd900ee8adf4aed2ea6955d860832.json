@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq_vision",
+  "model": "qwen/qwen3.8-27b",
+  "data": {
+    "title": "invoice",
+    "number": "GP/9202",
+    "date": "2026-11-24",
+    "seller_name": "Ganesh Pvt Ltd",
+    "seller_gstin": "32SGMCI8376G1ZE",
+    "buyer_name": "Ray Electronics",
+    "buyer_gstin": "07GWOFI7216G3ZR",
+    "place_of_supply": "07",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Laptops and computers",
+        "hsn": "8471",
+        "qty": 1,
+        "uqc": "NOS",
+        "unit_price": 44968.0,
+        "taxable_value": 44968.0,
+        "rate_printed": "18",
+        "tax_printed": 8094.24
+      },
+      {
+        "description": "Computer parts and accessories",
+        "hsn": "8473",
+        "qty": 158,
+        "uqc": "NOS",
+        "unit_price": 561.55,
+        "taxable_value": 88724.9,
+        "rate_printed": "18",
+        "tax_printed": 15970.48
+      }
+    ],
+    "totals": {
+      "taxable": 133692.9,
+      "igst": 24064.72,
+      "cgst": null,
+      "sgst": null,
+      "total": 157757.62
+    },
+    "notes": null,
+    "confidence": 1.0
+  }
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "type": "payment_name_mismatch",
+    "ref": "N7106282658"
+  },
+  {
+    "type": "invalid_gstin",
+    "ref": "invoices/purchase_02.pdf"
+  },
+  {
+    "type": "tax_mismatch",
+    "ref": "invoices/purchase_04.pdf"
+  },
+  {
+    "type": "suspicious_instruction",
+    "ref": "invoices/purchase_08.jpg"
+  },
+  {
+    "type": "wrong_period",
+    "ref": "invoices/purchase_14.pdf"
+  },
+  {
+    "type": "duplicate",
+    "ref": "invoices/IMG_wa_07_copy.pdf"
+  },
+  {
+    "type": "payment_without_invoice",
+    "ref": "U1558341098"
+  }
+]

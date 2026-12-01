@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b (via local OCR)",
+  "data": {
+    "title": "invoice",
+    "number": "SW/3972",
+    "date": null,
+    "seller_name": "Shree Wholesale",
+    "seller_gstin": "29KKLOT4684J22N",
+    "buyer_name": "Amble General Store",
+    "buyer_gstin": "29AAJPHO755J2ZH",
+    "place_of_supply": "29",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Toothpaste",
+        "hsn": "3305",
+        "qty": 34,
+        "uqc": "NOS.",
+        "unit_price": 69.1,
+        "taxable_value": 2049.4,
+        "rate_printed": "5",
+        "tax_printed": 117.48
+      },
+      {
+        "description": "Fresh mik or 48 TR ss",
+        "hsn": "237130",
+        "qty": null,
+        "uqc": null,
+        "unit_price": null,
+        "taxable_value": 0.0,
+        "rate_printed": "0",
+        "tax_printed": 0.0
+      }
+    ],
+    "totals": {
+      "taxable": 4720.7,
+      "igst": null,
+      "cgst": 58.74,
+      "sgst": 58.74,
+      "total": 4838.18
+    },
+    "notes": "Synthetic document generated forthe Munehi evaluation set. Nota ea invoice.",
+    "confidence": 0.92
+  }
+}

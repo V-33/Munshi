@@ -1,0 +1,18 @@
+[
+  {
+    "type": "payment_name_mismatch",
+    "ref": "N5256574743"
+  },
+  {
+    "type": "tax_mismatch",
+    "ref": "invoices/purchase_04.pdf"
+  },
+  {
+    "type": "invalid_gstin",
+    "ref": "invoices/purchase_05.jpg"
+  },
+  {
+    "type": "wrong_period",
+    "ref": "invoices/purchase_11.pdf"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "type": "tax_mismatch",
+    "ref": "invoices/purchase_01.pdf"
+  },
+  {
+    "type": "payment_name_mismatch",
+    "ref": "N0983519667"
+  },
+  {
+    "type": "not_in_2b",
+    "ref": "invoices/purchase_04.pdf"
+  },
+  {
+    "type": "wrong_period",
+    "ref": "invoices/purchase_12.pdf"
+  },
+  {
+    "type": "duplicate",
+    "ref": "invoices/IMG_wa_04_copy.pdf"
+  }
+]

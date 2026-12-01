@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "data": {
+    "title": "invoice",
+    "number": "INV/2627/0101",
+    "date": "2026-11-06",
+    "seller_name": "Mangal Electronics",
+    "seller_gstin": "36NPAFJ0151R2Z0",
+    "buyer_name": "Jani Wholesale",
+    "buyer_gstin": "36KADCC5112D3ZX",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Printers",
+        "hsn": "8443",
+        "qty": 12,
+        "uqc": "NOS",
+        "unit_price": 15370.0,
+        "taxable_value": 184440.0,
+        "rate_printed": "18",
+        "tax_printed": 33199.2
+      },
+      {
+        "description": "Mobile phones",
+        "hsn": "8517",
+        "qty": 6,
+        "uqc": "NOS",
+        "unit_price": 27430.0,
+        "taxable_value": 164580.0,
+        "rate_printed": "18",
+        "tax_printed": 29624.4
+      }
+    ],
+    "totals": {
+      "taxable": 349020.0,
+      "igst": null,
+      "cgst": 31411.8,
+      "sgst": 31411.8,
+      "total": 411843.6
+    },
+    "notes": null,
+    "confidence": 0.95
+  }
+}

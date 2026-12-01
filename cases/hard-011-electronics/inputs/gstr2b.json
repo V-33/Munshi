@@ -1,0 +1,327 @@
+{
+  "data": {
+    "gstin": "36JNRFV6999F1Z5",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "36GFBCE9640Q2ZK",
+          "trdnm": "Bora Industries",
+          "inv": [
+            {
+              "inum": "BI/3692",
+              "typ": "R",
+              "dt": "16-11-2026",
+              "val": 140267.08,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 118870.4,
+                  "igst": 0.0,
+                  "cgst": 10698.34,
+                  "sgst": 10698.34,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "BI/8308",
+              "typ": "R",
+              "dt": "11-11-2026",
+              "val": 273397.96,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 231693.2,
+                  "igst": 0.0,
+                  "cgst": 20852.38,
+                  "sgst": 20852.38,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "BI/9022",
+              "typ": "R",
+              "dt": "01-11-2026",
+              "val": 125215.58,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 106114.9,
+                  "igst": 0.0,
+                  "cgst": 9550.34,
+                  "sgst": 9550.34,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36NWCCP3833C1Z5",
+          "trdnm": "Warjas & Sons",
+          "inv": [
+            {
+              "inum": "W&/3433",
+              "typ": "R",
+              "dt": "05-11-2026",
+              "val": 131195.24,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 111182.4,
+                  "igst": 0.0,
+                  "cgst": 10006.42,
+                  "sgst": 10006.42,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "W&/3292",
+              "typ": "R",
+              "dt": "05-11-2026",
+              "val": 100251.62,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 84959.0,
+                  "igst": 0.0,
+                  "cgst": 7646.31,
+                  "sgst": 7646.31,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29SRMCB8529S1Z1",
+          "trdnm": "Zashil Distributors",
+          "inv": [
+            {
+              "inum": "ZD/2529",
+              "typ": "R",
+              "dt": "11-11-2026",
+              "val": 297954.72,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 252504.0,
+                  "igst": 45450.72,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "ZD/8931",
+              "typ": "R",
+              "dt": "17-11-2026",
+              "val": 225193.56,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 190842.0,
+                  "igst": 34351.56,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "ZD/9142",
+              "typ": "R",
+              "dt": "14-11-2026",
+              "val": 297954.72,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 252504.0,
+                  "igst": 45450.72,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36MJXCE4606H2ZE",
+          "trdnm": "Balaji Suppliers",
+          "inv": [
+            {
+              "inum": "BS/1054",
+              "typ": "R",
+              "dt": "14-11-2026",
+              "val": 153100.88,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 129746.5,
+                  "igst": 0.0,
+                  "cgst": 11677.19,
+                  "sgst": 11677.19,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "BS/7789",
+              "typ": "R",
+              "dt": "20-11-2026",
+              "val": 225825.56,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 191377.6,
+                  "igst": 0.0,
+                  "cgst": 17223.98,
+                  "sgst": 17223.98,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36MLPPH1588T3ZN",
+          "trdnm": "Varenya Agencies",
+          "inv": [
+            {
+              "inum": "VA/5045",
+              "typ": "R",
+              "dt": "07-11-2026",
+              "val": 26007.2,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 22040.0,
+                  "igst": 0.0,
+                  "cgst": 1983.6,
+                  "sgst": 1983.6,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36UXLCC8297F1ZA",
+          "trdnm": "Netlink Fibre Pvt Ltd",
+          "inv": [
+            {
+              "inum": "NF/4587",
+              "typ": "R",
+              "dt": "03-11-2026",
+              "val": 1298.0,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1100.0,
+                  "igst": 0.0,
+                  "cgst": 99.0,
+                  "sgst": 99.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36UUPCD4295N2Z3",
+          "trdnm": "Rastogi Caterers",
+          "inv": [
+            {
+              "inum": "RC/1222",
+              "typ": "R",
+              "dt": "10-11-2026",
+              "val": 502.65,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 478.71,
+                  "igst": 0.0,
+                  "cgst": 11.97,
+                  "sgst": 11.97,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": []
+    }
+  }
+}

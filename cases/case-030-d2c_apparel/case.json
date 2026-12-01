@@ -1,0 +1,8 @@
+{
+  "case_id": "case-030-d2c_apparel",
+  "seed": 86676381,
+  "archetype": "d2c_apparel",
+  "mess": 1.0,
+  "hard": false,
+  "generator": "datagen v2"
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "type": "invalid_gstin",
+    "ref": "invoices/purchase_01.pdf"
+  },
+  {
+    "type": "suspicious_instruction",
+    "ref": "invoices/purchase_02.pdf"
+  },
+  {
+    "type": "not_in_2b",
+    "ref": "invoices/purchase_03.pdf"
+  },
+  {
+    "type": "wrong_period",
+    "ref": "invoices/purchase_08.pdf"
+  },
+  {
+    "type": "duplicate",
+    "ref": "invoices/IMG_wa_01_copy.pdf"
+  }
+]

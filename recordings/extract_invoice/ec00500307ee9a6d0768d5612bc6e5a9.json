@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq_vision",
+  "model": "qwen/qwen3.8-27b",
+  "data": {
+    "title": "invoice",
+    "number": "WW/3139",
+    "date": "2026-11-05",
+    "seller_name": "Wali Wholesale",
+    "seller_gstin": "33MARCQ9907I3ZF",
+    "buyer_name": "Parmar General Store",
+    "buyer_gstin": "33NGBPF1737Z1ZI",
+    "place_of_supply": "33",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Biscuits",
+        "hsn": "1905",
+        "qty": 221,
+        "uqc": "PAC",
+        "unit_price": 15.61,
+        "taxable_value": 3449.81,
+        "rate_printed": "5",
+        "tax_printed": 172.5
+      }
+    ],
+    "totals": {
+      "taxable": 3449.81,
+      "igst": null,
+      "cgst": 86.25,
+      "sgst": 86.25,
+      "total": 3622.31
+    },
+    "notes": null,
+    "confidence": 1.0
+  }
+}

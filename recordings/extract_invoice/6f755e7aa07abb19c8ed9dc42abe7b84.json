@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b (via local OCR)",
+  "data": {
+    "title": "invoice",
+    "number": "CE/256",
+    "date": "2026-11-21",
+    "seller_name": "CHANDRAN ENTERPRISES",
+    "seller_gstin": "BENUVCUB09SP2ZH",
+    "buyer_name": "ThreadLane Apparel",
+    "buyer_gstin": "36WNGFT8303E2ZW",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "T-shirts",
+        "hsn": "6109",
+        "qty": 6,
+        "uqc": "",
+        "unit_price": 444.24,
+        "taxable_value": 2665.44,
+        "rate_printed": "5",
+        "tax_printed": null
+      },
+      {
+        "description": "Toilet soap",
+        "hsn": "3401",
+        "qty": 89,
+        "uqc": "",
+        "unit_price": 30.03,
+        "taxable_value": 2672.67,
+        "rate_printed": "5",
+        "tax_printed": null
+      },
+      {
+        "description": "Hair oil and shampoo",
+        "hsn": "3305",
+        "qty": 23,
+        "uqc": "",
+        "unit_price": 112.7,
+        "taxable_value": 2592.1,
+        "rate_printed": "5",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 7930.21,
+      "igst": null,
+      "cgst": 198.26,
+      "sgst": 198.26,
+      "total": 8326.73
+    },
+    "notes": null,
+    "confidence": 0.95
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "task": "categorise_bank_txn",
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "data": {
+    "account": "Purchases - no invoice",
+    "confidence": 0.85,
+    "reason": "The narration 'PATLA MARKETIN' suggests a purchase from a marketing or market-related vendor, and the explicit note that no invoice was found directs this to the 'Purchases - no invoice' category."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "INV/2627/0103",
+    "date": "2026-11-15",
+    "seller_name": "ThreadLane Apparel",
+    "seller_gstin": "36WNGFT8303E2ZW",
+    "buyer_name": "Shree Wholesale",
+    "buyer_gstin": "36YYFCP7722N3ZU",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Hair oil and shampoo",
+        "hsn": "3305",
+        "qty": 12,
+        "uqc": "BTL",
+        "unit_price": 99.2,
+        "taxable_value": 1190.4,
+        "rate_printed": "5",
+        "tax_printed": 59.52
+      },
+      {
+        "description": "T-shirts",
+        "hsn": "6109",
+        "qty": 12,
+        "uqc": "PCS",
+        "unit_price": 840.26,
+        "taxable_value": 10083.12,
+        "rate_printed": "5",
+        "tax_printed": 504.16
+      }
+    ],
+    "totals": {
+      "taxable": 11273.52,
+      "igst": null,
+      "cgst": 281.84,
+      "sgst": 281.84,
+      "total": 11837.2
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}

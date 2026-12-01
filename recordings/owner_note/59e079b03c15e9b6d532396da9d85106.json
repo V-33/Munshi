@@ -1,0 +1,8 @@
+{
+  "task": "owner_note",
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "data": {
+    "note": "Hi there,\n\nHere is your GST summary for November 2026. You owe **Rs 19,381.57** this month. This total is made up of IGST 12,764.77, CGST 3,308.40, and SGST 3,308.40.\n\nWe used the following input tax credits: IGST 242.03, CGST 3,079.80, and SGST 3,079.80. Please note that Rs 38,284.80 of credit is currently waiting for your suppliers to file their returns, so it has not been claimed yet.\n\n**A few things we need you to handle:**\n\n*   **Manual Entry Needed:** We couldn't read `invoices/purchase_01.jpg` and `invoices/purchase_06.jpg` clearly enough. Please key in the invoice fields for these two documents.\n*   **Duplicate File:** `invoices/IMG_wa_02_copy.jpg` is identical to `invoices/purchase_02.jpg`. We have decided to discard the copy.\n*   **Invalid GSTIN:** The GSTIN on `invoices/purchase_02.jpg` (DARA AGENCIES) is invalid (the check digit should be S). We will book this invoice but will not claim GST credit on it.\n*   **Missing Credit:** RA/971 from Rachana Agencies (GST Rs 17998.20) is not in your GSTR-2B, likely because the supplier hasn't filed yet. We have decided to defer this credit to a later month.\n\nYour GSTR-1 and GSTR-3B files are ready to upload. Please review them before filing. Remember, Munshi prepares the returns, but a human must sign off and file them; we do not file on your behalf.\n\nBest regards,"
+  }
+}

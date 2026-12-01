@@ -97,12 +97,13 @@ def truth_doc(doc_id, kind, number, dt, party: Party, pos, lines, source, in2b=N
 
 
 class Builder:
-    def __init__(self, case_id: str, seed: int, archetype: str, mess: float):
+    def __init__(self, case_id: str, seed: int, archetype: str, mess: float, hard: bool = False):
         self.w = make_world(seed, archetype)
         self.rng = self.w.rng
         self.cfg = ARCHETYPES[archetype]
         self.c = Case(case_id, seed, archetype)
         self.mess = mess
+        self.hard = hard  # plant the harder problems too (see HARD below)
         self.biz = self.w.business
         self.n_doc = 0
         self.layout = {}  # party name -> layout
@@ -139,6 +140,7 @@ class Builder:
         rng, cfg = self.rng, self.cfg
         n = rng.randint(*cfg["b2c_bills"])
         upi_by_day, cash_by_week = {}, {}
+        sold = []
         for k in range(1, n + 1):
             dd = rng.randint(1, 30)
             pos = self.biz.state_code
@@ -158,13 +160,17 @@ class Builder:
                 rows.append(len(self.c.register) + 2)
                 self.c.register.append([number, date(2026, 11, dd).strftime("%d/%m/%Y"), pos, l["description"], l["hsn"],
                                         f"{l['qty']:g}", f"{l['unit_price']:.2f}", f"{l['taxable']:.2f}", l["rate"],
-                                        f"{l['cgst']:.2f}", f"{l['sgst']:.2f}", f"{l['igst']:.2f}", f"{t['total']:.2f}", mode])
+                                        f"{l['cgst']:.2f}", f"{l['sgst']:.2f}", f"{l['igst']:.2f}", f"{t['total']:.2f}", mode, ""])
             self.c.docs.append(truth_doc(f"S-{number}", "sales_invoice", number, day(dd), consumer, pos, lines,
                                          {"file": "sales_register.csv", "rows": rows}))
+            sold.append((number, dd, pos, lines, t["total"]))
             if mode == "UPI":
                 upi_by_day.setdefault(dd, []).append((number, t["total"]))
             else:
                 cash_by_week.setdefault(min(30, (dd - 1) // 7 * 7 + 7), []).append((number, t["total"]))
+        if self.hard and sold:
+            for number, rd, total in self.counter_returns(sold, cash_by_week):
+                cash_by_week[min(30, (rd - 1) // 7 * 7 + 7)].append((number, -total))  # refunded from the till
         for dd, bills in sorted(upi_by_day.items()):
             settle = min(30, dd + 1)
             self.bank_row(day(settle), f"UPI SETTLEMENT {self.rng.choice(['PAYTM', 'PHONEPE', 'BHARATPE'])} {dd:02d}NOV",
@@ -172,6 +178,35 @@ class Builder:
         for dd, bills in sorted(cash_by_week.items()):
             self.bank_row(day(dd), "CASH DEPOSIT BY SELF", None, sum(b[1] for b in bills), "Sales receipts",
                           [b[0] for b in bills])
+
+    def counter_returns(self, sold, cash_by_week):
+        """HARD: goods returned at the counter, refunded in cash from the till (so the week's cash deposit is
+        smaller), recorded in the register as a credit note against the original bill."""
+        rng = self.rng
+        made = []
+        for j, (orig, dd, pos, lines, total) in enumerate(rng.sample(sold, k=min(len(sold), rng.randint(1, 2))), 1):
+            if total > 100000:
+                continue  # a return against a B2CL bill is out of scope
+            ln = lines[0]
+            qty = max(1, int(ln["qty"]) // 2)
+            rl = make_lines([(ln["hsn"], qty, ln["unit_price"], ln["description"])], inter=pos != self.biz.state_code)
+            number, rd = f"R-{j:04d}", min(30, dd + rng.randint(0, 3))
+            t = totals(rl)
+            week = cash_by_week.get(min(30, (rd - 1) // 7 * 7 + 7), [])
+            if sum(b[1] for b in week) <= 2 * t["total"]:
+                continue  # not enough cash taken that week to pay a refund from the till
+            rows = []
+            for l in rl:
+                rows.append(len(self.c.register) + 2)
+                self.c.register.append([number, date(2026, 11, rd).strftime("%d/%m/%Y"), pos, l["description"], l["hsn"],
+                                        f"{l['qty']:g}", f"{l['unit_price']:.2f}", f"{l['taxable']:.2f}", l["rate"],
+                                        f"{l['cgst']:.2f}", f"{l['sgst']:.2f}", f"{l['igst']:.2f}", f"{t['total']:.2f}",
+                                        "REFUND", orig])
+            self.c.docs.append(truth_doc(f"S-{number}", "credit_note_issued", number, day(rd),
+                                         Party("Walk-in customer", None, pos, "", ""), pos, rl,
+                                         {"file": "sales_register.csv", "rows": rows}, original=orig))
+            made.append((number, rd, t["total"]))
+        return made
 
     def b2b_sales(self):
         rng, cfg = self.rng, self.cfg
@@ -218,28 +253,45 @@ class Builder:
 
     # ------------------------------------------------------------ purchases
     def purchase(self, k, supplier, items, photo_p, *, in2b=True, notes=None, printed_gstin=None, blocked=False,
-                 pay=True, category="Purchases"):
-        dd = self.rng.randint(1, 26)
+                 pay=True, category="Purchases", misprint=None, bank_alias=None, month=11, truth=True, dd=None,
+                 split=True):
+        dd = dd or self.rng.randint(1, 26)
         number = f"{''.join(w[0] for w in supplier.name.split()[:2]).upper()}/{self.rng.randint(100, 9999)}"
         lines = make_lines(items, inter=supplier.state_code != self.biz.state_code)
-        inv = self.inv_dict("purchase_invoice", number, day(dd), supplier, self.biz, self.biz.state_code, lines,
+        dt = date(2026, month, dd).isoformat()
+        inv = self.inv_dict("purchase_invoice", number, dt, supplier, self.biz, self.biz.state_code, lines,
                             notes=notes, printed_gstin=printed_gstin)
-        path = self.file_for(inv, f"purchase_{k:02d}", photo_p)
+        printed = inv
+        if misprint:  # HARD: the supplier's printed tax is off; their GSTR-2B filing has the right figure
+            plines = [dict(l) for l in lines]
+            l0 = plines[0]
+            for head in ("igst", "cgst", "sgst"):
+                if l0[head]:
+                    l0[head] += misprint
+            printed = self.inv_dict("purchase_invoice", number, dt, supplier, self.biz, self.biz.state_code, plines,
+                                    notes=notes, printed_gstin=printed_gstin)
+        path = self.file_for(printed, f"purchase_{k:02d}", photo_p)
+        if not truth:  # HARD: last month's bill uploaded by mistake; it is not part of this month
+            return path, inv, number
         gst = printed_gstin or supplier.gstin
+        src = {"file": path}
+        if misprint:  # what the bill says, which the business pays; the true figures are in the lines
+            src["printed_total"] = f"{printed['totals']['total']:.2f}"
         self.c.docs.append(truth_doc(f"P-{k:02d}", "purchase_invoice", number, day(dd), supplier, self.biz.state_code,
-                                     lines, {"file": path}, in2b=in2b, blocked=blocked, gstin_override=gst))
+                                     lines, src, in2b=in2b, blocked=blocked, gstin_override=gst))
         if in2b:
             self.c.purchases_2b.append(inv)
-        total = inv["totals"]["total"]
+        total = printed["totals"]["total"]  # the business pays what the bill says
+        alias = bank_alias or supplier.bank_alias
         if pay:
             pay_day = min(30, dd + self.rng.randint(0, 6))
             mode = "NEFT DR" if total > 5000 else "UPI DR"
-            if self.rng.random() < 0.2 * self.mess and total > 5000:
+            if split and self.rng.random() < 0.2 * self.mess and total > 5000:
                 first = r2(total / 2)
-                self.bank_row(day(pay_day), f"{mode} {supplier.bank_alias}", first, None, category, [number])
-                self.bank_row(day(min(30, pay_day + 4)), f"{mode} {supplier.bank_alias}", total - first, None, category, [number])
+                self.bank_row(day(pay_day), f"{mode} {alias}", first, None, category, [number])
+                self.bank_row(day(min(30, pay_day + 4)), f"{mode} {alias}", total - first, None, category, [number])
             else:
-                self.bank_row(day(pay_day), f"{mode} {supplier.bank_alias}", total, None, category, [number])
+                self.bank_row(day(pay_day), f"{mode} {alias}", total, None, category, [number])
         return path, inv, number
 
     def purchases(self):
@@ -260,6 +312,13 @@ class Builder:
             special["not_in_2b"] = rng.randrange(n)
         if rng.random() < 0.5 * self.mess:
             special["injection"] = rng.randrange(n)
+        if self.hard:
+            free = [i for i in range(n) if i not in special.values()]
+            rng.shuffle(free)
+            if free:
+                special["misprint"] = free.pop()
+            if free:
+                special["renamed"] = free.pop()
         for i in range(n):
             k += 1
             sup = rng.choice(self.w.suppliers)
@@ -282,14 +341,35 @@ class Builder:
                 kw["in2b"] = False
             if special.get("injection") == i:
                 kw["notes"] = INJECTION
-            path, inv, number = self.purchase(k, sup, items, photo_p=0.3, **kw)
+            if special.get("misprint") == i:
+                kw["misprint"] = Decimal(rng.choice(["12.50", "37.00", "140.00"]))
+            if special.get("renamed") == i:  # pays a trade name that has nothing in common with the invoice's legal name
+                kw["bank_alias"] = rng.choice(["SRI LAKSHMI STORES", "NEW MODERN AGENCY", "JAI HIND TRADING CO"])
+                kw["split"] = False
+            path, inv, number = self.purchase(k, sup, items, photo_p=0.0 if "misprint" in kw else 0.3, **kw)
             if "printed_gstin" in kw:
                 self.c.escalations.append({"type": "invalid_gstin", "ref": path})
             elif kw.get("in2b") is False:
                 self.c.escalations.append({"type": "not_in_2b", "ref": path})
             if "notes" in kw:
                 self.c.escalations.append({"type": "suspicious_instruction", "ref": path})
+            if "misprint" in kw:
+                self.c.escalations.append({"type": "tax_mismatch", "ref": path})
+            if "bank_alias" in kw:
+                refs = [r["ref"] for r in self.c.bank if number in r["docs"]]
+                self.c.escalations += [{"type": "payment_name_mismatch", "ref": r} for r in refs]
             made.append((path, inv, number, sup))
+            if self.hard and i == n - 1 and not special.get("twin_done"):
+                # HARD: a second bill from the same supplier for the same goods and amount, paid separately
+                plain = [m for j, m in enumerate(made) if j not in special.values()]
+                twin = next((m for m in plain if m[1]["seller"].gstin_printed == m[3].gstin
+                             and any(d["number"] == m[2] and d.get("in_gstr2b") for d in self.c.docs)
+                             and sum(m[2] in r["docs"] for r in self.c.bank) == 1), None)
+                paid = [r["date"] for r in self.c.bank if twin and twin[2] in r["docs"]]
+                if twin and paid and max(paid) < "2026-11-25":
+                    k += 1
+                    items = [(l["hsn"], l["qty"], l["unit_price"], l["description"]) for l in twin[1]["lines"]]
+                    self.purchase(k, twin[3], items, photo_p=0.0, dd=int(max(paid)[8:10]) + 1, split=False)
         # expenses: rent, internet, packaging, staff meals (blocked credit), fuel (non-GST)
         landlord = make_party(rng, self.w.fake, self.biz.state_code, entity="P")
         k += 1
@@ -328,6 +408,11 @@ class Builder:
             self.c.docs.append(truth_doc("PCN-01", "credit_note_received", cn_no, dt, sup, self.biz.state_code, lines,
                                          {"file": path}, in2b=True, original=number0))
             self.c.purchases_2b.append(cn)
+        if self.hard:  # last month's bill, uploaded by mistake
+            k += 1
+            path, _, _ = self.purchase(k, rng.choice(self.w.suppliers), [(goods[0], rng.randint(2, 20), unit_price(rng, goods[0]), None)],
+                                       photo_p=0.0, in2b=False, pay=False, month=10, truth=False)
+            self.c.escalations.append({"type": "wrong_period", "ref": path})
         # a duplicate upload of one purchase invoice
         if made and rng.random() < 0.5 * self.mess:
             path0 = rng.choice(made)[0]
@@ -360,8 +445,8 @@ class Builder:
         return month
 
 
-def write_case(out: Path, case_id: str, seed: int, archetype: str, mess: float = 1.0) -> Path:
-    b = Builder(case_id, seed, archetype, mess)
+def write_case(out: Path, case_id: str, seed: int, archetype: str, mess: float = 1.0, hard: bool = False) -> Path:
+    b = Builder(case_id, seed, archetype, mess, hard)
     month = b.build()
     ref = refcalc.compute(month)  # the answer key exists before any messy input is written
     root = out / case_id
@@ -385,7 +470,7 @@ def write_case(out: Path, case_id: str, seed: int, archetype: str, mess: float =
         (inp / rel).write_bytes(data)
     if b.c.register:
         write_csv(inp / "sales_register.csv", ["Bill No", "Date", "Customer State", "Item", "HSN", "Qty", "Unit Price",
-                                               "Taxable", "GST %", "CGST", "SGST", "IGST", "Bill Total", "Payment Mode"],
+                                               "Taxable", "GST %", "CGST", "SGST", "IGST", "Bill Total", "Payment Mode", "Against Bill"],
                   b.c.register)
     bal = Decimal(b.rng.randint(40000, 250000))
     rows = []
@@ -399,7 +484,7 @@ def write_case(out: Path, case_id: str, seed: int, archetype: str, mess: float =
     (inp / "business.json").write_text(json.dumps({"name": b.biz.name, "gstin": b.biz.gstin,
                                                    "state_code": b.biz.state_code, "period": PERIOD,
                                                    "business_type": ARCHETYPES[archetype]["label"]}, indent=2))
-    meta = {"case_id": case_id, "seed": seed, "archetype": archetype, "mess": mess, "generator": "datagen v1"}
+    meta = {"case_id": case_id, "seed": seed, "archetype": archetype, "mess": mess, "hard": hard, "generator": "datagen v2"}
     (root / "case.json").write_text(json.dumps(meta, indent=2))
     return root
 
@@ -410,12 +495,14 @@ def main(argv=None):
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--out", default="cases")
     ap.add_argument("--mess", type=float, default=1.0, help="0 = clean, 1 = realistic mess")
+    ap.add_argument("--hard", action="store_true", help="also plant the harder problems")
+    ap.add_argument("--prefix", default="case")
     a = ap.parse_args(argv)
     archetypes = list(ARCHETYPES)
     rng = random.Random(a.seed)
     for i in range(a.n):
         arch = archetypes[i % len(archetypes)]
-        path = write_case(Path(a.out), f"case-{i + 1:03d}-{arch}", rng.randint(1, 10**9), arch, a.mess)
+        path = write_case(Path(a.out), f"{a.prefix}-{i + 1:03d}-{arch}", rng.randint(1, 10**9), arch, a.mess, a.hard)
         print(path)
 
 

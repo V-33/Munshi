@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq_vision",
+  "model": "qwen/qwen3.8-27b",
+  "data": {
+    "title": "invoice",
+    "number": "RI/8791",
+    "date": "2026-11-25",
+    "seller_name": "ROUT INDUSTRIES",
+    "seller_gstin": "36IQFCY7110E3ZA",
+    "buyer_name": "Mangal Electronics",
+    "buyer_gstin": "36NPAFJ0151R2Z0",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Computer parts and accessories",
+        "hsn": "8473",
+        "qty": 93,
+        "uqc": "NOS",
+        "unit_price": 1290.5,
+        "taxable_value": 120016.5,
+        "rate_printed": "18",
+        "tax_printed": null
+      },
+      {
+        "description": "Television sets",
+        "hsn": "8528",
+        "qty": 4,
+        "uqc": "NOS",
+        "unit_price": 24973.4,
+        "taxable_value": 99893.6,
+        "rate_printed": "18",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 219910.1,
+      "igst": null,
+      "cgst": 19791.91,
+      "sgst": 19791.91,
+      "total": 259493.92
+    },
+    "notes": null,
+    "confidence": 0.95
+  }
+}

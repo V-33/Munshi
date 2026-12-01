@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "data": {
+    "title": "invoice",
+    "number": "SB/1772",
+    "date": "2026-11-04",
+    "seller_name": "SKYLINE BROADBAND PVT LTD",
+    "seller_gstin": "36LSBCO4578G3ZV",
+    "buyer_name": "ThreadLane Apparel",
+    "buyer_gstin": "36WNGFT8303E2ZW",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Broadband Nov 2026",
+        "hsn": "9984",
+        "qty": 1,
+        "uqc": "",
+        "unit_price": 1760.0,
+        "taxable_value": 1760.0,
+        "rate_printed": "18",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 1760.0,
+      "igst": null,
+      "cgst": 158.4,
+      "sgst": 158.4,
+      "total": 2076.8
+    },
+    "notes": null,
+    "confidence": 1.0
+  }
+}

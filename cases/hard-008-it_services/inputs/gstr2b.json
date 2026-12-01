@@ -1,0 +1,147 @@
+{
+  "data": {
+    "gstin": "33CJKFK6732X2ZR",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "33ONYCY6079T2ZL",
+          "trdnm": "Annapurna Marketing",
+          "inv": [
+            {
+              "inum": "AM/5715",
+              "typ": "R",
+              "dt": "25-11-2026",
+              "val": 1088.88,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 922.78,
+                  "igst": 0.0,
+                  "cgst": 83.05,
+                  "sgst": 83.05,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "19MGXCH4647U2ZE",
+          "trdnm": "Comar Distributors",
+          "inv": [
+            {
+              "inum": "CD/7441",
+              "typ": "R",
+              "dt": "18-11-2026",
+              "val": 72385.57,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 61343.7,
+                  "igst": 11041.87,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33FDXPT2353B1ZB",
+          "trdnm": "Pradhan Pvt Ltd",
+          "inv": [
+            {
+              "inum": "PP/390",
+              "typ": "R",
+              "dt": "16-11-2026",
+              "val": 35140.4,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 29780.0,
+                  "igst": 0.0,
+                  "cgst": 2680.2,
+                  "sgst": 2680.2,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33MRMCO2303V3ZL",
+          "trdnm": "Netlink Fibre Pvt Ltd",
+          "inv": [
+            {
+              "inum": "NF/749",
+              "typ": "R",
+              "dt": "06-11-2026",
+              "val": 2478.0,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2100.0,
+                  "igst": 0.0,
+                  "cgst": 189.0,
+                  "sgst": 189.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": [
+        {
+          "ctin": "33ONYCY6079T2ZL",
+          "trdnm": "Annapurna Marketing",
+          "nt": [
+            {
+              "ntnum": "CN-22",
+              "typ": "C",
+              "dt": "28-11-2026",
+              "val": 544.45,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 461.39,
+                  "igst": 0.0,
+                  "cgst": 41.53,
+                  "sgst": 41.53,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

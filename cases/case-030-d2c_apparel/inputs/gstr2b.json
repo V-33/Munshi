@@ -1,0 +1,243 @@
+{
+  "data": {
+    "gstin": "24NEPFV5718J3Z1",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "24MDUCA6542X1Z0",
+          "trdnm": "Om Agencies",
+          "inv": [
+            {
+              "inum": "OA/9729",
+              "typ": "R",
+              "dt": "01-11-2026",
+              "val": 23263.43,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 22155.65,
+                  "igst": 0.0,
+                  "cgst": 553.89,
+                  "sgst": 553.89,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "OA/8133",
+              "typ": "R",
+              "dt": "13-11-2026",
+              "val": 1999.74,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1694.7,
+                  "igst": 0.0,
+                  "cgst": 152.52,
+                  "sgst": 152.52,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33IAPCL6344K1ZV",
+          "trdnm": "Varty Wholesale",
+          "inv": [
+            {
+              "inum": "VW/1122",
+              "typ": "R",
+              "dt": "04-11-2026",
+              "val": 11596.18,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 11043.98,
+                  "igst": 552.2,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "VW/9941",
+              "typ": "R",
+              "dt": "14-11-2026",
+              "val": 13693.09,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 13041.04,
+                  "igst": 652.05,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "08JJBCF3686P2Z6",
+          "trdnm": "Ishaan Distributors",
+          "inv": [
+            {
+              "inum": "ID/9374",
+              "typ": "R",
+              "dt": "05-11-2026",
+              "val": 18783.18,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 17888.74,
+                  "igst": 894.44,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24LKMCL8871P2ZM",
+          "trdnm": "Ganesh Enterprises",
+          "inv": [
+            {
+              "inum": "GE/2929",
+              "typ": "R",
+              "dt": "17-11-2026",
+              "val": 24185.69,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 23033.99,
+                  "igst": 0.0,
+                  "cgst": 575.85,
+                  "sgst": 575.85,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24XQQPW8179G1ZB",
+          "trdnm": "Indrajit Industries",
+          "inv": [
+            {
+              "inum": "II/6604",
+              "typ": "R",
+              "dt": "25-11-2026",
+              "val": 48769.4,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 41330.0,
+                  "igst": 0.0,
+                  "cgst": 3719.7,
+                  "sgst": 3719.7,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24NDACE3154K1ZB",
+          "trdnm": "Skyline Broadband Pvt Ltd",
+          "inv": [
+            {
+              "inum": "SB/1385",
+              "typ": "R",
+              "dt": "12-11-2026",
+              "val": 2938.2,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2490.0,
+                  "igst": 0.0,
+                  "cgst": 224.1,
+                  "sgst": 224.1,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24XYWCC5154R3ZQ",
+          "trdnm": "Kota Caterers",
+          "inv": [
+            {
+              "inum": "KC/2397",
+              "typ": "R",
+              "dt": "23-11-2026",
+              "val": 1281.0,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1220.0,
+                  "igst": 0.0,
+                  "cgst": 30.5,
+                  "sgst": 30.5,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": []
+    }
+  }
+}

@@ -40,8 +40,9 @@ Munshi is the firm that takes them on. The routine work is done by agents; peopl
 
 **Escalation rules** (see [docs/gst-rules.md](docs/gst-rules.md)): invalid supplier GSTIN; purchase missing from
 GSTR-2B; payment over Rs 5,000 with no invoice; likely duplicate; unreadable document; printed tax off by more than
-Rs 1 a line; HSN outside our rate table; instruction-like text inside a document; a large swing in liability vs last
-month. Everything else closes on its own. A case cannot be finalised while a blocking item is open.
+Rs 1 a line (or a wrong grand total); a bill dated outside the month; a payment whose payee name matches no bill
+but whose amount equals exactly one unpaid bill; HSN outside our rate table; instruction-like text inside a document;
+a large swing in liability vs last month. Everything else closes on its own. A case cannot be finalised while a blocking item is open.
 
 **LLMs read and judge; code calculates.** The model may read an HSN code off an invoice; the rate always comes from
 [data/hsn_rates.csv](data/hsn_rates.csv), built from the CBIC rate notifications as amended from 22 Sept 2025.
@@ -55,7 +56,7 @@ make test         # all tests, in three tiers (each runs only if the one before 
                   #   make test-integration  stages fed perfect inputs, golden cases, calculators vs each other
                   #   make test-e2e          whole pipeline, verifier tamper tests, API
 make eval-stages  # score each agent alone, with perfect inputs from the answer keys
-make eval         # run all 20 committed cases, verify each, score against the answer keys
+make eval         # run all 50 committed cases, verify each, score against the answer keys
 make verify       # independently verify every filing produced by `make eval`
 make run CASE=case-001-kirana && make verify CASE=case-001-kirana
 ```
@@ -91,34 +92,42 @@ answer key, so any miss is that agent's own; see [evals/results/stages.md](evals
 (`make eval`), the agents run in sequence on the messy inputs, as a customer would use them.
 
 
-From `make eval` on the 20 committed cases (offline mode: no model calls; photos go to a person for keying).
-Full table: [evals/results/latest.md](evals/results/latest.md).
+From `make eval` on the 50 committed cases (30 normal months and 20 hard ones), in offline mode: no model calls,
+so every photo goes to a person for keying. Full table: [evals/results/latest.md](evals/results/latest.md).
 
-| Metric | Value |
-|---|---|
-| Returns exactly right (every GSTR-1 and GSTR-3B figure) | 100% (20/20) |
-| `make verify` passes | 100% |
-| Silent errors (a wrong figure nobody was asked about) | 0 |
-| Planted problems escalated to a human | 100% |
-| Escalations not in the answer key | 0 |
-| Bank matching precision / recall | 100% / 100% |
-| Human touches per case (incl. keying photos) | 5.5 |
-| Seconds per case | 0.24 |
+| Metric | All 50 | Normal 30 | Hard 20 |
+|---|---|---|---|
+| Returns exactly right (every GSTR-1 and GSTR-3B figure) | 100% (50/50) | 30/30 | 20/20 |
+| `make verify` passes | 100% | 30/30 | 20/20 |
+| Silent errors (a wrong figure nobody was asked about) | 0 | 0 | 0 |
+| Planted problems escalated to a human | 100% (185/185) | 75/75 | 110/110 |
+| Escalations not in the answer key | 0 | 0 | 0 |
+| Bank matching precision / recall (after review) | 100% / 100% | | |
+| Human touches per case (incl. keying photos) | 6.8 | 5.8 | 8.2 |
+| Seconds per case | 0.26 | | |
+
+The hard months add problems the normal ones don't have: a bill whose printed tax is wrong (the business pays the
+printed total, the supplier's GSTR-2B has the right one), last month's bill uploaded by mistake, goods returned at
+the shop counter and refunded from the till, a supplier paid under a trade name that shares nothing with the name on
+the bill, and two bills from one supplier for the same amount.
 
 **Read these numbers with care.** The digital invoices come from the generator's own two layouts, which the offline
 parser was written for, so extraction accuracy here says little about real invoices. Every photo is keyed in by the
 evaluation's stand-in reviewer (an "oracle" that answers from the answer key), and each of those counts as a human
-touch. Live-model runs, a benchmark on an open receipt dataset we did not create, and harder planted cases are next.
+touch. We wrote the handling for the hard problems after planting them, so the hard set shows the rules work as
+designed, not how Munshi does on problems nobody anticipated. Live-model runs and a benchmark on an open receipt
+dataset we did not create are next.
 
 ## Data
 
-* `cases/`: 20 synthetic business-months (4 archetypes: general store, online clothing seller, electronics and
-  repair shop, small IT services firm), regenerated with `make data` (seed 2026). Each has `inputs/` (what a customer
+* `cases/`: 50 synthetic business-months (4 archetypes: general store, online clothing seller, electronics and
+  repair shop, small IT services firm): 30 normal (`case-*`, seed 2026) and 20 hard (`hard-*`, seed 2027),
+  regenerated byte for byte with `make data`. Each has `inputs/` (what a customer
   would upload) and `answer_key/` (the true ledger, true returns, expected escalations, true bank matches).
 * Planted mess: phone-photo invoices (blur, skew, compression), two invoice layouts, Indian and western number
   formatting, typos in bank narrations, split payments, byte-identical duplicates, a supplier GSTIN with a bad check
   digit, purchases missing from GSTR-2B, a payment with no invoice, credit notes, blocked credit, non-GST fuel, and a
-  prompt-injection line inside an invoice.
+  prompt-injection line inside an invoice. The hard set adds the five problems listed under Eval results.
 * All names, addresses and GSTINs are generated (Faker, `en_IN`); GSTINs carry valid check digits on made-up PANs.
 
 **How real data would connect:** bank feeds through the Account Aggregator framework; invoices from an email or

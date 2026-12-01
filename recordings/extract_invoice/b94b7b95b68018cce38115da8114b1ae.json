@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "data": {
+    "title": "invoice",
+    "number": "INV/2627/0102",
+    "date": "2026-11-22",
+    "seller_name": "Mangal Electronics",
+    "seller_gstin": "36NPAFJ0151R2Z0",
+    "buyer_name": "Jani Wholesale",
+    "buyer_gstin": "36KADCC5112D3ZX",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Laptops and computers",
+        "hsn": "8471",
+        "qty": 4,
+        "uqc": "NOS",
+        "unit_price": 41840.0,
+        "taxable_value": 167360.0,
+        "rate_printed": "18",
+        "tax_printed": 30124.8
+      },
+      {
+        "description": "Air conditioners",
+        "hsn": "8415",
+        "qty": 2,
+        "uqc": "NOS",
+        "unit_price": 30800.0,
+        "taxable_value": 61600.0,
+        "rate_printed": "18",
+        "tax_printed": 11088.0
+      }
+    ],
+    "totals": {
+      "taxable": 228960.0,
+      "igst": null,
+      "cgst": 20606.4,
+      "sgst": 20606.4,
+      "total": 270172.8
+    },
+    "notes": null,
+    "confidence": 0.95
+  }
+}

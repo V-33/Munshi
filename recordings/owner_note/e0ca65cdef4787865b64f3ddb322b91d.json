@@ -1,0 +1,8 @@
+{
+  "task": "owner_note",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "note": "## Gokhale General Store \u2013 GST update for November 2026\n\n**You owe Rs\u202f0.00 in GST this month** (IGST\u202f0.00, CGST\u202f0.00, SGST\u202f0.00).\n\n- Input tax credit used: IGST\u202f309.75, CGST\u202f3,499.00, SGST\u202f3,499.00.\n- Rs\u202f140.18 of credit is waiting for your suppliers to file; it has not been claimed yet.\n- Rs\u202f4,586.33 of unused credit will carry forward to next month.\n\n### Decisions made this month\n- The GSTIN **27ESSCV4002F1ZO** on the invoice *purchase_04.pdf* (Shree Enterprises) is not valid (the check digit should be 6). The input tax credit cannot be claimed on this invoice. **Book it without claiming GST credit.**\n\nThe GSTR\u20111 and GSTR\u20113B files are ready for you to review. Munshi prepares the returns, and a person signs them off, but they are not filed automatically. Please take a look and sign off when you\u2019re ready."
+  }
+}

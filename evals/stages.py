@@ -34,7 +34,8 @@ def truth_doc_to_extracted(d: dict, business: dict, payment_mode: str | None = N
         "place_of_supply": d["place_of_supply"], "original_number": d.get("original_number"),
         "lines": [{"description": l["description"], "hsn": l["hsn"], "qty": l["qty"], "uqc": l["uqc"],
                    "taxable_value": l["taxable_value"], "rate_printed": l["rate"]} for l in d["lines"]],
-        "method": "truth", "payment_mode": payment_mode})
+        "method": "truth", "payment_mode": payment_mode,
+        "totals": {"total": d["source"].get("printed_total")}})
 
 
 def _total(d: dict, business_state: str) -> Decimal:
@@ -110,7 +111,10 @@ def stage_reconciliation(case: Path) -> Counter:
             mode[n] = "UPI" if "UPI SETTLEMENT" in nar else "CASH" if "CASH DEPOSIT" in nar else None
     recs = []
     for d in month["documents"]:
-        x = truth_doc_to_extracted(d, biz, mode.get(d["number"]))
+        m = mode.get(d["number"])
+        if m == "CASH" and d["kind"] == "credit_note_issued":
+            m = "REFUND"  # a counter return paid back from the till
+        x = truth_doc_to_extracted(d, biz, m)
         account = "Sales" if d["kind"].startswith("sales") else categorise.doc_account(x, "purchase")
         recs.append({"doc": x, "kind": d["kind"], "total": _total(d, biz["state_code"]), "account": account,
                      "register": d["source"]["file"] == "sales_register.csv", "truth": d})
@@ -118,11 +122,15 @@ def stage_reconciliation(case: Path) -> Counter:
     reconcile.match_party_payments(bank, [r for r in recs if r["kind"] == "sales_invoice" and not r["register"]], "in")
     reconcile.match_party_payments(bank, [r for r in recs if r["kind"] == "purchase_invoice"], "out")
     c = Counter()
+    bills = [r for r in recs if r["kind"] == "purchase_invoice"]
     for t in bank:
         want, have = set(bank_truth[t.ref]["docs"]), set(t.matched_docs)
         c["tp"] += bool(want) and have == want
         c["fp"] += bool(have) and have != want
         c["fn"] += bool(want) and have != want
+        if want and not have:  # not matched on its own: would the pipeline put the right bill to a person?
+            cands = reconcile.unpaid_with_amount(t, bills)
+            c["fn_offered"] += [r["doc"].number for r in cands] == sorted(want)
     twob = intake.load_gstr2b(case / "inputs" / "gstr2b.json")
     purchases = [r for r in recs if r["kind"] in ("purchase_invoice", "credit_note_received")]
     reconcile.match_2b(purchases, twob)
@@ -169,8 +177,11 @@ def report(t: dict) -> str:
         rows.append(("Large unexplained payments sent to a person", f"{c.get('would_escalate', 0)}/{c.get('must_escalate', 0)}"))
     if "reconciliation" in t:
         r = t["reconciliation"]
-        rows.append(("Bank matching precision / recall",
+        rows.append(("Bank matching precision / recall (automatic)",
                      f"{pct(r['tp'], r['tp'] + r['fp'])}% / {pct(r['tp'], r['tp'] + r['fn'])}%"))
+        if r.get("fn"):
+            rows.append(("Unmatched payments where the right bill is put to a person",
+                         f"{r.get('fn_offered', 0)}/{r['fn']} (the payee was paid under another trade name)"))
         rows.append(("GSTR-2B matching", f"{pct(r['2b_ok'], r['2b_total'])}% of {r['2b_total']}"))
     if "tax" in t:
         rows.append(("Tax tool on the true ledger", f"{t['tax']['exact']}/{t['tax']['total']} exact"))

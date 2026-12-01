@@ -75,6 +75,10 @@ class Case:
         self.review[iid] = item
         return item
 
+    def _open(self, iid: str) -> bool:
+        it = self.review.get(iid)
+        return bool(it and it.status == "open")
+
     def answer(self, iid: str) -> str | None:
         it = self.review.get(iid)
         return it.answer if it and it.status == "resolved" else None
@@ -186,6 +190,7 @@ class Case:
         supplier_state = biz["state_code"] if rec["direction"] == "sales" else (party_gstin or "")[:2] or pos
         inter = supplier_state != pos
         total = Decimal(0)
+        line_flagged = False
         for i, ln in enumerate(d.lines):
             r = lookup(ln.hsn)
             if r is None:
@@ -202,6 +207,7 @@ class Case:
             i_, c_, s_ = tax.line_tax(tax.to_paise(ln.taxable_value), Fraction(rate), inter) if rate not in ("0", "NONGST") else (0, 0, 0)
             line_tax = Decimal(i_ + c_ + s_) / 100
             if ln.tax_printed is not None and abs(ln.tax_printed - line_tax) > PRINTED_TAX_TOLERANCE:
+                line_flagged = True
                 self.ask("tax_mismatch", f"{ref}#{i + 1}", f"{ref} line {i + 1} prints tax {ln.tax_printed}, "
                          f"but {rate}% of {ln.taxable_value} is {line_tax}.",
                          [("computed", "Use the computed tax"), ("exclude", "Leave this line out")], "computed",
@@ -210,6 +216,12 @@ class Case:
         rec["total"] = total
         if d.totals.total is not None and abs(d.totals.total - total) > PRINTED_TAX_TOLERANCE * max(1, len(d.lines)):
             rec["flags"].append(f"printed total {d.totals.total} differs from computed {total}")
+            if not line_flagged and not rec["key"].startswith("register:"):
+                # Many bills print tax only as a total per rate, so the error shows up in the grand total.
+                self.ask("tax_mismatch", ref, f"{ref} totals Rs {d.totals.total}, but its lines at the scheduled rates "
+                         f"come to Rs {total}. The printed tax looks wrong.",
+                         [("computed", "Use the computed tax"), ("discard", "Leave this bill out")], "computed",
+                         impact=float(abs(d.totals.total - total)), refs=[ref])
         if party_gstin:
             ok, why = gstin_mod.validate(party_gstin)
             if not ok:
@@ -230,7 +242,8 @@ class Case:
         seen = {}
         for rec in self.active():
             d = rec["doc"]
-            if self.answer(f"invalid_gstin:{d.file}") == "discard" or self.answer(f"suspicious_instruction:{d.file}") == "discard":
+            if self.answer(f"invalid_gstin:{d.file}") == "discard" or self.answer(f"suspicious_instruction:{d.file}") == "discard" \
+                    or self.answer(f"wrong_period:{d.file}") == "discard" or self.answer(f"tax_mismatch:{d.file}") == "discard":
                 rec["status"] = "discarded"
                 continue
             self._check_doc(rec)
@@ -252,10 +265,13 @@ class Case:
     def step_reconcile(self):
         for t in self.bank:
             t.matched_docs, t.category, t.match_note = [], None, None
+        for rec in self.active():
+            rec.pop("paid_via", None)
         sales = self.active("sales")
         reconcile.match_b2c_receipts(self.bank, [r for r in sales if r["key"].startswith("register:")])
         reconcile.match_party_payments(self.bank, [r for r in sales if r["kind"] == "sales_invoice" and not r["key"].startswith("register:")], "in")
-        purchases = [r for r in self.active("purchase")]
+        # a bill dated outside the month waits for its own question before anything else is asked about it
+        purchases = [r for r in self.active("purchase") if not self._open(f"wrong_period:{r['doc'].file}")]
         reconcile.match_party_payments(self.bank, [r for r in purchases if r["kind"] == "purchase_invoice"], "out")
         reconcile.match_2b(purchases, self.gstr2b)
         for rec in purchases:
@@ -274,8 +290,32 @@ class Case:
         # Ask about bank lines only once every document is readable: a photo keyed in later may explain a payment.
         docs_pending = any(i.type in ("unreadable_document", "duplicate") and i.status == "open" for i in self.review.values())
         raised = set()
+        bills = [r for r in purchases if r["kind"] == "purchase_invoice"]
+        for t in self.bank:
+            if t.matched_docs or t.withdrawal <= 0:
+                continue
+            cands = reconcile.unpaid_with_amount(t, bills)
+            if len(cands) != 1:
+                continue
+            rec = cands[0]
+            d = rec["doc"]
+            iid = f"payment_name_mismatch:{t.ref}"
+            raised.add(iid)
+            if docs_pending:
+                continue
+            self.ask("payment_name_mismatch", t.ref, f"Rs {t.withdrawal} paid on {t.date} to '{t.narration}' is exactly the "
+                     f"amount of {d.number} from {d.seller_name}, but the names do not match. Is this the payment for that bill?",
+                     [("match", f"Yes, it pays {d.number}"), ("no", "No, it is something else")], "match",
+                     impact=float(t.withdrawal), confidence=0.7, refs=[t.ref, d.file], payload={"doc": d.number})
+            if self.answer(iid) == "match":
+                t.matched_docs, t.category = [d.number], rec["account"]
+                t.match_note = f"payment for {d.number} (payee name confirmed by reviewer)"
+                rec["paid_via"] = [t.ref]
         for t in self.bank:
             if t.matched_docs:
+                continue
+            if f"payment_name_mismatch:{t.ref}" in raised and self.answer(f"payment_name_mismatch:{t.ref}") != "no":
+                t.category, t.match_note = "Suspense", "waiting for the reviewer to confirm the payee"
                 continue
             acct, conf, why = categorise.categorise_bank_line(t)
             t.category, t.match_note = acct, why
@@ -295,7 +335,7 @@ class Case:
             elif acct == "Unidentified":
                 t.category = "Sundry expenses" if t.withdrawal else "Unidentified receipts"
         for iid, item in self.review.items():  # a question whose cause has gone away is withdrawn, not left hanging
-            if item.type == "payment_without_invoice" and iid not in raised:
+            if item.type in ("payment_without_invoice", "payment_name_mismatch") and iid not in raised:
                 item.status = "withdrawn"
         self.log("reconcile", f"{sum(1 for t in self.bank if t.matched_docs)} of {len(self.bank)} bank lines matched")
 

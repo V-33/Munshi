@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq_vision",
+  "model": "qwen/qwen3.8-27b",
+  "data": {
+    "title": "invoice",
+    "number": "DA/3468",
+    "date": "2026-11-22",
+    "seller_name": "DARA AGENCIES",
+    "seller_gstin": "29VYNCD4996I3ZP",
+    "buyer_name": "Buch Tech Solutions",
+    "buyer_gstin": "29VBOFR44476Y3ZT",
+    "place_of_supply": "29",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Laptops and computers",
+        "hsn": "8471",
+        "qty": 2,
+        "uqc": "NOS",
+        "unit_price": 55031.4,
+        "taxable_value": 110062.8,
+        "rate_printed": "18",
+        "tax_printed": null
+      },
+      {
+        "description": "Computer parts and accessories",
+        "hsn": "8473",
+        "qty": 1,
+        "uqc": "NOS",
+        "unit_price": 2640.6,
+        "taxable_value": 2640.6,
+        "rate_printed": "18",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 112703.4,
+      "igst": null,
+      "cgst": 10143.3,
+      "sgst": 10143.3,
+      "total": 132990.0
+    },
+    "notes": null,
+    "confidence": 0.95
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "data": {
+    "title": "invoice",
+    "number": "KI/5548",
+    "date": "2026-11-06",
+    "seller_name": "Kapadia Industries",
+    "seller_gstin": "36WTUCM3844U3ZH",
+    "buyer_name": "Parmar General Store",
+    "buyer_gstin": "33NGBPF1737Z1ZI",
+    "place_of_supply": "33",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Hair oil and shampoo",
+        "hsn": "3305",
+        "qty": 20,
+        "uqc": "BTL",
+        "unit_price": 108.02,
+        "taxable_value": 2160.4,
+        "rate_printed": "5",
+        "tax_printed": 108.02
+      },
+      {
+        "description": "Dried pulses",
+        "hsn": "0713",
+        "qty": 22,
+        "uqc": "KGS",
+        "unit_price": 97.84,
+        "taxable_value": 2152.48,
+        "rate_printed": "0",
+        "tax_printed": 0.0
+      }
+    ],
+    "totals": {
+      "taxable": 4312.88,
+      "igst": 108.02,
+      "cgst": null,
+      "sgst": null,
+      "total": 4420.9
+    },
+    "notes": null,
+    "confidence": 0.95
+  }
+}

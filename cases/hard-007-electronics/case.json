@@ -1,0 +1,8 @@
+{
+  "case_id": "hard-007-electronics",
+  "seed": 346261955,
+  "archetype": "electronics",
+  "mess": 1.0,
+  "hard": true,
+  "generator": "datagen v2"
+}

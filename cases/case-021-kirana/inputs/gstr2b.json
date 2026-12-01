@@ -1,0 +1,284 @@
+{
+  "data": {
+    "gstin": "33PAGPG2738N3Z5",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "33GXQCV0875X2ZK",
+          "trdnm": "Pau Agencies",
+          "inv": [
+            {
+              "inum": "PA/8287",
+              "typ": "R",
+              "dt": "17-11-2026",
+              "val": 8276.58,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 7882.46,
+                  "igst": 0.0,
+                  "cgst": 197.06,
+                  "sgst": 197.06,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "PA/8307",
+              "typ": "R",
+              "dt": "14-11-2026",
+              "val": 4730.66,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 40.0,
+                  "txval": 1497.5,
+                  "igst": 0.0,
+                  "cgst": 299.5,
+                  "sgst": 299.5,
+                  "cess": 0.0
+                },
+                {
+                  "num": 2,
+                  "rt": 5.0,
+                  "txval": 2508.72,
+                  "igst": 0.0,
+                  "cgst": 62.72,
+                  "sgst": 62.72,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33TXDCT5592J2Z6",
+          "trdnm": "Balaji Traders",
+          "inv": [
+            {
+              "inum": "BT/7884",
+              "typ": "R",
+              "dt": "08-11-2026",
+              "val": 5310.81,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 5057.91,
+                  "igst": 0.0,
+                  "cgst": 126.45,
+                  "sgst": 126.45,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "BT/984",
+              "typ": "R",
+              "dt": "09-11-2026",
+              "val": 7621.42,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 3722.5,
+                  "igst": 0.0,
+                  "cgst": 93.06,
+                  "sgst": 93.06,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33AKOCU8277A1ZJ",
+          "trdnm": "Lal & Sons",
+          "inv": [
+            {
+              "inum": "L&/1049",
+              "typ": "R",
+              "dt": "02-11-2026",
+              "val": 4165.56,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 3967.2,
+                  "igst": 0.0,
+                  "cgst": 99.18,
+                  "sgst": 99.18,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24TQOCP8580C1ZQ",
+          "trdnm": "Triya Distributors",
+          "inv": [
+            {
+              "inum": "TD/9731",
+              "typ": "R",
+              "dt": "07-11-2026",
+              "val": 3284.64,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": []
+            },
+            {
+              "inum": "TD/1572",
+              "typ": "R",
+              "dt": "17-11-2026",
+              "val": 10670.35,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 40.0,
+                  "txval": 7621.68,
+                  "igst": 3048.67,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "TD/6366",
+              "typ": "R",
+              "dt": "19-11-2026",
+              "val": 4046.57,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 3429.3,
+                  "igst": 617.27,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33VQHPV4221B1ZN",
+          "trdnm": "Sagar Industries",
+          "inv": [
+            {
+              "inum": "SI/5022",
+              "typ": "R",
+              "dt": "24-11-2026",
+              "val": 43317.8,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 36710.0,
+                  "igst": 0.0,
+                  "cgst": 3303.9,
+                  "sgst": 3303.9,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33DIJCT2923R3Z8",
+          "trdnm": "Netlink Fibre Pvt Ltd",
+          "inv": [
+            {
+              "inum": "NF/8234",
+              "typ": "R",
+              "dt": "12-11-2026",
+              "val": 2879.2,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2440.0,
+                  "igst": 0.0,
+                  "cgst": 219.6,
+                  "sgst": 219.6,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33DTQCF3910Z1ZI",
+          "trdnm": "Kapadia Caterers",
+          "inv": [
+            {
+              "inum": "KC/2596",
+              "typ": "R",
+              "dt": "19-11-2026",
+              "val": 1596.0,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1520.0,
+                  "igst": 0.0,
+                  "cgst": 38.0,
+                  "sgst": 38.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": []
+    }
+  }
+}

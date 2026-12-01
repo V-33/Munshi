@@ -1,0 +1,115 @@
+[
+  {
+    "ref": "N9145069580",
+    "category": "Receipt from customer",
+    "docs": [
+      "INV/2627/0106"
+    ]
+  },
+  {
+    "ref": "U4749869371",
+    "category": "Fuel",
+    "docs": [
+      "CF/1810"
+    ]
+  },
+  {
+    "ref": "N2191658629",
+    "category": "Purchases",
+    "docs": [
+      "JT/3303"
+    ]
+  },
+  {
+    "ref": "N7753470420",
+    "category": "Purchases",
+    "docs": [
+      "DP/8842"
+    ]
+  },
+  {
+    "ref": "U1404801110",
+    "category": "Internet and phone",
+    "docs": [
+      "SB/3895"
+    ]
+  },
+  {
+    "ref": "N3457362183",
+    "category": "Rent",
+    "docs": [
+      "BA/6626"
+    ]
+  },
+  {
+    "ref": "U4291835219",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0001"
+    ]
+  },
+  {
+    "ref": "U9037307518",
+    "category": "Drawings",
+    "docs": []
+  },
+  {
+    "ref": "U7427165343",
+    "category": "Purchases - no invoice",
+    "docs": []
+  },
+  {
+    "ref": "N2253263680",
+    "category": "Purchases",
+    "docs": [
+      "PS/2467"
+    ]
+  },
+  {
+    "ref": "N7685100909",
+    "category": "Receipt from customer",
+    "docs": [
+      "INV/2627/0102"
+    ]
+  },
+  {
+    "ref": "N8261957346",
+    "category": "Receipt from customer",
+    "docs": [
+      "INV/2627/0105"
+    ]
+  },
+  {
+    "ref": "N6452691362",
+    "category": "Purchases",
+    "docs": [
+      "PS/2467"
+    ]
+  },
+  {
+    "ref": "N9152779715",
+    "category": "Receipt from customer",
+    "docs": [
+      "INV/2627/0103"
+    ]
+  },
+  {
+    "ref": "N0454773828",
+    "category": "Receipt from customer",
+    "docs": [
+      "INV/2627/0103"
+    ]
+  },
+  {
+    "ref": "N8236911910",
+    "category": "Receipt from customer",
+    "docs": [
+      "INV/2627/0101"
+    ]
+  },
+  {
+    "ref": "U6177167837",
+    "category": "Bank charges",
+    "docs": []
+  }
+]

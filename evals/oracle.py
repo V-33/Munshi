@@ -64,6 +64,8 @@ class Oracle:
                 a = "drawings" if cat == "Drawings" else "expense_no_itc"
             elif it.type == "invalid_gstin":
                 a = "no_itc"
+            elif it.type == "payment_name_mismatch":
+                a = "match" if self.bank.get(ref, {}).get("docs") == [it.payload["doc"]] else "no"
             elif it.type == "wrong_period":
                 a = "keep" if ref in self.by_file else "discard"
             answers.append({"id": it.id, "answer": a, "payload": payload, "by": "oracle"})

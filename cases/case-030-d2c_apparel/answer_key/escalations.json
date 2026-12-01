@@ -1,0 +1,10 @@
+[
+  {
+    "type": "invalid_gstin",
+    "ref": "invoices/purchase_03.jpg"
+  },
+  {
+    "type": "duplicate",
+    "ref": "invoices/IMG_wa_02_copy.pdf"
+  }
+]

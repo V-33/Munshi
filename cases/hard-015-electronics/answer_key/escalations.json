@@ -1,0 +1,30 @@
+[
+  {
+    "type": "payment_name_mismatch",
+    "ref": "N1269574077"
+  },
+  {
+    "type": "not_in_2b",
+    "ref": "invoices/purchase_06.pdf"
+  },
+  {
+    "type": "suspicious_instruction",
+    "ref": "invoices/purchase_07.pdf"
+  },
+  {
+    "type": "tax_mismatch",
+    "ref": "invoices/purchase_09.pdf"
+  },
+  {
+    "type": "invalid_gstin",
+    "ref": "invoices/purchase_10.pdf"
+  },
+  {
+    "type": "wrong_period",
+    "ref": "invoices/purchase_15.pdf"
+  },
+  {
+    "type": "payment_without_invoice",
+    "ref": "U2791934269"
+  }
+]

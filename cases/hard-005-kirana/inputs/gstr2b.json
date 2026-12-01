@@ -1,0 +1,363 @@
+{
+  "data": {
+    "gstin": "29VFGPA6586W3ZO",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "29HWYCT4451J2Z0",
+          "trdnm": "Nori Suppliers",
+          "inv": [
+            {
+              "inum": "NS/2272",
+              "typ": "R",
+              "dt": "18-11-2026",
+              "val": 7122.96,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 6783.76,
+                  "igst": 0.0,
+                  "cgst": 169.6,
+                  "sgst": 169.6,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "NS/3242",
+              "typ": "R",
+              "dt": "20-11-2026",
+              "val": 7122.96,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 6783.76,
+                  "igst": 0.0,
+                  "cgst": 169.6,
+                  "sgst": 169.6,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29VCGCU5579I2ZV",
+          "trdnm": "Nath Industries",
+          "inv": [
+            {
+              "inum": "NI/4506",
+              "typ": "R",
+              "dt": "17-11-2026",
+              "val": 6341.84,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 2076.8,
+                  "igst": 0.0,
+                  "cgst": 51.92,
+                  "sgst": 51.92,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "NI/6037",
+              "typ": "R",
+              "dt": "14-11-2026",
+              "val": 4330.91,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 4124.67,
+                  "igst": 0.0,
+                  "cgst": 103.12,
+                  "sgst": 103.12,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "NI/5491",
+              "typ": "R",
+              "dt": "19-11-2026",
+              "val": 4067.47,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 3873.77,
+                  "igst": 0.0,
+                  "cgst": 96.85,
+                  "sgst": 96.85,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "32QXSCB0980O1ZF",
+          "trdnm": "Ganesh Enterprises",
+          "inv": [
+            {
+              "inum": "GE/5012",
+              "typ": "R",
+              "dt": "25-11-2026",
+              "val": 3745.75,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 40.0,
+                  "txval": 1052.25,
+                  "igst": 420.9,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                },
+                {
+                  "num": 2,
+                  "rt": 5.0,
+                  "txval": 2164.38,
+                  "igst": 108.22,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "GE/7187",
+              "typ": "R",
+              "dt": "09-11-2026",
+              "val": 3580.04,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 3409.56,
+                  "igst": 170.48,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29UYVCF0570X1ZD",
+          "trdnm": "Balaji Wholesale",
+          "inv": [
+            {
+              "inum": "BW/3577",
+              "typ": "R",
+              "dt": "18-11-2026",
+              "val": 6356.95,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 6054.23,
+                  "igst": 0.0,
+                  "cgst": 151.36,
+                  "sgst": 151.36,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "09RFVCZ8720L3ZF",
+          "trdnm": "Shree Distributors",
+          "inv": [
+            {
+              "inum": "SD/4332",
+              "typ": "R",
+              "dt": "23-11-2026",
+              "val": 6779.5,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 3278.8,
+                  "igst": 163.94,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "SD/9981",
+              "typ": "R",
+              "dt": "18-11-2026",
+              "val": 7737.26,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 7368.82,
+                  "igst": 368.44,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "SD/2523",
+              "typ": "R",
+              "dt": "01-11-2026",
+              "val": 2718.53,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2303.84,
+                  "igst": 414.69,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29MINCG1775B3ZM",
+          "trdnm": "Lipika Pvt Ltd",
+          "inv": [
+            {
+              "inum": "LP/6327",
+              "typ": "R",
+              "dt": "24-11-2026",
+              "val": 4817.45,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 4588.05,
+                  "igst": 0.0,
+                  "cgst": 114.7,
+                  "sgst": 114.7,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29WIIPK9720S1ZO",
+          "trdnm": "Dar Traders",
+          "inv": [
+            {
+              "inum": "DT/6176",
+              "typ": "R",
+              "dt": "17-11-2026",
+              "val": 28744.8,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 24360.0,
+                  "igst": 0.0,
+                  "cgst": 2192.4,
+                  "sgst": 2192.4,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29HKICN4636X3ZE",
+          "trdnm": "Skyline Broadband Pvt Ltd",
+          "inv": [
+            {
+              "inum": "SB/6547",
+              "typ": "R",
+              "dt": "18-11-2026",
+              "val": 2206.6,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1870.0,
+                  "igst": 0.0,
+                  "cgst": 168.3,
+                  "sgst": 168.3,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": []
+    }
+  }
+}

@@ -89,7 +89,9 @@ def load_register(path: Path, business: dict) -> list[ExtractedDoc]:
                                taxable_value=Decimal(r["Taxable"]), rate_printed=r["GST %"],
                                tax_printed=Decimal(r["CGST"]) + Decimal(r["SGST"]) + Decimal(r["IGST"]))
                  for _, r in rows]
+        against = (first.get("Against Bill") or "").strip()  # a counter return refunded against an earlier bill
         docs.append(ExtractedDoc(
+            title="credit_note" if against else "invoice", original_number=against or None,
             file=f"{path.name}#rows={','.join(str(n) for n, _ in rows)}", number=number, date=dt,
             seller_name=business["name"], seller_gstin=business["gstin"], buyer_name="Walk-in customer",
             place_of_supply=first.get("Customer State") or business["state_code"], lines=lines,

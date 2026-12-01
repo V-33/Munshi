@@ -1,0 +1,195 @@
+{
+  "data": {
+    "gstin": "24DDSFI4232T1ZE",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "27JWGCJ1397R1Z8",
+          "trdnm": "Sai Distributors",
+          "inv": [
+            {
+              "inum": "SD/2377",
+              "typ": "R",
+              "dt": "12-11-2026",
+              "val": 79968.01,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 67769.5,
+                  "igst": 12198.51,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24PHWCP9715M1ZP",
+          "trdnm": "Sagar Pvt Ltd",
+          "inv": [
+            {
+              "inum": "SP/9470",
+              "typ": "R",
+              "dt": "25-11-2026",
+              "val": 86849.42,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 73601.2,
+                  "igst": 0.0,
+                  "cgst": 6624.11,
+                  "sgst": 6624.11,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24WMTCY9780U2ZB",
+          "trdnm": "Bobal Marketing",
+          "inv": [
+            {
+              "inum": "BM/9971",
+              "typ": "R",
+              "dt": "17-11-2026",
+              "val": 75570.98,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 64043.2,
+                  "igst": 0.0,
+                  "cgst": 5763.89,
+                  "sgst": 5763.89,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "BM/6898",
+              "typ": "R",
+              "dt": "20-11-2026",
+              "val": 75570.98,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 64043.2,
+                  "igst": 0.0,
+                  "cgst": 5763.89,
+                  "sgst": 5763.89,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24UWLPJ8203Y2Z1",
+          "trdnm": "Wahab Marketing",
+          "inv": [
+            {
+              "inum": "WM/5480",
+              "typ": "R",
+              "dt": "10-11-2026",
+              "val": 50079.2,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 42440.0,
+                  "igst": 0.0,
+                  "cgst": 3819.6,
+                  "sgst": 3819.6,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24HXRCM0549Y3ZS",
+          "trdnm": "Skyline Broadband Pvt Ltd",
+          "inv": [
+            {
+              "inum": "SB/9734",
+              "typ": "R",
+              "dt": "23-11-2026",
+              "val": 1970.6,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1670.0,
+                  "igst": 0.0,
+                  "cgst": 150.3,
+                  "sgst": 150.3,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24QXVCT7651K2ZS",
+          "trdnm": "Das Caterers",
+          "inv": [
+            {
+              "inum": "DC/4581",
+              "typ": "R",
+              "dt": "19-11-2026",
+              "val": 820.58,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 781.5,
+                  "igst": 0.0,
+                  "cgst": 19.54,
+                  "sgst": 19.54,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": []
+    }
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "data": {
+    "gstin": "27AHTFY5158D3Z6",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "33AIRCQ3813I2ZQ",
+          "trdnm": "Yashawini Distributors",
+          "inv": [
+            {
+              "inum": "YD/5452",
+              "typ": "R",
+              "dt": "25-11-2026",
+              "val": 42815.59,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 36284.4,
+                  "igst": 6531.19,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "YD/9516",
+              "typ": "R",
+              "dt": "18-11-2026",
+              "val": 51049.28,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 43262.1,
+                  "igst": 7787.18,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27JYQCY1542P1ZW",
+          "trdnm": "Ronith Marketing",
+          "inv": [
+            {
+              "inum": "RM/7600",
+              "typ": "R",
+              "dt": "26-11-2026",
+              "val": 37732.86,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 31977.0,
+                  "igst": 0.0,
+                  "cgst": 2877.93,
+                  "sgst": 2877.93,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27FBZPJ4692A3Z2",
+          "trdnm": "Sathvik Traders",
+          "inv": [
+            {
+              "inum": "ST/2598",
+              "typ": "R",
+              "dt": "02-11-2026",
+              "val": 47731.0,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 40450.0,
+                  "igst": 0.0,
+                  "cgst": 3640.5,
+                  "sgst": 3640.5,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27LCVCO3313L1ZJ",
+          "trdnm": "Skyline Broadband Pvt Ltd",
+          "inv": [
+            {
+              "inum": "SB/7012",
+              "typ": "R",
+              "dt": "17-11-2026",
+              "val": 2867.4,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2430.0,
+                  "igst": 0.0,
+                  "cgst": 218.7,
+                  "sgst": 218.7,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27FZWCZ7294Y2ZN",
+          "trdnm": "Nagar Caterers",
+          "inv": [
+            {
+              "inum": "NC/1200",
+              "typ": "R",
+              "dt": "03-11-2026",
+              "val": 402.41,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 383.25,
+                  "igst": 0.0,
+                  "cgst": 9.58,
+                  "sgst": 9.58,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": []
+    }
+  }
+}

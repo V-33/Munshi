@@ -1,0 +1,264 @@
+{
+  "data": {
+    "gstin": "07LXGFH2697K3Z9",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "07UEUCN3241W1ZL",
+          "trdnm": "Devan & Sons",
+          "inv": [
+            {
+              "inum": "D&/9895",
+              "typ": "R",
+              "dt": "22-11-2026",
+              "val": 330975.04,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 280487.3,
+                  "igst": 0.0,
+                  "cgst": 25243.87,
+                  "sgst": 25243.87,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "D&/2336",
+              "typ": "R",
+              "dt": "08-11-2026",
+              "val": 144640.86,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 122577.0,
+                  "igst": 0.0,
+                  "cgst": 11031.93,
+                  "sgst": 11031.93,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "D&/654",
+              "typ": "R",
+              "dt": "22-11-2026",
+              "val": 311717.06,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 264167.0,
+                  "igst": 0.0,
+                  "cgst": 23775.03,
+                  "sgst": 23775.03,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "32WZZCY2453P2ZC",
+          "trdnm": "Tara Traders",
+          "inv": [
+            {
+              "inum": "TT/2173",
+              "typ": "R",
+              "dt": "14-11-2026",
+              "val": 243919.69,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 206711.6,
+                  "igst": 37208.09,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "TT/6534",
+              "typ": "R",
+              "dt": "19-11-2026",
+              "val": 243919.69,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 206711.6,
+                  "igst": 37208.09,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27ZSOCY5554Y2ZZ",
+          "trdnm": "Chacko Wholesale",
+          "inv": [
+            {
+              "inum": "CW/1013",
+              "typ": "R",
+              "dt": "14-11-2026",
+              "val": 295377.84,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 250320.2,
+                  "igst": 45057.64,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "07CEDPZ5970B3Z6",
+          "trdnm": "Sundaram Industries",
+          "inv": [
+            {
+              "inum": "SI/4056",
+              "typ": "R",
+              "dt": "01-11-2026",
+              "val": 28202.0,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 23900.0,
+                  "igst": 0.0,
+                  "cgst": 2151.0,
+                  "sgst": 2151.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "07VHACZ2538F3ZD",
+          "trdnm": "Skyline Broadband Pvt Ltd",
+          "inv": [
+            {
+              "inum": "SB/4131",
+              "typ": "R",
+              "dt": "14-11-2026",
+              "val": 2690.4,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2280.0,
+                  "igst": 0.0,
+                  "cgst": 205.2,
+                  "sgst": 205.2,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "07ZXMCZ9394Z2ZC",
+          "trdnm": "Thaman Caterers",
+          "inv": [
+            {
+              "inum": "TC/6136",
+              "typ": "R",
+              "dt": "17-11-2026",
+              "val": 1060.5,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1010.0,
+                  "igst": 0.0,
+                  "cgst": 25.25,
+                  "sgst": 25.25,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": [
+        {
+          "ctin": "07UEUCN3241W1ZL",
+          "trdnm": "Devan & Sons",
+          "nt": [
+            {
+              "ntnum": "CN-16",
+              "typ": "C",
+              "dt": "28-11-2026",
+              "val": 28928.18,
+              "pos": "07",
+              "rev": "N",
+              "itcavl": "Y",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 24515.4,
+                  "igst": 0.0,
+                  "cgst": 2206.39,
+                  "sgst": 2206.39,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
