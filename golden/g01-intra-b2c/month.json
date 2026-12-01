@@ -1,0 +1,86 @@
+{
+  "business": {
+    "name": "Sharma General Store",
+    "gstin": "29AAAPZ1001A1ZB",
+    "state_code": "29",
+    "archetype": "kirana"
+  },
+  "period": "2026-11",
+  "documents": [
+    {
+      "doc_id": "S1",
+      "kind": "sales_invoice",
+      "number": "B-0001",
+      "date": "2026-11-05",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "29"
+      },
+      "place_of_supply": "29",
+      "lines": [
+        {
+          "description": "Biscuits",
+          "hsn": "1905",
+          "qty": 100,
+          "uqc": "PAC",
+          "rate": "5",
+          "taxable_value": "1000.00"
+        },
+        {
+          "description": "Fresh milk",
+          "hsn": "0401",
+          "qty": 10,
+          "uqc": "LTR",
+          "rate": "0",
+          "taxable_value": "300.00"
+        }
+      ]
+    },
+    {
+      "doc_id": "S2",
+      "kind": "sales_invoice",
+      "number": "B-0002",
+      "date": "2026-11-20",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "29"
+      },
+      "place_of_supply": "29",
+      "lines": [
+        {
+          "description": "Cola 2L",
+          "hsn": "2202",
+          "qty": 10,
+          "uqc": "BTL",
+          "rate": "40",
+          "taxable_value": "500.00"
+        }
+      ]
+    },
+    {
+      "doc_id": "P1",
+      "kind": "purchase_invoice",
+      "number": "PI-77",
+      "date": "2026-11-02",
+      "counterparty": {
+        "name": "Annapurna Wholesale",
+        "gstin": "29AAACZ2002B1ZX",
+        "state_code": "29"
+      },
+      "place_of_supply": "29",
+      "lines": [
+        {
+          "description": "Biscuits",
+          "hsn": "1905",
+          "qty": 100,
+          "uqc": "PAC",
+          "rate": "5",
+          "taxable_value": "800.00"
+        }
+      ],
+      "in_gstr2b": true
+    }
+  ]
+}

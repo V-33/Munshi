@@ -1,0 +1,124 @@
+{
+  "business": {
+    "name": "Sharma General Store",
+    "gstin": "29AAAPZ1001A1ZB",
+    "state_code": "29",
+    "archetype": "kirana"
+  },
+  "period": "2026-11",
+  "documents": [
+    {
+      "doc_id": "S1",
+      "kind": "sales_invoice",
+      "number": "INV-101",
+      "date": "2026-11-03",
+      "counterparty": {
+        "name": "Patil Infotech",
+        "gstin": "29AAAPZ7007G1ZH",
+        "state_code": "29"
+      },
+      "place_of_supply": "29",
+      "lines": [
+        {
+          "description": "Laptop",
+          "hsn": "8471",
+          "qty": 1,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "45000.00"
+        }
+      ]
+    },
+    {
+      "doc_id": "S2",
+      "kind": "sales_invoice",
+      "number": "INV-102",
+      "date": "2026-11-10",
+      "counterparty": {
+        "name": "Deccan Electronics Pvt Ltd",
+        "gstin": "27AAACZ4004D1ZR",
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Mobile phone",
+          "hsn": "8517",
+          "qty": 2,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "30000.00"
+        }
+      ]
+    },
+    {
+      "doc_id": "CN1",
+      "kind": "credit_note_issued",
+      "number": "CN-01",
+      "date": "2026-11-15",
+      "counterparty": {
+        "name": "Patil Infotech",
+        "gstin": "29AAAPZ7007G1ZH",
+        "state_code": "29"
+      },
+      "place_of_supply": "29",
+      "lines": [
+        {
+          "description": "Laptop price adjustment",
+          "hsn": "8471",
+          "qty": 0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "5000.00"
+        }
+      ],
+      "original_number": "INV-101"
+    },
+    {
+      "doc_id": "P1",
+      "kind": "purchase_invoice",
+      "number": "TN/556",
+      "date": "2026-11-01",
+      "counterparty": {
+        "name": "Kaveri Distributors",
+        "gstin": "33AAAFZ5005E1ZN",
+        "state_code": "33"
+      },
+      "place_of_supply": "29",
+      "lines": [
+        {
+          "description": "Laptop",
+          "hsn": "8471",
+          "qty": 2,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "60000.00"
+        }
+      ],
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "P2",
+      "kind": "purchase_invoice",
+      "number": "KA-9",
+      "date": "2026-11-05",
+      "counterparty": {
+        "name": "Bharat Traders",
+        "gstin": "29AAAFZ3003C1ZM",
+        "state_code": "29"
+      },
+      "place_of_supply": "29",
+      "lines": [
+        {
+          "description": "Broadband Nov",
+          "hsn": "9984",
+          "qty": 1,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "1000.00"
+        }
+      ],
+      "in_gstr2b": true
+    }
+  ]
+}

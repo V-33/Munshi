@@ -1,0 +1,147 @@
+{
+  "business": {
+    "name": "Sharma General Store",
+    "gstin": "29AAAPZ1001A1ZB",
+    "state_code": "29",
+    "archetype": "kirana"
+  },
+  "period": "2026-11",
+  "documents": [
+    {
+      "doc_id": "S1",
+      "kind": "sales_invoice",
+      "number": "X-1",
+      "date": "2026-11-02",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "29"
+      },
+      "place_of_supply": "29",
+      "lines": [
+        {
+          "description": "Soap",
+          "hsn": "3401",
+          "qty": 1,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "1.00"
+        }
+      ]
+    },
+    {
+      "doc_id": "S2",
+      "kind": "sales_invoice",
+      "number": "X-2",
+      "date": "2026-11-03",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "29"
+      },
+      "place_of_supply": "29",
+      "lines": [
+        {
+          "description": "Toothpaste",
+          "hsn": "3306",
+          "qty": 1,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "10.30"
+        }
+      ]
+    },
+    {
+      "doc_id": "S3",
+      "kind": "sales_invoice",
+      "number": "X-3",
+      "date": "2026-11-04",
+      "counterparty": {
+        "name": "Hosur Road Fuels Pvt Ltd",
+        "gstin": "29AAACZ8008H1Z3",
+        "state_code": "29"
+      },
+      "place_of_supply": "29",
+      "lines": [
+        {
+          "description": "Generator repair",
+          "hsn": "9987",
+          "qty": 1,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "2500.00"
+        }
+      ]
+    },
+    {
+      "doc_id": "P1",
+      "kind": "purchase_invoice",
+      "number": "YS-77",
+      "date": "2026-11-01",
+      "counterparty": {
+        "name": "Yamuna Supplies Pvt Ltd",
+        "gstin": "07AAACZ6006F1ZJ",
+        "state_code": "07"
+      },
+      "place_of_supply": "29",
+      "lines": [
+        {
+          "description": "Computer parts",
+          "hsn": "8473",
+          "qty": 10,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "3000.00"
+        }
+      ],
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "P2",
+      "kind": "purchase_invoice",
+      "number": "BT-RENT-11",
+      "date": "2026-11-01",
+      "counterparty": {
+        "name": "Bharat Traders",
+        "gstin": "29AAAFZ3003C1ZM",
+        "state_code": "29"
+      },
+      "place_of_supply": "29",
+      "lines": [
+        {
+          "description": "Shop rent Nov",
+          "hsn": "997212",
+          "qty": 1,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "1000.00"
+        }
+      ],
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "CR1",
+      "kind": "credit_note_received",
+      "number": "YS-CN-3",
+      "date": "2026-11-20",
+      "counterparty": {
+        "name": "Yamuna Supplies Pvt Ltd",
+        "gstin": "07AAACZ6006F1ZJ",
+        "state_code": "07"
+      },
+      "place_of_supply": "29",
+      "lines": [
+        {
+          "description": "Return of parts",
+          "hsn": "8473",
+          "qty": 2,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "500.00"
+        }
+      ],
+      "in_gstr2b": true,
+      "original_number": "YS-77"
+    }
+  ]
+}

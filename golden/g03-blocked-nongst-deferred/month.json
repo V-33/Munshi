@@ -1,0 +1,157 @@
+{
+  "business": {
+    "name": "Sharma General Store",
+    "gstin": "29AAAPZ1001A1ZB",
+    "state_code": "29",
+    "archetype": "kirana"
+  },
+  "period": "2026-11",
+  "documents": [
+    {
+      "doc_id": "S1",
+      "kind": "sales_invoice",
+      "number": "B-0101",
+      "date": "2026-11-30",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "29"
+      },
+      "place_of_supply": "29",
+      "lines": [
+        {
+          "description": "Rice 5kg",
+          "hsn": "1006",
+          "qty": 40,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "2000.00"
+        },
+        {
+          "description": "Potatoes",
+          "hsn": "0701",
+          "qty": 20,
+          "uqc": "KGS",
+          "rate": "0",
+          "taxable_value": "400.00"
+        }
+      ]
+    },
+    {
+      "doc_id": "P1",
+      "kind": "purchase_invoice",
+      "number": "R-1",
+      "date": "2026-11-03",
+      "counterparty": {
+        "name": "Annapurna Wholesale",
+        "gstin": "29AAACZ2002B1ZX",
+        "state_code": "29"
+      },
+      "place_of_supply": "29",
+      "lines": [
+        {
+          "description": "Rice",
+          "hsn": "1006",
+          "qty": 50,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "1500.00"
+        }
+      ],
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "P2",
+      "kind": "purchase_invoice",
+      "number": "FOOD-88",
+      "date": "2026-11-12",
+      "counterparty": {
+        "name": "Bharat Traders",
+        "gstin": "29AAAFZ3003C1ZM",
+        "state_code": "29"
+      },
+      "place_of_supply": "29",
+      "lines": [
+        {
+          "description": "Staff lunch",
+          "hsn": "996331",
+          "qty": 1,
+          "uqc": "OTH",
+          "rate": "5",
+          "taxable_value": "600.00",
+          "itc_blocked": true
+        }
+      ],
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "P3",
+      "kind": "purchase_invoice",
+      "number": "HP-2211",
+      "date": "2026-11-14",
+      "counterparty": {
+        "name": "Hosur Road Fuels Pvt Ltd",
+        "gstin": "29AAACZ8008H1Z3",
+        "state_code": "29"
+      },
+      "place_of_supply": "29",
+      "lines": [
+        {
+          "description": "Diesel",
+          "hsn": "2710",
+          "qty": 30,
+          "uqc": "LTR",
+          "rate": "NONGST",
+          "taxable_value": "3000.00"
+        }
+      ],
+      "in_gstr2b": false
+    },
+    {
+      "doc_id": "P4",
+      "kind": "purchase_invoice",
+      "number": "R-2",
+      "date": "2026-11-25",
+      "counterparty": {
+        "name": "Annapurna Wholesale",
+        "gstin": "29AAACZ2002B1ZX",
+        "state_code": "29"
+      },
+      "place_of_supply": "29",
+      "lines": [
+        {
+          "description": "Rice",
+          "hsn": "1006",
+          "qty": 30,
+          "uqc": "KGS",
+          "rate": "5",
+          "taxable_value": "1000.00"
+        }
+      ],
+      "in_gstr2b": false
+    },
+    {
+      "doc_id": "P5",
+      "kind": "purchase_invoice",
+      "number": "YS-40",
+      "date": "2026-11-18",
+      "counterparty": {
+        "name": "Yamuna Supplies Pvt Ltd",
+        "gstin": "07AAACZ6006F1ZJ",
+        "state_code": "07"
+      },
+      "place_of_supply": "29",
+      "lines": [
+        {
+          "description": "Potatoes",
+          "hsn": "0701",
+          "qty": 25,
+          "uqc": "KGS",
+          "rate": "0",
+          "taxable_value": "350.00"
+        }
+      ],
+      "in_gstr2b": true
+    }
+  ]
+}

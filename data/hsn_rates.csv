@@ -1,0 +1,30 @@
+hsn,description,rate,uqc,account,blocked_itc,source_note
+0401,Fresh milk,0,LTR,Sales/Purchases - goods,N,Exempt (Notf 2/2017-CT(Rate))
+0701,"Potatoes, fresh",0,KGS,Sales/Purchases - goods,N,Exempt (Notf 2/2017-CT(Rate))
+0713,"Dried pulses, loose (not pre-packaged)",0,KGS,Sales/Purchases - goods,N,Exempt (Notf 2/2017-CT(Rate))
+1006,"Rice, pre-packaged and labelled",5,KGS,Sales/Purchases - goods,N,Notf 9/2025-CT(Rate)
+1101,"Wheat flour (atta), pre-packaged and labelled",5,KGS,Sales/Purchases - goods,N,Notf 9/2025-CT(Rate)
+1701,Sugar,5,KGS,Sales/Purchases - goods,N,Notf 9/2025-CT(Rate)
+0405,Ghee and butter,5,KGS,Sales/Purchases - goods,N,Notf 9/2025-CT(Rate)
+0902,Tea,5,KGS,Sales/Purchases - goods,N,Notf 9/2025-CT(Rate)
+1905,Biscuits,5,PAC,Sales/Purchases - goods,N,Notf 9/2025-CT(Rate)
+2106,Namkeen and bhujia,5,PAC,Sales/Purchases - goods,N,Notf 9/2025-CT(Rate)
+3401,Toilet soap,5,NOS,Sales/Purchases - goods,N,Notf 9/2025-CT(Rate)
+3305,Hair oil and shampoo,5,BTL,Sales/Purchases - goods,N,Notf 9/2025-CT(Rate)
+3306,Toothpaste,5,NOS,Sales/Purchases - goods,N,Notf 9/2025-CT(Rate)
+2202,"Aerated drinks with added sugar",40,BTL,Sales/Purchases - goods,N,Notf 9/2025-CT(Rate)
+6109,"T-shirts, sale value up to Rs 2,500 per piece",5,PCS,Sales/Purchases - goods,N,Notf 9/2025-CT(Rate)
+6203,"Men's trousers, sale value up to Rs 2,500 per piece",5,PCS,Sales/Purchases - goods,N,Notf 9/2025-CT(Rate)
+8471,Laptops and computers,18,NOS,Sales/Purchases - goods,N,Notf 9/2025-CT(Rate)
+8473,Computer parts and accessories,18,NOS,Sales/Purchases - goods,N,Notf 9/2025-CT(Rate)
+8517,Mobile phones,18,NOS,Sales/Purchases - goods,N,Notf 9/2025-CT(Rate)
+8528,Television sets,18,NOS,Sales/Purchases - goods,N,Notf 9/2025-CT(Rate)
+8415,Air conditioners,18,NOS,Sales/Purchases - goods,N,Notf 9/2025-CT(Rate)
+8443,Printers,18,NOS,Sales/Purchases - goods,N,Notf 9/2025-CT(Rate)
+3923,"Plastic packaging (boxes, bags)",18,NOS,Packaging,N,Notf 9/2025-CT(Rate)
+9987,Maintenance and repair services,18,OTH,Sales - services / Repairs,N,Notf 11/2017-CT(Rate) as amended
+998314,IT design and development services,18,OTH,Sales - services / Professional fees,N,Notf 11/2017-CT(Rate) as amended
+997212,Rental of commercial property,18,OTH,Rent,N,Notf 11/2017-CT(Rate) as amended
+9984,Telecommunication and internet services,18,OTH,Internet and phone,N,Notf 11/2017-CT(Rate) as amended
+996331,Restaurant and food services (staff meals),5,OTH,Staff welfare,Y,Notf 11/2017-CT(Rate); ITC blocked u/s 17(5)(b)
+2710,"Diesel and petrol",NONGST,LTR,Fuel,N,Outside GST (Art 279A; not yet notified)

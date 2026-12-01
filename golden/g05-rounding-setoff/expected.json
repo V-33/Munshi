@@ -1,0 +1,17 @@
+{
+  "3b.itc_avl.camt": 90.0,
+  "3b.itc_avl.iamt": 450.0,
+  "3b.itc_avl.samt": 90.0,
+  "3b.itc_net.camt": 90.0,
+  "3b.itc_net.iamt": 450.0,
+  "3b.itc_net.samt": 90.0,
+  "3b.osup_det.camt": 225.29,
+  "3b.osup_det.samt": 225.29,
+  "3b.osup_det.txval": 2511.3,
+  "g1.b2b.29AAACZ8008H1Z3.X-3.val": 2950.0,
+  "g1.b2cs.INTRA.29.5.camt": 0.29,
+  "g1.b2cs.INTRA.29.5.samt": 0.29,
+  "g1.b2cs.INTRA.29.5.txval": 11.3,
+  "sum.carry.cgst": 90.0,
+  "sum.carry.sgst": 89.42
+}

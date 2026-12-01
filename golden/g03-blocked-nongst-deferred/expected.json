@@ -1,0 +1,22 @@
+{
+  "3b.inward.GST.inter": 350.0,
+  "3b.inward.NONGST.intra": 3000.0,
+  "3b.itc_avl.camt": 52.5,
+  "3b.itc_avl.samt": 52.5,
+  "3b.itc_net.camt": 37.5,
+  "3b.itc_net.samt": 37.5,
+  "3b.itc_rev.camt": 15.0,
+  "3b.itc_rev.samt": 15.0,
+  "3b.osup_det.camt": 50.0,
+  "3b.osup_det.samt": 50.0,
+  "3b.osup_det.txval": 2000.0,
+  "3b.osup_nil_exmp.txval": 400.0,
+  "g1.b2cs.INTRA.29.5.camt": 50.0,
+  "g1.b2cs.INTRA.29.5.samt": 50.0,
+  "g1.b2cs.INTRA.29.5.txval": 2000.0,
+  "g1.nil.INTRAB2C.expt_amt": 400.0,
+  "sum.cash.cgst": 12.5,
+  "sum.cash.sgst": 12.5,
+  "sum.cash_total": 25.0,
+  "sum.deferred": 50.0
+}
