@@ -32,6 +32,10 @@ class Router:
         self.mode = mode or os.getenv("MUNSHI_LLM_MODE") or ("live" if any_key else "replay")
         self.recordings = recordings or Recordings()
         self.log: list[CallRecord] = []
+        # Circuit breaker: a provider that just said it is busy, or failed, is skipped for a while, so each request
+        # does not wait through its retries again. If every provider in a chain is cooling down, all are tried.
+        self.cooldown = float(os.getenv("MUNSHI_COOLDOWN", "120"))
+        self.cool_until: dict[str, float] = {}
 
     def _chain(self, req: LLMRequest):
         if req.images:
@@ -63,10 +67,11 @@ class Router:
 
     def _try_chain(self, req: LLMRequest) -> LLMResult:
         first, last_err, busy = None, None, False
-        for name, via_ocr in self._chain(req):
-            prov = self.providers.get(name)
-            if prov is None or not prov.available():
-                continue
+        chain = [(n, o) for n, o in self._chain(req) if self.providers.get(n) is not None and self.providers[n].available()]
+        now = time.time()
+        warm = [(n, o) for n, o in chain if self.cool_until.get(n, 0) <= now]
+        for name, via_ocr in warm or chain:
+            prov = self.providers[name]
             sub = req
             if via_ocr:
                 if not ocr.available():
@@ -79,11 +84,14 @@ class Router:
                 data = prov.complete_json(sub)
             except RateLimited as e:
                 last_err, busy = e, True
+                self.cool_until[name] = time.time() + self.cooldown
                 self._record(req, name, prov.model, False, int((time.time() - t0) * 1000), False, first, f"rate limited: {e}")
                 first = first or name
                 continue
             except ProviderError as e:
                 last_err = e
+                if " 5" in str(e) or "high demand" in str(e) or "timed out" in str(e).lower():
+                    self.cool_until[name] = time.time() + self.cooldown
                 self._record(req, name, prov.model, False, int((time.time() - t0) * 1000), False, first, str(e))
                 first = first or name
                 continue

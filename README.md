@@ -122,6 +122,8 @@ touch. We wrote the handling for the hard problems after planting them, so the h
 designed, not how Munshi does on problems nobody anticipated. Live-model runs and a benchmark on an open receipt
 dataset we did not create are next.
 
+Cost: [docs/economics.md](docs/economics.md) estimates 10 to 15 minutes of reviewer time and no model cost per shop-month, against Rs 2,000 to 4,000 a month for a filing service today.
+
 ## Data
 
 * `cases/`: 50 synthetic business-months (4 archetypes: general store, online clothing seller, electronics and
@@ -173,7 +175,7 @@ frontend/            Next.js + Tailwind web app
 | Reference | CBIC GST rate notifications; GSTN GSTR-1 / GSTR-3B / GSTR-2B JSON field names; the public GSTIN check-digit algorithm | Rate table, return formats, validation |
 | AI coding tool | Claude | Coding assistant during development |
 
-Photos go Gemini 3.8 Flash → Gemini 3.5 Flash → Qwen on Groq → local OCR + text model. If all are busy the request waits and retries (20s, then 60s) before a person is asked to key the document in. Every model call is logged with the provider and model that served it, and eval results are reported per model.
+Photos go Gemini 3.8 Flash → Gemini 3.5 Flash → Qwen on Groq → local OCR + text model. A model that answers busy or fails is skipped for two minutes (a circuit breaker), so later requests go straight to the next one instead of waiting through its retries. If all are busy the request waits and retries (20s, then 60s) before a person is asked to key the document in. Every model call is logged with the provider and model that served it, and eval results are reported per model.
 
 ## Team
 

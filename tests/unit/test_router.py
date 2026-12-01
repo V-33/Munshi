@@ -60,3 +60,14 @@ def test_photo_falls_back_to_groq_vision_when_gemini_is_busy(tmp_path):
     r = Router("live", provs, Recordings(tmp_path))
     res = r.complete(LLMRequest("v", "s", "u", [Image(b"x")]))
     assert res.provider == "groq_vision" and res.fallback_from == "gemini"
+
+
+def test_busy_provider_is_skipped_for_a_while(tmp_path):
+    provs = {"gemini": Fake("gemini", True, RateLimited), "groq_vision": Fake("groq_vision", True), "groq": Fake("groq", False)}
+    r = Router("live", provs, Recordings(tmp_path))
+    r.complete(LLMRequest("v", "s", "first", [Image(b"x")]))
+    res = r.complete(LLMRequest("v", "s", "second", [Image(b"y")]))
+    assert res.provider == "groq_vision" and provs["gemini"].calls == 1  # not asked again while cooling down
+    r.cool_until["gemini"] = 0
+    r.complete(LLMRequest("v", "s", "third", [Image(b"z")]))
+    assert provs["gemini"].calls == 2  # tried again once the cooldown is over
