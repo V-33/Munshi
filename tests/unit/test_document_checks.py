@@ -60,3 +60,20 @@ def test_manual_entry_needs_fields(tmp_path):
 
     with pytest.raises(ValueError):
         c.resolve("unreadable_document:invoices/x.jpg", "manual")
+
+
+def test_model_read_that_does_not_add_up_goes_back_to_a_person(tmp_path):
+    from decimal import Decimal
+
+    from munshi.models import PrintedTotals
+    from munshi.pipeline import Case
+
+    from .helpers import doc
+    c = Case(tmp_path, tmp_path / "w")
+    c.business = {"name": "Sharma General Store", "gstin": "29AAAPZ1001A1ZB", "state_code": "29", "period": "2026-11"}
+    c.gstr2b = {}
+    d = doc(method="llm:test", totals=PrintedTotals(total=Decimal("9050.00")))  # misread: lines say 1050
+    rec = {"key": "file:x", "doc": d, "direction": "purchase", "kind": "purchase_invoice", "status": "active", "flags": []}
+    assert c._check_doc(rec) is False
+    assert rec["status"] == "needs_manual" and c.review[f"unreadable_document:{d.file}"].status == "open"
+    assert not any(i.type == "tax_mismatch" for i in c.review.values())

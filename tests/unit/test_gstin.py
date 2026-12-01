@@ -37,3 +37,10 @@ def test_two_implementations_agree(body):
     assert gstin_is_valid(g) and is_valid(g)
     wrong = random.Random(body).choice([c for c in string.digits + string.ascii_uppercase if c != g[-1]])
     assert not gstin_is_valid(g[:-1] + wrong) and not is_valid(g[:-1] + wrong)
+
+
+def test_repair_read_fixes_look_alike_characters_only_into_a_valid_gstin():
+    from munshi.gstin import repair_read
+    assert repair_read("27AAPFU0939F1ZV") is None            # already valid: nothing to repair
+    assert repair_read("27AAPFUO939F1ZV") == "27AAPFU0939F1ZV"  # O read for 0 in a digit position
+    assert repair_read("BENUVCUB09SP2ZH") is None             # garbage stays garbage
