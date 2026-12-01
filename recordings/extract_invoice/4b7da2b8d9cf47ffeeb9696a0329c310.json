@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "data": {
+    "title": "invoice",
+    "number": "YM/746",
+    "date": "2026-11-17",
+    "seller_name": "YAUVANI MARKETING",
+    "seller_gstin": "27CGFCY1266J3ZK",
+    "buyer_name": "Gokhale General Store",
+    "buyer_gstin": "27CPKPW6226Q2ZS",
+    "place_of_supply": "27",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Potatoes",
+        "hsn": "0701",
+        "qty": 47,
+        "uqc": null,
+        "unit_price": 25.49,
+        "taxable_value": 1198.03,
+        "rate_printed": "0",
+        "tax_printed": 0
+      },
+      {
+        "description": "Fresh milk",
+        "hsn": "0401",
+        "qty": 21,
+        "uqc": null,
+        "unit_price": 56.14,
+        "taxable_value": 1178.94,
+        "rate_printed": "0",
+        "tax_printed": 0
+      }
+    ],
+    "totals": {
+      "taxable": 2376.97,
+      "igst": null,
+      "cgst": null,
+      "sgst": null,
+      "total": 2376.97
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not a real invoice.",
+    "confidence": 0.99
+  }
+}
