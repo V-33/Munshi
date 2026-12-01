@@ -1,0 +1,157 @@
+# Munshi
+
+**An agent-run bookkeeping and GST firm for India's micro-businesses.** A shop owner uploads the month's
+invoices, bank statement and GSTR-2B. Munshi reads every bill, reconciles the bank, computes GSTR-1 and
+GSTR-3B in the official JSON shape, and asks a person only about the few items that need judgment. Every
+figure it files can be re-checked independently with one command.
+
+Homingo Hackathon Ed. 01 · Problem A2 "The full-stack AI firm" · Agents track.
+
+> Munshi prepares returns for human sign-off. It does not file on the GST portal. All data in this
+> repository is synthetic.
+
+## The problem
+
+Many of India's regular GST-registered micro-businesses (kirana stores, small online sellers, repair shops,
+two-person service firms) must file GSTR-1 and GSTR-3B every month. Today they pay a consultant a monthly
+retainer and wait days, do it themselves and miss credit or get rates wrong, or keep no proper books at all.
+Traditional firms don't want these clients: the fee is small and the paperwork is a mess.
+
+Munshi is the firm that takes them on. The routine work is done by agents; people decide only what needs a person.
+
+## What happens to one month
+
+```
+ upload ──► Intake ──► Extraction ──► Categorisation ──► Reconciliation ──► [Human review] ──► Tax ──► QA ──► Deliverable
+            classify    PDFs: text     HSN -> account     bank <-> invoices    only flagged       pure     critic   ledger, P&L,
+            files,      layer + model  (rate table)       invoices <-> 2B      items, one click   code     checks   GSTR-1, GSTR-3B,
+            duplicates  photos: vision bank narrations    splits, typos                                             owner note
+```
+
+| Agent | Job | Tools |
+|---|---|---|
+| Intake | Classify uploads, find byte-identical duplicates, note missing documents | File classifier |
+| Extraction | Invoice fields from PDFs and photos | pdfplumber, Groq (text), Gemini (vision), label parser fallback |
+| Categorisation | Account and HSN for each document; account for unmatched bank lines | Rate table, rules, Groq |
+| Reconciliation | Bank vs invoices (fuzzy names, split payments), purchases vs GSTR-2B | rapidfuzz, subset matching |
+| Tax | GSTR-1, GSTR-3B, set-off and cash payable | **Pure code** (integer paise), no model |
+| QA / critic | Schema, cross-return consistency, tax-type, traceability, open items | JSON Schema, invariants |
+| Deliverable | Ledger, bank reconciliation, P&L, returns, owner note | CSV/JSON writers, optional model rewording |
+
+**Escalation rules** (see [docs/gst-rules.md](docs/gst-rules.md)): invalid supplier GSTIN; purchase missing from
+GSTR-2B; payment over Rs 5,000 with no invoice; likely duplicate; unreadable document; printed tax off by more than
+Rs 1 a line; HSN outside our rate table; instruction-like text inside a document; a large swing in liability vs last
+month. Everything else closes on its own. A case cannot be finalised while a blocking item is open.
+
+**LLMs read and judge; code calculates.** The model may read an HSN code off an invoice; the rate always comes from
+[data/hsn_rates.csv](data/hsn_rates.csv), built from the CBIC rate notifications as amended from 22 Sept 2025.
+
+## Quick start (no API key needed)
+
+```bash
+make setup        # Python 3.11+ virtualenv and dependencies
+make test         # 29 tests: golden cases, property tests, end to end, verifier tamper tests, API
+make eval         # run all 20 committed cases, verify each, score against the answer keys
+make verify       # independently verify every filing produced by `make eval`
+make run CASE=case-001-kirana && make verify CASE=case-001-kirana
+```
+
+With keys (free tiers), copy `.env.example` to `.env` and fill `GEMINI_API_KEY` and `GROQ_API_KEY`. Responses are
+recorded under `recordings/`, so later runs (and CI) replay them without calling a model.
+
+Web app: `make api` (FastAPI on :8000) and `make web` (Next.js on :3000), then "Try a sample month".
+
+## How a filing is verified
+
+The rule: **the code that produces a filing never grades it.**
+
+1. **Two independent calculators.** The pipeline's tax tool ([backend/munshi/tax.py](backend/munshi/tax.py), integer
+   paise) and the reference calculator ([refcalc/](refcalc/), Decimal) implement [docs/gst-rules.md](docs/gst-rules.md)
+   separately and share no code. A property test checks they agree on hundreds of random months.
+2. **Five golden cases worked by hand** ([golden/](golden/)), each with its working in `WORKING.md`: intra-state B2C,
+   B2B with a credit note, blocked credit + non-GST fuel + a purchase missing from 2B, a B2CL invoice and half-paisa
+   rounding, and IGST credit spilling across heads. Both calculators match all five exactly.
+3. **`make verify`** ([verifier/](verifier/)) re-checks any produced filing against its inputs, with no model and no
+   pipeline code:
+   GSTR-1/3B and ledger against JSON Schemas; both returns recomputed by the reference calculator to the paisa;
+   every GSTIN's check digit; every ledger line traced to an uploaded file by SHA-256; credit only on documents in the
+   uploaded GSTR-2B (or approved by a reviewer); GSTR-1 and GSTR-3B agreeing on outward supplies; no document counted
+   twice; every uploaded invoice either in the ledger or discarded by a recorded decision.
+4. **Answer keys.** The synthetic generator writes the true month first, computes the true returns with the reference
+   calculator, and only then renders the messy documents. `make eval` scores the pipeline against those keys.
+
+## Eval results
+
+From `make eval` on the 20 committed cases (offline mode: no model calls; photos go to a person for keying).
+Full table: [evals/results/latest.md](evals/results/latest.md).
+
+| Metric | Value |
+|---|---|
+| Returns exactly right (every GSTR-1 and GSTR-3B figure) | 100% (20/20) |
+| `make verify` passes | 100% |
+| Silent errors (a wrong figure nobody was asked about) | 0 |
+| Planted problems escalated to a human | 100% |
+| Escalations not in the answer key | 0 |
+| Bank matching precision / recall | 100% / 100% |
+| Human touches per case (incl. keying photos) | 5.5 |
+| Seconds per case | 0.24 |
+
+**Read these numbers with care.** The digital invoices come from the generator's own two layouts, which the offline
+parser was written for, so extraction accuracy here says little about real invoices. Every photo is keyed in by the
+evaluation's stand-in reviewer (an "oracle" that answers from the answer key), and each of those counts as a human
+touch. Live-model runs, a benchmark on an open receipt dataset we did not create, and harder planted cases are next.
+
+## Data
+
+* `cases/`: 20 synthetic business-months (4 archetypes: general store, online clothing seller, electronics and
+  repair shop, small IT services firm), regenerated with `make data` (seed 2026). Each has `inputs/` (what a customer
+  would upload) and `answer_key/` (the true ledger, true returns, expected escalations, true bank matches).
+* Planted mess: phone-photo invoices (blur, skew, compression), two invoice layouts, Indian and western number
+  formatting, typos in bank narrations, split payments, byte-identical duplicates, a supplier GSTIN with a bad check
+  digit, purchases missing from GSTR-2B, a payment with no invoice, credit notes, blocked credit, non-GST fuel, and a
+  prompt-injection line inside an invoice.
+* All names, addresses and GSTINs are generated (Faker, `en_IN`); GSTINs carry valid check digits on made-up PANs.
+
+**How real data would connect:** bank feeds through the Account Aggregator framework; invoices from an email or
+WhatsApp inbox; GSTR-2B download and return filing through a GST Suvidha Provider (GSP) API. The synthetic adapters
+in this repo stand in for these.
+
+## Scope
+
+In: regular taxpayer, monthly returns, B2B and B2C, intra- and inter-state, nil/exempt and non-GST lines, credit
+notes, ITC against GSTR-2B, blocked credit under section 17(5).
+Out (escalated to a person, never guessed): composition, reverse charge, exports/SEZ, e-way bills, e-invoice IRN,
+TDS/TCS, cess, amendments, interest and late fee, annual return, actual filing.
+
+## Repository layout
+
+```
+backend/munshi/      pipeline: agents/, llm/ (router, Gemini, Groq, OCR, recordings), tax.py, pipeline.py, api.py
+refcalc/             reference calculator (independent of the pipeline)
+verifier/            `make verify`
+datagen/             synthetic month generator with answer keys
+evals/               eval harness and the oracle reviewer; results/
+golden/              5 hand-worked cases
+schemas/             JSON Schemas: GSTR-1, GSTR-3B, month ledger
+data/                HSN rate table, state codes
+docs/gst-rules.md    the rules both calculators implement
+frontend/            Next.js + Tailwind web app
+```
+
+## Models, APIs, libraries, datasets and tools used
+
+| Kind | What | Used for |
+|---|---|---|
+| Model | Gemini 3.8 Flash (Google Gemini API, free tier) | Reading photographed and scanned invoices; fallback for text steps |
+| Model | gpt-oss-120b on Groq (free plan) | All text steps: invoice fields from PDF text, bank-line categories, owner note |
+| Local OCR | Tesseract (optional, via pytesseract) | Fallback for images when the vision model is rate limited |
+| Python | FastAPI, Uvicorn, Pydantic, httpx, pdfplumber, PyMuPDF, ReportLab, Pillow, jsonschema, RapidFuzz, Faker, openpyxl, pytest, Hypothesis | API, validation, documents, matching, synthetic data, tests |
+| Web | Next.js, React, Tailwind CSS, TypeScript | Upload page, case timeline, reviewer console |
+| Reference | CBIC GST rate notifications; GSTN GSTR-1 / GSTR-3B / GSTR-2B JSON field names; the public GSTIN check-digit algorithm | Rate table, return formats, validation |
+| AI coding tool | Claude | Coding assistant during development |
+
+Every model call is logged with the provider and model that served it, and eval results are reported per model.
+
+## Team
+
+Roles: agents and orchestration · domain, data and evals · product · story and integration. (Names to be added.)
