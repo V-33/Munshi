@@ -50,7 +50,11 @@ month. Everything else closes on its own. A case cannot be finalised while a blo
 
 ```bash
 make setup        # Python 3.11+ virtualenv and dependencies
-make test         # 29 tests: golden cases, property tests, end to end, verifier tamper tests, API
+make test         # all tests, in three tiers (each runs only if the one before passed):
+                  #   make test-unit         each tool and agent alone
+                  #   make test-integration  stages fed perfect inputs, golden cases, calculators vs each other
+                  #   make test-e2e          whole pipeline, verifier tamper tests, API
+make eval-stages  # score each agent alone, with perfect inputs from the answer keys
 make eval         # run all 20 committed cases, verify each, score against the answer keys
 make verify       # independently verify every filing produced by `make eval`
 make run CASE=case-001-kirana && make verify CASE=case-001-kirana
@@ -81,6 +85,11 @@ The rule: **the code that produces a filing never grades it.**
    calculator, and only then renders the messy documents. `make eval` scores the pipeline against those keys.
 
 ## Eval results
+
+Testing goes from the parts to the whole. **Per stage** (`make eval-stages`), each agent gets perfect inputs from the
+answer key, so any miss is that agent's own; see [evals/results/stages.md](evals/results/stages.md). **End to end**
+(`make eval`), the agents run in sequence on the messy inputs, as a customer would use them.
+
 
 From `make eval` on the 20 committed cases (offline mode: no model calls; photos go to a person for keying).
 Full table: [evals/results/latest.md](evals/results/latest.md).

@@ -4,24 +4,36 @@ export PYTHONPATH := backend:.
 export PYTHONWARNINGS := ignore
 CASE ?=
 
-.PHONY: setup test golden data eval verify run api web clean
+.PHONY: setup test test-unit test-integration test-e2e golden data eval eval-stages verify run api web clean
 
 setup:            ## create .venv and install dependencies
 	python3 -m venv .venv
 	$(PY) -m pip install -q --upgrade pip
 	$(PY) -m pip install -q -r requirements.txt
 
-test:             ## unit, property, golden and end-to-end tests
-	$(PY) -m pytest -q
+test:             ## all three tiers in order; stops at the first tier that fails
+	$(MAKE) test-unit && $(MAKE) test-integration && $(MAKE) test-e2e
+
+test-unit:        ## tier 1: each tool and agent alone (fast, no files, no models)
+	$(PY) -m pytest -q tests/unit
+
+test-integration: ## tier 2: stages fed perfect inputs, golden cases, the two calculators against each other
+	$(PY) -m pytest -q tests/integration
+
+test-e2e:         ## tier 3: whole pipeline, verifier tamper tests, API
+	$(PY) -m pytest -q tests/e2e
 
 golden:           ## the 5 hand-worked cases, both calculators
-	$(PY) -m pytest -q tests/test_golden.py
+	$(PY) -m pytest -q tests/integration/test_golden.py
 
 data:             ## regenerate the committed eval set (deterministic; overwrites cases/)
 	$(PY) -m datagen --n 20 --seed 2026 --out cases
 
 eval:             ## run every case, verify it, score it against its answer key
 	$(PY) -m evals --cases cases --out runs
+
+eval-stages:      ## score each agent alone with perfect inputs from the answer keys
+	$(PY) -m evals.stages --cases cases
 
 run:              ## run one case: make run CASE=case-001-kirana
 	@test -n "$(CASE)" || (echo "usage: make run CASE=case-001-kirana" && exit 2)

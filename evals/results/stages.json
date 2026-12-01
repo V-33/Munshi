@@ -1,0 +1,38 @@
+{
+  "extraction": {
+    "pdf_docs": 243,
+    "pdf_number_ok": 243,
+    "pdf_date_ok": 243,
+    "pdf_gstin_ok": 242,
+    "pdf_amounts_ok": 243,
+    "pdf_hsn_ok": 243,
+    "pdf_read": 243,
+    "photo_docs": 69,
+    "photo_unreadable": 50,
+    "photo_number_ok": 19,
+    "photo_date_ok": 19,
+    "photo_gstin_ok": 18,
+    "photo_amounts_ok": 19,
+    "photo_hsn_ok": 19,
+    "photo_read": 19
+  },
+  "categorisation": {
+    "doc_total": 238,
+    "doc_ok": 238,
+    "bank_total": 45,
+    "bank_ok": 41,
+    "must_escalate": 9,
+    "would_escalate": 9
+  },
+  "reconciliation": {
+    "tp": 696,
+    "fp": 0,
+    "fn": 0,
+    "2b_total": 246,
+    "2b_ok": 246
+  },
+  "tax": {
+    "total": 20,
+    "exact": 20
+  }
+}

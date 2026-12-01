@@ -8,7 +8,7 @@ import refcalc
 from munshi.tax import compute_returns
 from verifier.project import diff, project
 
-GOLDEN = sorted((Path(__file__).parents[1] / "golden").iterdir())
+GOLDEN = sorted((Path(__file__).parents[2] / "golden").iterdir())
 
 
 @pytest.mark.parametrize("case", GOLDEN, ids=[g.name for g in GOLDEN])
