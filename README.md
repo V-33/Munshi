@@ -144,13 +144,14 @@ frontend/            Next.js + Tailwind web app
 |---|---|---|
 | Model | Gemini 3.8 Flash, falling back to Gemini 3.5 Flash when busy (Google Gemini API, free tier) | Reading photographed and scanned invoices; fallback for text steps |
 | Model | gpt-oss-120b on Groq (free plan) | All text steps: invoice fields from PDF text, bank-line categories, owner note |
-| Local OCR | Tesseract (optional, via pytesseract) | Fallback for images when the vision model is rate limited |
+| Model | Qwen 3.8 27B on Groq (free plan) | Backup photo reader when Gemini is busy; backup text model when gpt-oss-120b hits its daily limit |
+| Local OCR | Tesseract (`apt-get install tesseract-ocr`, via pytesseract) | Last-resort photo reader when every vision model is busy |
 | Python | FastAPI, Uvicorn, Pydantic, httpx, pdfplumber, PyMuPDF, ReportLab, Pillow, jsonschema, RapidFuzz, Faker, openpyxl, pytest, Hypothesis | API, validation, documents, matching, synthetic data, tests |
 | Web | Next.js, React, Tailwind CSS, TypeScript | Upload page, case timeline, reviewer console |
 | Reference | CBIC GST rate notifications; GSTN GSTR-1 / GSTR-3B / GSTR-2B JSON field names; the public GSTIN check-digit algorithm | Rate table, return formats, validation |
 | AI coding tool | Claude | Coding assistant during development |
 
-Every model call is logged with the provider and model that served it, and eval results are reported per model.
+Photos go Gemini 3.8 Flash → Gemini 3.5 Flash → Qwen on Groq → local OCR + text model. If all are busy the request waits and retries (20s, then 60s) before a person is asked to key the document in. Every model call is logged with the provider and model that served it, and eval results are reported per model.
 
 ## Team
 

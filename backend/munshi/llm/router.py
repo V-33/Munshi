@@ -1,6 +1,8 @@
 """Routes each request to a model and falls back on rate limits. Every call is logged with the model used.
 
-    vision tasks: Gemini -> (local OCR -> Groq)
+    vision tasks: Gemini (3.8, then 3.5 Flash) -> Qwen vision on Groq -> (local OCR -> Groq text)
+    If every provider is busy, the request waits and the whole chain is retried (MUNSHI_RETRY_WAITS seconds)
+    before anything is handed to a person.
     text tasks:   Groq   -> Gemini
 
 Modes (MUNSHI_LLM_MODE):
@@ -16,7 +18,7 @@ import time
 from . import ocr
 from .base import CallRecord, LLMRequest, LLMResult, NotAvailable, ProviderError, RateLimited
 from .gemini import GeminiProvider
-from .groq import GroqProvider
+from .groq import GroqProvider, GroqVisionProvider
 from ..paths import load_env
 from .recorded import Recordings
 
@@ -25,7 +27,7 @@ load_env()
 
 class Router:
     def __init__(self, mode: str | None = None, providers: dict | None = None, recordings: Recordings | None = None):
-        self.providers = providers or {"gemini": GeminiProvider(), "groq": GroqProvider()}
+        self.providers = providers or {"gemini": GeminiProvider(), "groq_vision": GroqVisionProvider(), "groq": GroqProvider()}
         any_key = any(p.available() for p in self.providers.values())
         self.mode = mode or os.getenv("MUNSHI_LLM_MODE") or ("live" if any_key else "replay")
         self.recordings = recordings or Recordings()
@@ -33,7 +35,7 @@ class Router:
 
     def _chain(self, req: LLMRequest):
         if req.images:
-            return [("gemini", False), ("groq", True)]  # (provider, via OCR)
+            return [("gemini", False), ("groq_vision", False), ("groq", True)]  # (provider, via OCR)
         return [("groq", False), ("gemini", False)]
 
     def complete(self, req: LLMRequest) -> LLMResult:
@@ -47,7 +49,20 @@ class Router:
         if self.mode == "replay":
             self._record(req, "none", "none", False, 0, False, None, "no recording")
             raise NotAvailable(f"no recorded response for {req.task}")
-        first, last_err = None, None
+        waits = [int(w) for w in os.getenv("MUNSHI_RETRY_WAITS", "20,60").split(",") if w.strip()]
+        for wait in [0] + waits:
+            if wait:
+                time.sleep(wait)
+            try:
+                return self._try_chain(req)
+            except NotAvailable as e:
+                if not getattr(e, "busy", False):
+                    raise
+                last = e
+        raise last
+
+    def _try_chain(self, req: LLMRequest) -> LLMResult:
+        first, last_err, busy = None, None, False
         for name, via_ocr in self._chain(req):
             prov = self.providers.get(name)
             if prov is None or not prov.available():
@@ -63,7 +78,7 @@ class Router:
             try:
                 data = prov.complete_json(sub)
             except RateLimited as e:
-                last_err = e
+                last_err, busy = e, True
                 self._record(req, name, prov.model, False, int((time.time() - t0) * 1000), False, first, f"rate limited: {e}")
                 first = first or name
                 continue
@@ -77,7 +92,9 @@ class Router:
             self._record(req, name, model, True, ms, False, first, None)
             self.recordings.put(req, name, model, data)
             return LLMResult(data, name, model, ms, fallback_from=first)
-        raise NotAvailable(f"no provider could serve {req.task}: {last_err}")
+        err = NotAvailable(f"no provider could serve {req.task}: {last_err}")
+        err.busy = busy or " 503" in str(last_err) or "high demand" in str(last_err)
+        raise err
 
     def _record(self, req, provider, model, ok, ms, cached, fallback_from, error):
         self.log.append(CallRecord(req.task, provider, model, ok, ms, cached, fallback_from, error))
