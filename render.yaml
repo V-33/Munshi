@@ -1,0 +1,20 @@
+# Render blueprint for the Munshi API (free web service). Keys are entered in the Render dashboard, never here.
+services:
+  - type: web
+    name: munshi-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: cd backend && PYTHONPATH=.:.. uvicorn munshi.api:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      - key: MUNSHI_DATA_DIR
+        value: /tmp/munshi
+      - key: MUNSHI_CORS
+        sync: false   # the Vercel URL of the web app, e.g. https://munshi.vercel.app
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
