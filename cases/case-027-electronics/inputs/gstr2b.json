@@ -1,0 +1,312 @@
+{
+  "data": {
+    "gstin": "36OQKFV9167J3Z0",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "36JAYCE9125Y1ZT",
+          "trdnm": "Dyal & Sons",
+          "inv": [
+            {
+              "inum": "D&/5814",
+              "typ": "R",
+              "dt": "26-11-2026",
+              "val": 268522.1,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 227561.1,
+                  "igst": 0.0,
+                  "cgst": 20480.5,
+                  "sgst": 20480.5,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "D&/2563",
+              "typ": "R",
+              "dt": "22-11-2026",
+              "val": 234318.5,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 198575.0,
+                  "igst": 0.0,
+                  "cgst": 17871.75,
+                  "sgst": 17871.75,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36OTVCK8578Y1Z3",
+          "trdnm": "Chacko Marketing",
+          "inv": [
+            {
+              "inum": "CM/8866",
+              "typ": "R",
+              "dt": "04-11-2026",
+              "val": 156013.6,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 132214.9,
+                  "igst": 0.0,
+                  "cgst": 11899.35,
+                  "sgst": 11899.35,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "CM/2547",
+              "typ": "R",
+              "dt": "12-11-2026",
+              "val": 157011.04,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 133060.2,
+                  "igst": 0.0,
+                  "cgst": 11975.42,
+                  "sgst": 11975.42,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27YELCG7457O3ZR",
+          "trdnm": "Om Pvt Ltd",
+          "inv": [
+            {
+              "inum": "OP/3073",
+              "typ": "R",
+              "dt": "17-11-2026",
+              "val": 231534.99,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 196216.1,
+                  "igst": 35318.89,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "OP/1565",
+              "typ": "R",
+              "dt": "04-11-2026",
+              "val": 135751.92,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 115044.0,
+                  "igst": 20707.92,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "OP/9934",
+              "typ": "R",
+              "dt": "16-11-2026",
+              "val": 188911.96,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 160094.88,
+                  "igst": 28817.08,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29ZPPCK0968T3ZN",
+          "trdnm": "Sidhu Suppliers",
+          "inv": [
+            {
+              "inum": "SS/6807",
+              "typ": "R",
+              "dt": "01-11-2026",
+              "val": 164871.96,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 139722.0,
+                  "igst": 25149.96,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36KAOCH4289D2ZY",
+          "trdnm": "Baral Wholesale",
+          "inv": [
+            {
+              "inum": "BW/8537",
+              "typ": "R",
+              "dt": "22-11-2026",
+              "val": 118844.88,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 100716.0,
+                  "igst": 0.0,
+                  "cgst": 9064.44,
+                  "sgst": 9064.44,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36XDMPV5315G3ZK",
+          "trdnm": "Om & Sons",
+          "inv": [
+            {
+              "inum": "O&/8163",
+              "typ": "R",
+              "dt": "26-11-2026",
+              "val": 52309.4,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 44330.0,
+                  "igst": 0.0,
+                  "cgst": 3989.7,
+                  "sgst": 3989.7,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36LPRCA7586J1ZO",
+          "trdnm": "Netlink Fibre Pvt Ltd",
+          "inv": [
+            {
+              "inum": "NF/1093",
+              "typ": "R",
+              "dt": "26-11-2026",
+              "val": 2891.0,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2450.0,
+                  "igst": 0.0,
+                  "cgst": 220.5,
+                  "sgst": 220.5,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": [
+        {
+          "ctin": "36KAOCH4289D2ZY",
+          "trdnm": "Baral Wholesale",
+          "nt": [
+            {
+              "ntnum": "CN-35",
+              "typ": "C",
+              "dt": "28-11-2026",
+              "val": 39614.96,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 33572.0,
+                  "igst": 0.0,
+                  "cgst": 3021.48,
+                  "sgst": 3021.48,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

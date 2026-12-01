@@ -1,0 +1,26 @@
+[
+  {
+    "type": "tax_mismatch",
+    "ref": "invoices/purchase_02.pdf"
+  },
+  {
+    "type": "payment_name_mismatch",
+    "ref": "N0808868222"
+  },
+  {
+    "type": "suspicious_instruction",
+    "ref": "invoices/purchase_06.jpg"
+  },
+  {
+    "type": "wrong_period",
+    "ref": "invoices/purchase_12.pdf"
+  },
+  {
+    "type": "duplicate",
+    "ref": "invoices/IMG_wa_05_copy.pdf"
+  },
+  {
+    "type": "payment_without_invoice",
+    "ref": "U2669742673"
+  }
+]

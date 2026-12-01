@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq_vision",
+  "model": "qwen/qwen3.8-27b",
+  "data": {
+    "title": "invoice",
+    "number": "RT/7363",
+    "date": "2026-11-18",
+    "seller_name": "ROHAN TRADERS",
+    "seller_gstin": "29GRVCZ5482M3ZS",
+    "buyer_name": "ThreadLane Apparel",
+    "buyer_gstin": "36WNGFT8303E2ZW",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Toilet soap",
+        "hsn": "3401",
+        "qty": 284,
+        "uqc": "NOS",
+        "unit_price": 21.16,
+        "taxable_value": 6009.44,
+        "rate_printed": "5",
+        "tax_printed": 300.47
+      }
+    ],
+    "totals": {
+      "taxable": 6009.44,
+      "igst": 300.47,
+      "cgst": null,
+      "sgst": null,
+      "total": 6309.91
+    },
+    "notes": null,
+    "confidence": 1
+  }
+}

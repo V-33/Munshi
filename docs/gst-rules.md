@@ -78,5 +78,11 @@ Net liability is not a table in our GSTR-3B JSON; it goes in `summary.json`. Cre
 
 A human decides when: a supplier GSTIN fails its check digit; a payment over Rs 5,000 has no invoice; a
 document looks like a duplicate; a document cannot be read with enough confidence; a printed tax figure is
-off by more than Rs 1 per line; an item is outside the scope above; or net liability moves more than 50% from
-last month (when last month is given).
+off by more than Rs 1 per line (or, on a bill that prints tax only as totals, the grand total is off by more
+than Rs 1 per line); a bill is dated outside the month; a payment's payee name does not match any bill but its
+amount equals exactly one unpaid bill (the supplier may trade under another name); an item is outside the scope
+above; or net liability moves more than 50% from last month (when last month is given).
+
+A counter return in the POS register (a row with "Against Bill" filled) is a credit note issued to an
+unregistered buyer. It reduces B2CS for its rate and place of supply, and its cash refund reduces that week's
+cash deposit.

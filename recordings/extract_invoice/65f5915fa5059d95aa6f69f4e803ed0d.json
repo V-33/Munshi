@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq_vision",
+  "model": "qwen/qwen3.8-27b",
+  "data": {
+    "title": "invoice",
+    "number": "LT/7081",
+    "date": "2026-11-23",
+    "seller_name": "Ladli Traders",
+    "seller_gstin": "36VIGCN7391U1Z9",
+    "buyer_name": "ThreadLane Apparel",
+    "buyer_gstin": "36WNGFT8303E2ZW",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Hair oil and shampoo",
+        "hsn": "3305",
+        "qty": 167,
+        "uqc": "BTL",
+        "unit_price": 70.67,
+        "taxable_value": 11801.89,
+        "rate_printed": "5",
+        "tax_printed": 590.1
+      }
+    ],
+    "totals": {
+      "taxable": 11801.89,
+      "igst": null,
+      "cgst": 295.05,
+      "sgst": 295.05,
+      "total": 12391.99
+    },
+    "notes": null,
+    "confidence": 1.0
+  }
+}

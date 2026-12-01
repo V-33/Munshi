@@ -1,0 +1,8 @@
+{
+  "case_id": "hard-005-kirana",
+  "seed": 14564737,
+  "archetype": "kirana",
+  "mess": 1.0,
+  "hard": true,
+  "generator": "datagen v2"
+}

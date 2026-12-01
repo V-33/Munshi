@@ -11,6 +11,9 @@ import pymupdf as fitz
 from PIL import Image, ImageEnhance, ImageFilter
 from reportlab.lib.pagesizes import A4
 from reportlab.pdfgen import canvas
+from reportlab import rl_config
+
+rl_config.invariant = 1  # no creation timestamp or random document id: the same seed gives the same bytes
 
 from .world import STATES
 

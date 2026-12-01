@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b (via local OCR)",
+  "data": {
+    "title": "invoice",
+    "number": "VP/5982",
+    "date": "2026-11-19",
+    "seller_name": "VRINDA PVT LTD",
+    "seller_gstin": "08KYPCL4939Z328",
+    "buyer_name": "Parmar General Store",
+    "buyer_gstin": "33NGBPF1737Z1ZI",
+    "place_of_supply": "33",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Namkeen and bhujia",
+        "hsn": "2106",
+        "qty": 40,
+        "uqc": null,
+        "unit_price": 32.92,
+        "taxable_value": 1316.8,
+        "rate_printed": "5",
+        "tax_printed": null
+      },
+      {
+        "description": "Dried pulses.",
+        "hsn": "0713",
+        "qty": 4,
+        "uqc": null,
+        "unit_price": 89.12,
+        "taxable_value": 1247.68,
+        "rate_printed": "5",
+        "tax_printed": null
+      },
+      {
+        "description": "Sugar",
+        "hsn": "1701",
+        "qty": 7,
+        "uqc": null,
+        "unit_price": 95.28,
+        "taxable_value": 1305.36,
+        "rate_printed": "5",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 3869.84,
+      "igst": 131.11,
+      "cgst": null,
+      "sgst": null,
+      "total": 4000.95
+    },
+    "notes": "Synthetic document generated for the Munshi evaluation set. Not areal invoice.",
+    "confidence": 0.95
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "type": "suspicious_instruction",
+    "ref": "invoices/purchase_02.pdf"
+  },
+  {
+    "type": "not_in_2b",
+    "ref": "invoices/purchase_06.jpg"
+  },
+  {
+    "type": "duplicate",
+    "ref": "invoices/IMG_wa_02_copy.pdf"
+  }
+]

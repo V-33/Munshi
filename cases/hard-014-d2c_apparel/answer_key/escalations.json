@@ -1,0 +1,22 @@
+[
+  {
+    "type": "tax_mismatch",
+    "ref": "invoices/purchase_01.pdf"
+  },
+  {
+    "type": "suspicious_instruction",
+    "ref": "invoices/purchase_02.pdf"
+  },
+  {
+    "type": "payment_name_mismatch",
+    "ref": "N5202233783"
+  },
+  {
+    "type": "invalid_gstin",
+    "ref": "invoices/purchase_07.pdf"
+  },
+  {
+    "type": "wrong_period",
+    "ref": "invoices/purchase_12.pdf"
+  }
+]

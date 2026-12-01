@@ -1,0 +1,112 @@
+[
+  {
+    "ref": "N1014419289",
+    "category": "Rent",
+    "docs": [
+      "LM/5162"
+    ]
+  },
+  {
+    "ref": "N7172418813",
+    "category": "Purchases",
+    "docs": [
+      "AP/4874"
+    ]
+  },
+  {
+    "ref": "N3684125750",
+    "category": "Purchases",
+    "docs": [
+      "ME/4139"
+    ]
+  },
+  {
+    "ref": "U5135306665",
+    "category": "Staff welfare",
+    "docs": [
+      "BC/1619"
+    ]
+  },
+  {
+    "ref": "N4720373676",
+    "category": "Purchases",
+    "docs": [
+      "ME/4139"
+    ]
+  },
+  {
+    "ref": "N3460643774",
+    "category": "Receipt from customer",
+    "docs": [
+      "INV/2627/0103"
+    ]
+  },
+  {
+    "ref": "U2854082345",
+    "category": "Fuel",
+    "docs": [
+      "CF/7239"
+    ]
+  },
+  {
+    "ref": "U3768786786",
+    "category": "Internet and phone",
+    "docs": [
+      "SB/6026"
+    ]
+  },
+  {
+    "ref": "N7288797814",
+    "category": "Receipt from customer",
+    "docs": [
+      "INV/2627/0102"
+    ]
+  },
+  {
+    "ref": "N2726152482",
+    "category": "Receipt from customer",
+    "docs": [
+      "INV/2627/0105"
+    ]
+  },
+  {
+    "ref": "N8259521172",
+    "category": "Receipt from customer",
+    "docs": [
+      "INV/2627/0102"
+    ]
+  },
+  {
+    "ref": "N1630136537",
+    "category": "Purchases",
+    "docs": [
+      "TA/4701"
+    ]
+  },
+  {
+    "ref": "N1199911757",
+    "category": "Receipt from customer",
+    "docs": [
+      "INV/2627/0104"
+    ]
+  },
+  {
+    "ref": "N3399462795",
+    "category": "Purchases",
+    "docs": [
+      "TA/4701"
+    ]
+  },
+  {
+    "ref": "N9323290592",
+    "category": "Receipt from customer",
+    "docs": [
+      "INV/2627/0104"
+    ]
+  },
+  {
+    "ref": "U8935126951",
+    "category": "Bank charges",
+    "docs": []
+  }
+]

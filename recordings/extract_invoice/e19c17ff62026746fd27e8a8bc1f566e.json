@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq_vision",
+  "model": "qwen/qwen3.8-27b",
+  "data": {
+    "title": "invoice",
+    "number": "AC/4887",
+    "date": "2026-11-14",
+    "seller_name": "APTE CATERERS",
+    "seller_gstin": "27LIBCS7075W1ZH",
+    "buyer_name": "Gokhale General Store",
+    "buyer_gstin": "27CPKPW6226Q22S",
+    "place_of_supply": "27",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Staff lunch",
+        "hsn": "996331",
+        "qty": 1,
+        "uqc": "Nos",
+        "unit_price": 464.58,
+        "taxable_value": 464.58,
+        "rate_printed": "5",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 464.58,
+      "igst": null,
+      "cgst": 11.61,
+      "sgst": 11.61,
+      "total": 487.8
+    },
+    "notes": null,
+    "confidence": 1.0
+  }
+}

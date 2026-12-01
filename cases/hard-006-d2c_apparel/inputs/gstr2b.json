@@ -1,0 +1,210 @@
+{
+  "data": {
+    "gstin": "27OKBFA3971Q3ZZ",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "36XALCF1634W1Z5",
+          "trdnm": "Tella Distributors",
+          "inv": [
+            {
+              "inum": "TD/2314",
+              "typ": "R",
+              "dt": "07-11-2026",
+              "val": 12145.35,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 11567.0,
+                  "igst": 578.35,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "TD/3732",
+              "typ": "R",
+              "dt": "11-11-2026",
+              "val": 19973.77,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 19022.64,
+                  "igst": 951.13,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "TD/4919",
+              "typ": "R",
+              "dt": "15-11-2026",
+              "val": 19973.77,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 19022.64,
+                  "igst": 951.13,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "TD/3316",
+              "typ": "R",
+              "dt": "25-11-2026",
+              "val": 3873.53,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 3282.65,
+                  "igst": 590.88,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27FHMCH0914O1ZO",
+          "trdnm": "Ramaswamy Traders",
+          "inv": [
+            {
+              "inum": "RT/1181",
+              "typ": "R",
+              "dt": "06-11-2026",
+              "val": 30613.1,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 29155.34,
+                  "igst": 0.0,
+                  "cgst": 728.88,
+                  "sgst": 728.88,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29HAJCU2052U3Z7",
+          "trdnm": "Ganga Marketing",
+          "inv": [
+            {
+              "inum": "GM/3207",
+              "typ": "R",
+              "dt": "19-11-2026",
+              "val": 15353.1,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 14622.0,
+                  "igst": 731.1,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27VMJPS9078G3ZO",
+          "trdnm": "Kritika Distributors",
+          "inv": [
+            {
+              "inum": "KD/6311",
+              "typ": "R",
+              "dt": "23-11-2026",
+              "val": 25393.6,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 21520.0,
+                  "igst": 0.0,
+                  "cgst": 1936.8,
+                  "sgst": 1936.8,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27OOYCS2722E2ZV",
+          "trdnm": "Skyline Broadband Pvt Ltd",
+          "inv": [
+            {
+              "inum": "SB/1224",
+              "typ": "R",
+              "dt": "01-11-2026",
+              "val": 1569.4,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1330.0,
+                  "igst": 0.0,
+                  "cgst": 119.7,
+                  "sgst": 119.7,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": []
+    }
+  }
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "type": "tax_mismatch",
+    "ref": "invoices/purchase_01.pdf"
+  },
+  {
+    "type": "payment_name_mismatch",
+    "ref": "U9609105579"
+  },
+  {
+    "type": "suspicious_instruction",
+    "ref": "invoices/purchase_11.pdf"
+  },
+  {
+    "type": "wrong_period",
+    "ref": "invoices/purchase_20.pdf"
+  },
+  {
+    "type": "payment_without_invoice",
+    "ref": "U1404305125"
+  }
+]

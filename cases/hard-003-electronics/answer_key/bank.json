@@ -1,0 +1,258 @@
+[
+  {
+    "ref": "N1384812312",
+    "category": "Purchases",
+    "docs": [
+      "BE/1147"
+    ]
+  },
+  {
+    "ref": "N8728445557",
+    "category": "Purchases",
+    "docs": [
+      "SP/6772"
+    ]
+  },
+  {
+    "ref": "N9372980828",
+    "category": "Rent",
+    "docs": [
+      "BT/4969"
+    ]
+  },
+  {
+    "ref": "U4629842176",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0012"
+    ]
+  },
+  {
+    "ref": "U5102791377",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0002"
+    ]
+  },
+  {
+    "ref": "N8699867682",
+    "category": "Receipt from customer",
+    "docs": [
+      "INV/2627/0101"
+    ]
+  },
+  {
+    "ref": "N1589310997",
+    "category": "Purchases",
+    "docs": [
+      "NM/134"
+    ]
+  },
+  {
+    "ref": "U3129881835",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0007",
+      "B-0019"
+    ]
+  },
+  {
+    "ref": "N8888216685",
+    "category": "Receipt from customer",
+    "docs": [
+      "INV/2627/0102"
+    ]
+  },
+  {
+    "ref": "N9788669519",
+    "category": "Purchases",
+    "docs": [
+      "BE/6294"
+    ]
+  },
+  {
+    "ref": "U0135012965",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0004"
+    ]
+  },
+  {
+    "ref": "N5544592738",
+    "category": "Purchases",
+    "docs": [
+      "NM/3527"
+    ]
+  },
+  {
+    "ref": "N4523241473",
+    "category": "Receipt from customer",
+    "docs": [
+      "INV/2627/0102"
+    ]
+  },
+  {
+    "ref": "U1193393952",
+    "category": "Drawings",
+    "docs": []
+  },
+  {
+    "ref": "U9673055448",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0009"
+    ]
+  },
+  {
+    "ref": "N8159349973",
+    "category": "Purchases",
+    "docs": [
+      "NM/3559"
+    ]
+  },
+  {
+    "ref": "U0860226651",
+    "category": "Purchases - no invoice",
+    "docs": []
+  },
+  {
+    "ref": "U4688238881",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0008",
+      "B-0010"
+    ]
+  },
+  {
+    "ref": "N2511069114",
+    "category": "Purchases",
+    "docs": [
+      "SP/196"
+    ]
+  },
+  {
+    "ref": "U8744666689",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0001"
+    ]
+  },
+  {
+    "ref": "N2225424788",
+    "category": "Purchases",
+    "docs": [
+      "BE/7790"
+    ]
+  },
+  {
+    "ref": "U0210039884",
+    "category": "Internet and phone",
+    "docs": [
+      "NF/5363"
+    ]
+  },
+  {
+    "ref": "U2877007240",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0005"
+    ]
+  },
+  {
+    "ref": "N3063570902",
+    "category": "Purchases",
+    "docs": [
+      "D&/5270"
+    ]
+  },
+  {
+    "ref": "U1633509635",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0011"
+    ]
+  },
+  {
+    "ref": "U8527269316",
+    "category": "Staff welfare",
+    "docs": [
+      "NC/6043"
+    ]
+  },
+  {
+    "ref": "N5210467886",
+    "category": "Purchases",
+    "docs": [
+      "BE/7790"
+    ]
+  },
+  {
+    "ref": "U1079637951",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0013"
+    ]
+  },
+  {
+    "ref": "U9890596030",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0014",
+      "B-0015"
+    ]
+  },
+  {
+    "ref": "U8425602088",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0016"
+    ]
+  },
+  {
+    "ref": "N2795260503",
+    "category": "Purchases",
+    "docs": [
+      "JI/3640"
+    ]
+  },
+  {
+    "ref": "U7235497511",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0003"
+    ]
+  },
+  {
+    "ref": "U0516565084",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0017"
+    ]
+  },
+  {
+    "ref": "U2725202490",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0018"
+    ]
+  },
+  {
+    "ref": "U3769661866",
+    "category": "Fuel",
+    "docs": [
+      "HF/852"
+    ]
+  },
+  {
+    "ref": "U4135168467",
+    "category": "Bank charges",
+    "docs": []
+  },
+  {
+    "ref": "U9028235504",
+    "category": "Sales receipts",
+    "docs": [
+      "B-0006"
+    ]
+  }
+]

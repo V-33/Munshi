@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "data": {
+    "title": "invoice",
+    "number": "GE/4727",
+    "date": "2026-11-08",
+    "seller_name": "GANGA ENTERPRISES",
+    "seller_gstin": "33WTDCT4517Q1ZB",
+    "buyer_name": "Parmar General Store",
+    "buyer_gstin": "33NGBPF1737Z1ZI",
+    "place_of_supply": "33",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Potatoes",
+        "hsn": "0701",
+        "qty": 30,
+        "uqc": "",
+        "unit_price": 31.0,
+        "taxable_value": 930.0,
+        "rate_printed": "0",
+        "tax_printed": null
+      },
+      {
+        "description": "Biscuits",
+        "hsn": "1905",
+        "qty": 64,
+        "uqc": "",
+        "unit_price": 14.65,
+        "taxable_value": 937.6,
+        "rate_printed": "5",
+        "tax_printed": null
+      },
+      {
+        "description": "Wheat flour (atta)",
+        "hsn": "1101",
+        "qty": 25,
+        "uqc": "",
+        "unit_price": 38.0,
+        "taxable_value": 950.0,
+        "rate_printed": "5",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 2817.6,
+      "igst": null,
+      "cgst": 47.19,
+      "sgst": 47.19,
+      "total": 2911.98
+    },
+    "notes": null,
+    "confidence": 0.95
+  }
+}

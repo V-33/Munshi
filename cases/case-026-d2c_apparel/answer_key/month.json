@@ -1,0 +1,2592 @@
+{
+  "business": {
+    "name": "KurtaStory Apparel",
+    "gstin": "24YQAFO0103F2ZK",
+    "state_code": "24",
+    "archetype": "d2c_apparel"
+  },
+  "period": "2026-11",
+  "documents": [
+    {
+      "doc_id": "S-B-0006",
+      "kind": "sales_invoice",
+      "number": "B-0006",
+      "date": "2026-11-01",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "07"
+      },
+      "place_of_supply": "07",
+      "lines": [
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 1.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "804.87"
+        },
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 3.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "185.52"
+        },
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 3.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "2747.25"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          12,
+          13,
+          14
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0050",
+      "kind": "sales_invoice",
+      "number": "B-0050",
+      "date": "2026-11-01",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 2.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "298.92"
+        },
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 3.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "3330.00"
+        },
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 2.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "73.64"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          99,
+          100,
+          101
+        ]
+      }
+    },
+    {
+      "doc_id": "P-05",
+      "kind": "purchase_invoice",
+      "number": "GW/5464",
+      "date": "2026-11-03",
+      "counterparty": {
+        "name": "Ganesh Wholesale",
+        "gstin": "24UHSCK7500K1ZA",
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 25.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "3290.00"
+        },
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 10.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "3351.50"
+        },
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 4.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "2995.20"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_05.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "S-B-0013",
+      "kind": "sales_invoice",
+      "number": "B-0013",
+      "date": "2026-11-03",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "33"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 3.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "2991.42"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          26
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0017",
+      "kind": "sales_invoice",
+      "number": "B-0017",
+      "date": "2026-11-03",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "19"
+      },
+      "place_of_supply": "19",
+      "lines": [
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 1.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "131.78"
+        },
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 1.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "994.99"
+        },
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 3.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "129.27"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          33,
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0030",
+      "kind": "sales_invoice",
+      "number": "B-0030",
+      "date": "2026-11-03",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 1.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "59.22"
+        },
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 3.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "1708.92"
+        },
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 3.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "728.67"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          61,
+          62,
+          63
+        ]
+      }
+    },
+    {
+      "doc_id": "P-07",
+      "kind": "purchase_invoice",
+      "number": "SI/107",
+      "date": "2026-11-04",
+      "counterparty": {
+        "name": "Sagar Industries",
+        "gstin": "24KXUCE0318Z1ZR",
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 237.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "4751.85"
+        },
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 69.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "4704.42"
+        },
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 28.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "4641.56"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_07.pdf"
+      },
+      "in_gstr2b": false
+    },
+    {
+      "doc_id": "S-B-0033",
+      "kind": "sales_invoice",
+      "number": "B-0033",
+      "date": "2026-11-04",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "09"
+      },
+      "place_of_supply": "09",
+      "lines": [
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 1.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "1400.00"
+        },
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 3.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "2609.55"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          66,
+          67
+        ]
+      }
+    },
+    {
+      "doc_id": "P-12",
+      "kind": "purchase_invoice",
+      "number": "GW/3755",
+      "date": "2026-11-05",
+      "counterparty": {
+        "name": "Ganesh Wholesale",
+        "gstin": "24UHSCK7500K1ZA",
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Plastic packaging (boxes",
+          "hsn": "3923",
+          "qty": 818.0,
+          "uqc": "NOS",
+          "rate": "18",
+          "taxable_value": "4482.64"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_12.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "S-B-0026",
+      "kind": "sales_invoice",
+      "number": "B-0026",
+      "date": "2026-11-05",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 1.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "1760.00"
+        },
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 2.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "469.14"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          53,
+          54
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0032",
+      "kind": "sales_invoice",
+      "number": "B-0032",
+      "date": "2026-11-05",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 2.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "2280.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          65
+        ]
+      }
+    },
+    {
+      "doc_id": "P-08",
+      "kind": "purchase_invoice",
+      "number": "PP/1081",
+      "date": "2026-11-06",
+      "counterparty": {
+        "name": "Pandey Pvt Ltd",
+        "gstin": "27DTZCU5313J3ZG",
+        "state_code": "27"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 44.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "15722.96"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_08.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "P-10",
+      "kind": "purchase_invoice",
+      "number": "WE/4661",
+      "date": "2026-11-06",
+      "counterparty": {
+        "name": "Wishi Enterprises",
+        "gstin": "24DIHPL8137Q2ZJ",
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Shop rent Nov 2026",
+          "hsn": "997212",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "34980.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_10.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "S-B-0035",
+      "kind": "sales_invoice",
+      "number": "B-0035",
+      "date": "2026-11-06",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 3.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "2630.04"
+        },
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 2.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "1733.14"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          69,
+          70
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0040",
+      "kind": "sales_invoice",
+      "number": "B-0040",
+      "date": "2026-11-06",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "07"
+      },
+      "place_of_supply": "07",
+      "lines": [
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 3.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "1572.99"
+        },
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 1.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "1400.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          80,
+          81
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0055",
+      "kind": "sales_invoice",
+      "number": "B-0055",
+      "date": "2026-11-06",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 3.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "1579.08"
+        },
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 1.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "1050.00"
+        },
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 2.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "441.20"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          108,
+          109,
+          110
+        ]
+      }
+    },
+    {
+      "doc_id": "P-01",
+      "kind": "purchase_invoice",
+      "number": "K&/1314",
+      "date": "2026-11-07",
+      "counterparty": {
+        "name": "Kaveri & Sons",
+        "gstin": "24MIUCI3709C1ZT",
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 10.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "4147.60"
+        },
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 51.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "4396.71"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_01.jpg"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "P-09",
+      "kind": "purchase_invoice",
+      "number": "GW/3408",
+      "date": "2026-11-07",
+      "counterparty": {
+        "name": "Ganesh Wholesale",
+        "gstin": "24UHSCK7500K1ZA",
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 41.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "5024.14"
+        },
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 21.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "4933.32"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_09.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "S-B-0010",
+      "kind": "sales_invoice",
+      "number": "B-0010",
+      "date": "2026-11-07",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "36"
+      },
+      "place_of_supply": "36",
+      "lines": [
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 1.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "234.10"
+        },
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 3.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "176.70"
+        },
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 1.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "881.67"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          20,
+          21,
+          22
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0022",
+      "kind": "sales_invoice",
+      "number": "B-0022",
+      "date": "2026-11-07",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "19"
+      },
+      "place_of_supply": "19",
+      "lines": [
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 3.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "148.47"
+        },
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 1.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "509.68"
+        },
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 2.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "2240.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          45,
+          46,
+          47
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0039",
+      "kind": "sales_invoice",
+      "number": "B-0039",
+      "date": "2026-11-07",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 3.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "89.07"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          79
+        ]
+      }
+    },
+    {
+      "doc_id": "P-02",
+      "kind": "purchase_invoice",
+      "number": "NM/7222",
+      "date": "2026-11-08",
+      "counterparty": {
+        "name": "Naik Marketing",
+        "gstin": "24LPZCK0297H2ZT",
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 136.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "13982.16"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_02.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "P-04",
+      "kind": "purchase_invoice",
+      "number": "GT/9549",
+      "date": "2026-11-08",
+      "counterparty": {
+        "name": "Ganga Traders",
+        "gstin": "07XYUCT4905I2ZT",
+        "state_code": "07"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 73.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "9584.17"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_04.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "S-B-0021",
+      "kind": "sales_invoice",
+      "number": "B-0021",
+      "date": "2026-11-08",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "19"
+      },
+      "place_of_supply": "19",
+      "lines": [
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 2.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "1543.28"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          44
+        ]
+      }
+    },
+    {
+      "doc_id": "P-13",
+      "kind": "purchase_invoice",
+      "number": "GC/7827",
+      "date": "2026-11-09",
+      "counterparty": {
+        "name": "Goyal Caterers",
+        "gstin": "24METCD3271O2ZH",
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Staff lunch",
+          "hsn": "996331",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "5",
+          "taxable_value": "1660.00",
+          "itc_blocked": true
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_13.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "S-B-0007",
+      "kind": "sales_invoice",
+      "number": "B-0007",
+      "date": "2026-11-09",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "36"
+      },
+      "place_of_supply": "36",
+      "lines": [
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 3.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "1428.84"
+        },
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 2.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "2980.00"
+        },
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 1.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "44.01"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          15,
+          16,
+          17
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0023",
+      "kind": "sales_invoice",
+      "number": "B-0023",
+      "date": "2026-11-09",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "19"
+      },
+      "place_of_supply": "19",
+      "lines": [
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 1.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "733.95"
+        },
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 3.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "152.79"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          48,
+          49
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0024",
+      "kind": "sales_invoice",
+      "number": "B-0024",
+      "date": "2026-11-09",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "07"
+      },
+      "place_of_supply": "07",
+      "lines": [
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 3.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "1613.04"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          50
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0025",
+      "kind": "sales_invoice",
+      "number": "B-0025",
+      "date": "2026-11-09",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "33"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 1.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "440.79"
+        },
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 1.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "936.53"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          51,
+          52
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0036",
+      "kind": "sales_invoice",
+      "number": "B-0036",
+      "date": "2026-11-09",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "36"
+      },
+      "place_of_supply": "36",
+      "lines": [
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 1.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "1420.00"
+        },
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 2.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "1200.88"
+        },
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 1.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "45.56"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          71,
+          72,
+          73
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0053",
+      "kind": "sales_invoice",
+      "number": "B-0053",
+      "date": "2026-11-09",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "19"
+      },
+      "place_of_supply": "19",
+      "lines": [
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 1.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "64.21"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          105
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0003",
+      "kind": "sales_invoice",
+      "number": "B-0003",
+      "date": "2026-11-10",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 3.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "2456.01"
+        },
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 2.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "3420.00"
+        },
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 3.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "599.25"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0037",
+      "kind": "sales_invoice",
+      "number": "B-0037",
+      "date": "2026-11-10",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "33"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 3.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "3720.00"
+        },
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 3.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "111.18"
+        },
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 1.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "251.91"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          74,
+          75,
+          76
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0011",
+      "kind": "sales_invoice",
+      "number": "B-0011",
+      "date": "2026-11-11",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 3.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "112.11"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          23
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0020",
+      "kind": "sales_invoice",
+      "number": "B-0020",
+      "date": "2026-11-12",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "07"
+      },
+      "place_of_supply": "07",
+      "lines": [
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 1.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "31.79"
+        },
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 3.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "665.16"
+        },
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 3.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "1735.11"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          41,
+          42,
+          43
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0051",
+      "kind": "sales_invoice",
+      "number": "B-0051",
+      "date": "2026-11-12",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "07"
+      },
+      "place_of_supply": "07",
+      "lines": [
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 1.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "687.58"
+        },
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 3.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "377.88"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          102,
+          103
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0052",
+      "kind": "sales_invoice",
+      "number": "B-0052",
+      "date": "2026-11-12",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 2.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "78.90"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          104
+        ]
+      }
+    },
+    {
+      "doc_id": "P-03",
+      "kind": "purchase_invoice",
+      "number": "NM/7444",
+      "date": "2026-11-13",
+      "counterparty": {
+        "name": "Naik Marketing",
+        "gstin": "24LPZCK0297H2ZT",
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 71.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "6958.00"
+        },
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 371.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "7011.90"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_03.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "P-14",
+      "kind": "purchase_invoice",
+      "number": "CF/2106",
+      "date": "2026-11-13",
+      "counterparty": {
+        "name": "City Fuels",
+        "gstin": "24LXMCD4152J3ZX",
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Diesel",
+          "hsn": "2710",
+          "qty": 14.0,
+          "uqc": "LTR",
+          "rate": "NONGST",
+          "taxable_value": "1305.78"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_14.jpg"
+      },
+      "in_gstr2b": false
+    },
+    {
+      "doc_id": "S-B-0049",
+      "kind": "sales_invoice",
+      "number": "B-0049",
+      "date": "2026-11-13",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "33"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 2.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "1495.16"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          98
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0034",
+      "kind": "sales_invoice",
+      "number": "B-0034",
+      "date": "2026-11-14",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 2.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "1597.12"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          68
+        ]
+      }
+    },
+    {
+      "doc_id": "P-11",
+      "kind": "purchase_invoice",
+      "number": "NF/5613",
+      "date": "2026-11-15",
+      "counterparty": {
+        "name": "Netlink Fibre Pvt Ltd",
+        "gstin": "24EHACC2901K1ZL",
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Broadband Nov 2026",
+          "hsn": "9984",
+          "qty": 1.0,
+          "uqc": "OTH",
+          "rate": "18",
+          "taxable_value": "1020.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_11.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "S-B-0005",
+      "kind": "sales_invoice",
+      "number": "B-0005",
+      "date": "2026-11-15",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "36"
+      },
+      "place_of_supply": "36",
+      "lines": [
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 3.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "648.63"
+        },
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 2.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "658.80"
+        },
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 2.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "107.40"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          9,
+          10,
+          11
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0054",
+      "kind": "sales_invoice",
+      "number": "B-0054",
+      "date": "2026-11-15",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 3.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "341.13"
+        },
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 2.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "1545.22"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          106,
+          107
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0008",
+      "kind": "sales_invoice",
+      "number": "B-0008",
+      "date": "2026-11-16",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "36"
+      },
+      "place_of_supply": "36",
+      "lines": [
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 1.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "100.10"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          18
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0046",
+      "kind": "sales_invoice",
+      "number": "B-0046",
+      "date": "2026-11-16",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "36"
+      },
+      "place_of_supply": "36",
+      "lines": [
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 1.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "783.76"
+        },
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 2.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "2960.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          91,
+          92
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0048",
+      "kind": "sales_invoice",
+      "number": "B-0048",
+      "date": "2026-11-16",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "07"
+      },
+      "place_of_supply": "07",
+      "lines": [
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 1.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "257.22"
+        },
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 3.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "2454.84"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          96,
+          97
+        ]
+      }
+    },
+    {
+      "doc_id": "P-06",
+      "kind": "purchase_invoice",
+      "number": "PP/1454",
+      "date": "2026-11-18",
+      "counterparty": {
+        "name": "Pandey Pvt Ltd",
+        "gstin": "27DTZCU5313J3ZG",
+        "state_code": "27"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 6.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "4212.00"
+        },
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 164.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "4598.56"
+        },
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 37.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "4535.46"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_06.pdf"
+      },
+      "in_gstr2b": true
+    },
+    {
+      "doc_id": "S-B-0014",
+      "kind": "sales_invoice",
+      "number": "B-0014",
+      "date": "2026-11-19",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 3.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "134.43"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          27
+        ]
+      }
+    },
+    {
+      "doc_id": "S-INV/2627/0101",
+      "kind": "sales_invoice",
+      "number": "INV/2627/0101",
+      "date": "2026-11-19",
+      "counterparty": {
+        "name": "Advay Marketing",
+        "gstin": "24NCGCI6197T1Z4",
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 3.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "1802.73"
+        },
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 4.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "169.68"
+        }
+      ],
+      "source": {
+        "file": "invoices/sales_01.pdf"
+      }
+    },
+    {
+      "doc_id": "S-INV/2627/0102",
+      "kind": "sales_invoice",
+      "number": "INV/2627/0102",
+      "date": "2026-11-19",
+      "counterparty": {
+        "name": "Zachariah & Sons",
+        "gstin": "24EPCCW2302K1ZN",
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 4.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "393.76"
+        }
+      ],
+      "source": {
+        "file": "invoices/sales_02.pdf"
+      }
+    },
+    {
+      "doc_id": "S-INV/2627/0103",
+      "kind": "sales_invoice",
+      "number": "INV/2627/0103",
+      "date": "2026-11-19",
+      "counterparty": {
+        "name": "Navkar Agencies",
+        "gstin": "32OTSCX4853M2Z2",
+        "state_code": "32"
+      },
+      "place_of_supply": "32",
+      "lines": [
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 4.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "113.08"
+        },
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 6.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "955.02"
+        }
+      ],
+      "source": {
+        "file": "invoices/sales_03.pdf"
+      }
+    },
+    {
+      "doc_id": "S-B-0004",
+      "kind": "sales_invoice",
+      "number": "B-0004",
+      "date": "2026-11-20",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "09"
+      },
+      "place_of_supply": "09",
+      "lines": [
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 3.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "1893.09"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          8
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0015",
+      "kind": "sales_invoice",
+      "number": "B-0015",
+      "date": "2026-11-20",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 1.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "895.94"
+        },
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 3.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "112.71"
+        },
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 3.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "456.30"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          28,
+          29,
+          30
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0028",
+      "kind": "sales_invoice",
+      "number": "B-0028",
+      "date": "2026-11-20",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "19"
+      },
+      "place_of_supply": "19",
+      "lines": [
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 1.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "475.52"
+        },
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 3.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "630.06"
+        },
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 1.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "1040.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          56,
+          57,
+          58
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0041",
+      "kind": "sales_invoice",
+      "number": "B-0041",
+      "date": "2026-11-20",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "33"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 3.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "400.47"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          82
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0002",
+      "kind": "sales_invoice",
+      "number": "B-0002",
+      "date": "2026-11-21",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "36"
+      },
+      "place_of_supply": "36",
+      "lines": [
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 2.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "194.92"
+        },
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 1.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "54.95"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0038",
+      "kind": "sales_invoice",
+      "number": "B-0038",
+      "date": "2026-11-21",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "19"
+      },
+      "place_of_supply": "19",
+      "lines": [
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 1.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "1160.00"
+        },
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 1.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "33.54"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          77,
+          78
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0012",
+      "kind": "sales_invoice",
+      "number": "B-0012",
+      "date": "2026-11-22",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "33"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 3.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "507.51"
+        },
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 2.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "116.02"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          24,
+          25
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0016",
+      "kind": "sales_invoice",
+      "number": "B-0016",
+      "date": "2026-11-23",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "09"
+      },
+      "place_of_supply": "09",
+      "lines": [
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 3.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "2063.46"
+        },
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 3.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "4140.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          31,
+          32
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0001",
+      "kind": "sales_invoice",
+      "number": "B-0001",
+      "date": "2026-11-24",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "19"
+      },
+      "place_of_supply": "19",
+      "lines": [
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 1.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "166.26"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          2
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0031",
+      "kind": "sales_invoice",
+      "number": "B-0031",
+      "date": "2026-11-24",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "07"
+      },
+      "place_of_supply": "07",
+      "lines": [
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 1.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "156.35"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          64
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0029",
+      "kind": "sales_invoice",
+      "number": "B-0029",
+      "date": "2026-11-25",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "33"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 3.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "2613.06"
+        },
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 1.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "58.95"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          59,
+          60
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0043",
+      "kind": "sales_invoice",
+      "number": "B-0043",
+      "date": "2026-11-25",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "07"
+      },
+      "place_of_supply": "07",
+      "lines": [
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 3.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "475.56"
+        },
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 3.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "1268.04"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          84,
+          85
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0044",
+      "kind": "sales_invoice",
+      "number": "B-0044",
+      "date": "2026-11-25",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "36"
+      },
+      "place_of_supply": "36",
+      "lines": [
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 1.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "870.81"
+        },
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 1.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "191.51"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          86,
+          87
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0045",
+      "kind": "sales_invoice",
+      "number": "B-0045",
+      "date": "2026-11-26",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 2.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "1208.62"
+        },
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 1.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "1490.00"
+        },
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 2.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "107.04"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          88,
+          89,
+          90
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0009",
+      "kind": "sales_invoice",
+      "number": "B-0009",
+      "date": "2026-11-27",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "09"
+      },
+      "place_of_supply": "09",
+      "lines": [
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 3.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "2585.76"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          19
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0019",
+      "kind": "sales_invoice",
+      "number": "B-0019",
+      "date": "2026-11-27",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 1.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "595.31"
+        },
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 3.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "5130.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          39,
+          40
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0042",
+      "kind": "sales_invoice",
+      "number": "B-0042",
+      "date": "2026-11-27",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "33"
+      },
+      "place_of_supply": "33",
+      "lines": [
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 3.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "5400.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          83
+        ]
+      }
+    },
+    {
+      "doc_id": "PCN-01",
+      "kind": "credit_note_received",
+      "number": "CN-51",
+      "date": "2026-11-28",
+      "counterparty": {
+        "name": "Ganesh Wholesale",
+        "gstin": "24UHSCK7500K1ZA",
+        "state_code": "24"
+      },
+      "place_of_supply": "24",
+      "lines": [
+        {
+          "description": "Hair oil and shampoo (return)",
+          "hsn": "3305",
+          "qty": 5.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "658.00"
+        }
+      ],
+      "source": {
+        "file": "invoices/purchase_credit_note_01.pdf"
+      },
+      "in_gstr2b": true,
+      "original_number": "GW/5464"
+    },
+    {
+      "doc_id": "S-B-0047",
+      "kind": "sales_invoice",
+      "number": "B-0047",
+      "date": "2026-11-28",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 3.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "777.24"
+        },
+        {
+          "description": "T-shirts",
+          "hsn": "6109",
+          "qty": 1.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "949.45"
+        },
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 3.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "4680.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          93,
+          94,
+          95
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0018",
+      "kind": "sales_invoice",
+      "number": "B-0018",
+      "date": "2026-11-30",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "19"
+      },
+      "place_of_supply": "19",
+      "lines": [
+        {
+          "description": "Hair oil and shampoo",
+          "hsn": "3305",
+          "qty": 1.0,
+          "uqc": "BTL",
+          "rate": "5",
+          "taxable_value": "226.44"
+        },
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 3.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "5640.00"
+        },
+        {
+          "description": "Toilet soap",
+          "hsn": "3401",
+          "qty": 2.0,
+          "uqc": "NOS",
+          "rate": "5",
+          "taxable_value": "69.40"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          36,
+          37,
+          38
+        ]
+      }
+    },
+    {
+      "doc_id": "S-B-0027",
+      "kind": "sales_invoice",
+      "number": "B-0027",
+      "date": "2026-11-30",
+      "counterparty": {
+        "name": "Walk-in customer",
+        "gstin": null,
+        "state_code": "27"
+      },
+      "place_of_supply": "27",
+      "lines": [
+        {
+          "description": "Men's trousers",
+          "hsn": "6203",
+          "qty": 2.0,
+          "uqc": "PCS",
+          "rate": "5",
+          "taxable_value": "3780.00"
+        }
+      ],
+      "source": {
+        "file": "sales_register.csv",
+        "rows": [
+          55
+        ]
+      }
+    }
+  ]
+}

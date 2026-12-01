@@ -3,5 +3,6 @@
   "seed": 841140766,
   "archetype": "electronics",
   "mess": 1.0,
-  "generator": "datagen v1"
+  "hard": false,
+  "generator": "datagen v2"
 }

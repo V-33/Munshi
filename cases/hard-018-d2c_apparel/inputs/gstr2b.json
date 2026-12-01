@@ -1,0 +1,264 @@
+{
+  "data": {
+    "gstin": "36EDWFQ2537N3Z2",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "32XRUCA2523W2ZB",
+          "trdnm": "Sibal Enterprises",
+          "inv": [
+            {
+              "inum": "SE/8719",
+              "typ": "R",
+              "dt": "03-11-2026",
+              "val": 10234.07,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 9746.72,
+                  "igst": 487.35,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "SE/8598",
+              "typ": "R",
+              "dt": "24-11-2026",
+              "val": 15246.0,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 14520.0,
+                  "igst": 726.0,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36OWJCT1632L1ZH",
+          "trdnm": "Madhav Enterprises",
+          "inv": [
+            {
+              "inum": "ME/4089",
+              "typ": "R",
+              "dt": "04-11-2026",
+              "val": 9729.72,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 9266.4,
+                  "igst": 0.0,
+                  "cgst": 231.66,
+                  "sgst": 231.66,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "ME/8046",
+              "typ": "R",
+              "dt": "11-11-2026",
+              "val": 19080.18,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 18171.6,
+                  "igst": 0.0,
+                  "cgst": 454.29,
+                  "sgst": 454.29,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "ME/3101",
+              "typ": "R",
+              "dt": "11-11-2026",
+              "val": 2032.25,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1722.25,
+                  "igst": 0.0,
+                  "cgst": 155.0,
+                  "sgst": 155.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24PTXCS5043P3ZZ",
+          "trdnm": "Om Pvt Ltd",
+          "inv": [
+            {
+              "inum": "OP/3531",
+              "typ": "R",
+              "dt": "26-11-2026",
+              "val": 6418.92,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 6113.26,
+                  "igst": 305.66,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36NMJPY6074P3ZI",
+          "trdnm": "Upadhriti Pvt Ltd",
+          "inv": [
+            {
+              "inum": "UP/1966",
+              "typ": "R",
+              "dt": "11-11-2026",
+              "val": 31317.2,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 26540.0,
+                  "igst": 0.0,
+                  "cgst": 2388.6,
+                  "sgst": 2388.6,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36XARCX2082W1ZD",
+          "trdnm": "Skyline Broadband Pvt Ltd",
+          "inv": [
+            {
+              "inum": "SB/2677",
+              "typ": "R",
+              "dt": "11-11-2026",
+              "val": 2348.2,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1990.0,
+                  "igst": 0.0,
+                  "cgst": 179.1,
+                  "sgst": 179.1,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36IFPCY3515N3Z3",
+          "trdnm": "Borde Caterers",
+          "inv": [
+            {
+              "inum": "BC/4656",
+              "typ": "R",
+              "dt": "07-11-2026",
+              "val": 1312.5,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1250.0,
+                  "igst": 0.0,
+                  "cgst": 31.25,
+                  "sgst": 31.25,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": [
+        {
+          "ctin": "32XRUCA2523W2ZB",
+          "trdnm": "Sibal Enterprises",
+          "nt": [
+            {
+              "ntnum": "CN-59",
+              "typ": "C",
+              "dt": "28-11-2026",
+              "val": 694.83,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 661.74,
+                  "igst": 33.09,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

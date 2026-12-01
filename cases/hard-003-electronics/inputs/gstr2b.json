@@ -1,0 +1,306 @@
+{
+  "data": {
+    "gstin": "36KFMFC5724R2Z6",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "36VEICP1813D2ZX",
+          "trdnm": "Baral Enterprises",
+          "inv": [
+            {
+              "inum": "BE/1147",
+              "typ": "R",
+              "dt": "05-11-2026",
+              "val": 64580.22,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 54729.0,
+                  "igst": 0.0,
+                  "cgst": 4925.61,
+                  "sgst": 4925.61,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "BE/7790",
+              "typ": "R",
+              "dt": "19-11-2026",
+              "val": 169368.7,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 143532.8,
+                  "igst": 0.0,
+                  "cgst": 12917.95,
+                  "sgst": 12917.95,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "BE/6294",
+              "typ": "R",
+              "dt": "07-11-2026",
+              "val": 64580.22,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 54729.0,
+                  "igst": 0.0,
+                  "cgst": 4925.61,
+                  "sgst": 4925.61,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36ZKKCG6140O1ZV",
+          "trdnm": "Naksh Marketing",
+          "inv": [
+            {
+              "inum": "NM/134",
+              "typ": "R",
+              "dt": "08-11-2026",
+              "val": 147645.98,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 125123.7,
+                  "igst": 0.0,
+                  "cgst": 11261.14,
+                  "sgst": 11261.14,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "NM/3559",
+              "typ": "R",
+              "dt": "17-11-2026",
+              "val": 53023.9,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 44935.5,
+                  "igst": 0.0,
+                  "cgst": 4044.2,
+                  "sgst": 4044.2,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "NM/3527",
+              "typ": "R",
+              "dt": "09-11-2026",
+              "val": 147542.48,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 125036.0,
+                  "igst": 0.0,
+                  "cgst": 11253.24,
+                  "sgst": 11253.24,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36KDDCB5998K1ZL",
+          "trdnm": "Shree Pvt Ltd",
+          "inv": [
+            {
+              "inum": "SP/6772",
+              "typ": "R",
+              "dt": "06-11-2026",
+              "val": 121812.48,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 103230.9,
+                  "igst": 0.0,
+                  "cgst": 9290.79,
+                  "sgst": 9290.79,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "SP/196",
+              "typ": "R",
+              "dt": "13-11-2026",
+              "val": 89007.64,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 75430.2,
+                  "igst": 0.0,
+                  "cgst": 6788.72,
+                  "sgst": 6788.72,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36JSYCB4717V2Z4",
+          "trdnm": "Jagdish Industries",
+          "inv": [
+            {
+              "inum": "JI/3640",
+              "typ": "R",
+              "dt": "24-11-2026",
+              "val": 107859.9,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 91406.7,
+                  "igst": 0.0,
+                  "cgst": 8226.6,
+                  "sgst": 8226.6,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36PFXPG7877N3ZQ",
+          "trdnm": "Balaji Traders",
+          "inv": [
+            {
+              "inum": "BT/4969",
+              "typ": "R",
+              "dt": "03-11-2026",
+              "val": 52934.8,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 44860.0,
+                  "igst": 0.0,
+                  "cgst": 4037.4,
+                  "sgst": 4037.4,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36UOPCC7019Q2ZI",
+          "trdnm": "Netlink Fibre Pvt Ltd",
+          "inv": [
+            {
+              "inum": "NF/5363",
+              "typ": "R",
+              "dt": "17-11-2026",
+              "val": 2513.4,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2130.0,
+                  "igst": 0.0,
+                  "cgst": 191.7,
+                  "sgst": 191.7,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36PMDCI1689Y2Z9",
+          "trdnm": "Naidu Caterers",
+          "inv": [
+            {
+              "inum": "NC/6043",
+              "typ": "R",
+              "dt": "16-11-2026",
+              "val": 859.64,
+              "pos": "36",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 818.7,
+                  "igst": 0.0,
+                  "cgst": 20.47,
+                  "sgst": 20.47,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": []
+    }
+  }
+}

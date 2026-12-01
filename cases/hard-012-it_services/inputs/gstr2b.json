@@ -1,0 +1,120 @@
+{
+  "data": {
+    "gstin": "27PQQFF3677R2ZY",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "27OWCCK1598X2ZQ",
+          "trdnm": "Mital Enterprises",
+          "inv": [
+            {
+              "inum": "ME/4139",
+              "typ": "R",
+              "dt": "02-11-2026",
+              "val": 115919.42,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 98236.8,
+                  "igst": 0.0,
+                  "cgst": 8841.31,
+                  "sgst": 8841.31,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27ULAPN9136Y2ZE",
+          "trdnm": "Lakshmi Marketing",
+          "inv": [
+            {
+              "inum": "LM/5162",
+              "typ": "R",
+              "dt": "03-11-2026",
+              "val": 31281.8,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 26510.0,
+                  "igst": 0.0,
+                  "cgst": 2385.9,
+                  "sgst": 2385.9,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27HJHCD9888K1ZZ",
+          "trdnm": "Skyline Broadband Pvt Ltd",
+          "inv": [
+            {
+              "inum": "SB/6026",
+              "typ": "R",
+              "dt": "11-11-2026",
+              "val": 2430.8,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2060.0,
+                  "igst": 0.0,
+                  "cgst": 185.4,
+                  "sgst": 185.4,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27KMCCG9464H2ZA",
+          "trdnm": "Butala Caterers",
+          "inv": [
+            {
+              "inum": "BC/1619",
+              "typ": "R",
+              "dt": "05-11-2026",
+              "val": 776.88,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 739.88,
+                  "igst": 0.0,
+                  "cgst": 18.5,
+                  "sgst": 18.5,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": []
+    }
+  }
+}

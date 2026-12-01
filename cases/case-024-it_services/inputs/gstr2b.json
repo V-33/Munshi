@@ -1,0 +1,120 @@
+{
+  "data": {
+    "gstin": "33WJCFY0276Y2Z4",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "33AKACK8433N1ZQ",
+          "trdnm": "Jagrati Traders",
+          "inv": [
+            {
+              "inum": "JT/3303",
+              "typ": "R",
+              "dt": "10-11-2026",
+              "val": 116761.24,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 98950.2,
+                  "igst": 0.0,
+                  "cgst": 8905.52,
+                  "sgst": 8905.52,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "07LEYCE3691B3ZQ",
+          "trdnm": "Devi Pvt Ltd",
+          "inv": [
+            {
+              "inum": "DP/8842",
+              "typ": "R",
+              "dt": "09-11-2026",
+              "val": 58331.65,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 49433.6,
+                  "igst": 8898.05,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33LVUPK0651T1ZI",
+          "trdnm": "Balaji Agencies",
+          "inv": [
+            {
+              "inum": "BA/6626",
+              "typ": "R",
+              "dt": "10-11-2026",
+              "val": 47695.6,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 40420.0,
+                  "igst": 0.0,
+                  "cgst": 3637.8,
+                  "sgst": 3637.8,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33VBDCS8197U3ZK",
+          "trdnm": "Skyline Broadband Pvt Ltd",
+          "inv": [
+            {
+              "inum": "SB/3895",
+              "typ": "R",
+              "dt": "10-11-2026",
+              "val": 2194.8,
+              "pos": "33",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1860.0,
+                  "igst": 0.0,
+                  "cgst": 167.4,
+                  "sgst": 167.4,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": []
+    }
+  }
+}

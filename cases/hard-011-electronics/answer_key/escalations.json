@@ -1,0 +1,18 @@
+[
+  {
+    "type": "payment_name_mismatch",
+    "ref": "N6665352108"
+  },
+  {
+    "type": "tax_mismatch",
+    "ref": "invoices/purchase_05.pdf"
+  },
+  {
+    "type": "wrong_period",
+    "ref": "invoices/purchase_15.pdf"
+  },
+  {
+    "type": "duplicate",
+    "ref": "invoices/IMG_wa_05_copy.pdf"
+  }
+]

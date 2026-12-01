@@ -1,0 +1,243 @@
+{
+  "data": {
+    "gstin": "27BBPFC8564U3Z0",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "27QMECC1420K1ZS",
+          "trdnm": "Gola Industries",
+          "inv": [
+            {
+              "inum": "GI/2709",
+              "typ": "R",
+              "dt": "23-11-2026",
+              "val": 304645.32,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 258174.0,
+                  "igst": 0.0,
+                  "cgst": 23235.66,
+                  "sgst": 23235.66,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29USDCH5896E3ZJ",
+          "trdnm": "Shree Industries",
+          "inv": [
+            {
+              "inum": "SI/1391",
+              "typ": "R",
+              "dt": "05-11-2026",
+              "val": 279338.92,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 236727.9,
+                  "igst": 42611.02,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "SI/3214",
+              "typ": "R",
+              "dt": "02-11-2026",
+              "val": 381679.5,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 323457.2,
+                  "igst": 58222.3,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "SI/7869",
+              "typ": "R",
+              "dt": "12-11-2026",
+              "val": 279338.92,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 236727.9,
+                  "igst": 42611.02,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27ZGZCA0884H1Z2",
+          "trdnm": "Patla Suppliers",
+          "inv": [
+            {
+              "inum": "PS/8093",
+              "typ": "R",
+              "dt": "23-11-2026",
+              "val": 281109.52,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 238228.4,
+                  "igst": 0.0,
+                  "cgst": 21440.56,
+                  "sgst": 21440.56,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29THJCS0935D1ZG",
+          "trdnm": "Ekantika Enterprises",
+          "inv": [
+            {
+              "inum": "EE/4757",
+              "typ": "R",
+              "dt": "16-11-2026",
+              "val": 244328.91,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 207058.4,
+                  "igst": 37270.51,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27VKQPW9852T1ZU",
+          "trdnm": "Vincent Pvt Ltd",
+          "inv": [
+            {
+              "inum": "VP/9013",
+              "typ": "R",
+              "dt": "15-11-2026",
+              "val": 39400.2,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 33390.0,
+                  "igst": 0.0,
+                  "cgst": 3005.1,
+                  "sgst": 3005.1,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27UODCO4211U2ZL",
+          "trdnm": "Netlink Fibre Pvt Ltd",
+          "inv": [
+            {
+              "inum": "NF/8188",
+              "typ": "R",
+              "dt": "12-11-2026",
+              "val": 2655.0,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2250.0,
+                  "igst": 0.0,
+                  "cgst": 202.5,
+                  "sgst": 202.5,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": [
+        {
+          "ctin": "27ZGZCA0884H1Z2",
+          "trdnm": "Patla Suppliers",
+          "nt": [
+            {
+              "ntnum": "CN-54",
+              "typ": "C",
+              "dt": "28-11-2026",
+              "val": 12845.0,
+              "pos": "27",
+              "rev": "N",
+              "itcavl": "Y",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 10885.6,
+                  "igst": 0.0,
+                  "cgst": 979.7,
+                  "sgst": 979.7,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

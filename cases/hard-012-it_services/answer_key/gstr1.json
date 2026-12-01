@@ -1,0 +1,168 @@
+{
+  "gstin": "27PQQFF3677R2ZY",
+  "fp": "112026",
+  "b2b": [
+    {
+      "ctin": "07ZCPCM0183M2Z6",
+      "inv": [
+        {
+          "inum": "INV/2627/0102",
+          "idt": "08-11-2026",
+          "val": 168987.8,
+          "pos": "07",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18.0,
+                "txval": 143210.0,
+                "iamt": 25777.8,
+                "camt": 0.0,
+                "samt": 0.0,
+                "csamt": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "INV/2627/0103",
+          "idt": "08-11-2026",
+          "val": 71106.8,
+          "pos": "07",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18.0,
+                "txval": 60260.0,
+                "iamt": 10846.8,
+                "camt": 0.0,
+                "samt": 0.0,
+                "csamt": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ctin": "27DKCCQ0168K3ZK",
+      "inv": [
+        {
+          "inum": "INV/2627/0104",
+          "idt": "20-11-2026",
+          "val": 6407.4,
+          "pos": "27",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18.0,
+                "txval": 5430.0,
+                "iamt": 0.0,
+                "camt": 488.7,
+                "samt": 488.7,
+                "csamt": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ctin": "27NTKCN3327T3Z6",
+      "inv": [
+        {
+          "inum": "INV/2627/0105",
+          "idt": "19-11-2026",
+          "val": 5085.8,
+          "pos": "27",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18.0,
+                "txval": 4310.0,
+                "iamt": 0.0,
+                "camt": 387.9,
+                "samt": 387.9,
+                "csamt": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ctin": "33USMCM0095W2ZZ",
+      "inv": [
+        {
+          "inum": "INV/2627/0101",
+          "idt": "17-11-2026",
+          "val": 175383.4,
+          "pos": "33",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18.0,
+                "txval": 148630.0,
+                "iamt": 26753.4,
+                "camt": 0.0,
+                "samt": 0.0,
+                "csamt": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "b2cl": [],
+  "b2cs": [],
+  "cdnr": [],
+  "nil": {
+    "inv": []
+  },
+  "hsn": {
+    "hsn_b2b": [
+      {
+        "num": 1,
+        "hsn_sc": "998314",
+        "desc": "IT design and development se",
+        "uqc": "OTH",
+        "qty": 3.0,
+        "rt": 18.0,
+        "txval": 347670.0,
+        "iamt": 62580.6,
+        "camt": 0.0,
+        "samt": 0.0,
+        "csamt": 0.0
+      },
+      {
+        "num": 2,
+        "hsn_sc": "9987",
+        "desc": "Maintenance and repair servi",
+        "uqc": "OTH",
+        "qty": 3.0,
+        "rt": 18.0,
+        "txval": 14170.0,
+        "iamt": 797.4,
+        "camt": 876.6,
+        "samt": 876.6,
+        "csamt": 0.0
+      }
+    ],
+    "hsn_b2c": []
+  }
+}

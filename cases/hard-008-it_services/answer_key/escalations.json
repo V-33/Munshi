@@ -1,0 +1,26 @@
+[
+  {
+    "type": "tax_mismatch",
+    "ref": "invoices/purchase_01.pdf"
+  },
+  {
+    "type": "suspicious_instruction",
+    "ref": "invoices/purchase_02.pdf"
+  },
+  {
+    "type": "invalid_gstin",
+    "ref": "invoices/purchase_03.pdf"
+  },
+  {
+    "type": "wrong_period",
+    "ref": "invoices/purchase_07.pdf"
+  },
+  {
+    "type": "duplicate",
+    "ref": "invoices/IMG_wa_03_copy.pdf"
+  },
+  {
+    "type": "payment_without_invoice",
+    "ref": "U4256170067"
+  }
+]

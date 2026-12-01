@@ -1,0 +1,37 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "data": {
+    "title": "invoice",
+    "number": "BC/8904",
+    "date": "2026-11-07",
+    "seller_name": "BHARGAVA CATERERS",
+    "seller_gstin": "36JVXCY7808Z1ZZ",
+    "buyer_name": "ThreadLane Apparel",
+    "buyer_gstin": "36WNGFT8303E2ZW",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Staff lunch",
+        "hsn": "996331",
+        "qty": 1,
+        "uqc": "",
+        "unit_price": 984.12,
+        "taxable_value": 984.12,
+        "rate_printed": "5",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 984.12,
+      "igst": null,
+      "cgst": 24.6,
+      "sgst": 24.6,
+      "total": 1033.32
+    },
+    "notes": null,
+    "confidence": 0.95
+  }
+}

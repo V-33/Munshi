@@ -8,6 +8,8 @@ import json
 import os
 import shutil
 import sys
+import threading
+import traceback
 import uuid
 from pathlib import Path
 
@@ -34,10 +36,57 @@ def _case(case_id: str) -> Case:
     return CASES[case_id]
 
 
+def _start(c: Case, background: bool) -> None:
+    """Run (or resume) a case. In the background, the call returns at once and GET /cases/{id} shows progress."""
+    if getattr(c, "busy", False):
+        raise HTTPException(409, "the case is already running")
+    if not background:
+        c.run(None)
+        return
+
+    def work():
+        try:
+            c.run(None)
+        except Exception as e:  # noqa: BLE001 - reported to the client through the case view
+            c.error = f"{type(e).__name__}: {e}"
+            traceback.print_exc()
+        finally:
+            c.busy = False
+
+    c.busy, c.error = True, None
+    threading.Thread(target=work, daemon=True).start()
+
+
+def _documents(c: Case) -> list[dict]:
+    out = []
+    for r in list(c.records.values()):
+        d = r.get("doc")
+        party = None if d is None else (d.buyer_name if r["direction"] == "sales" else d.seller_name)
+        out.append({"key": r["key"], "status": r["status"], "kind": r.get("kind"),
+                    "file": d.file if d else r.get("file"), "number": d.number if d else None,
+                    "date": d.date if d else None, "party": party,
+                    "taxable": f"{sum(l.taxable_value for l in d.lines):.2f}" if d else None,
+                    "total": f"{r['total']:.2f}" if d and r.get("total") else None,
+                    "method": d.method if d else None, "flags": list(r.get("flags", []))})
+    return out
+
+
 def _view(c: Case) -> dict:
+    for _ in range(5):  # a background run may change the case while we read it; just read again
+        try:
+            return _view_once(c)
+        except RuntimeError:
+            continue
+    return _view_once(c)
+
+
+def _view_once(c: Case) -> dict:
+    files = sorted(str(p.relative_to(c.inputs)) for p in c.inputs.rglob("*") if p.is_file()) if c.inputs.is_dir() else []
     return {
-        "case_id": c.case_id, "status": c.status, "business": c.business, "timeline": c.history,
-        "review": [json.loads(i.model_dump_json()) for i in c.review.values() if i.status != "withdrawn"],
+        "case_id": c.case_id, "status": "running" if getattr(c, "busy", False) else c.status,
+        "error": getattr(c, "error", None), "business": c.business, "timeline": list(c.history),
+        "files": files, "documents_detail": _documents(c),
+        "review": [json.loads(i.model_dump_json()) for i in list(c.review.values()) if i.status != "withdrawn"],
         "summary": c.returns["summary"] if c.returns else None,
         "gstr3b": c.returns["gstr3b"] if c.returns else None,
         "qa": c.qa, "outputs": c.outputs, "llm_calls": getattr(c, "llm_calls", []), "timings": c.timings,
@@ -60,7 +109,7 @@ def check_gstin(gstin: str):
 
 @app.post("/cases")
 async def create_case(name: str = Form(...), gstin: str = Form(...), period: str = Form(...),
-                      business_type: str = Form(""), files: list[UploadFile] = File(...)):
+                      business_type: str = Form(""), files: list[UploadFile] = File(...), background: bool = False):
     ok, why = validate(gstin)
     if not ok:
         raise HTTPException(422, f"GSTIN is not valid: {why}")
@@ -75,21 +124,21 @@ async def create_case(name: str = Form(...), gstin: str = Form(...), period: str
         dest.write_bytes(await f.read())
     c = Case(inputs, DATA_DIR / case_id / "work", case_id)
     CASES[case_id] = c
-    c.run(None)
+    _start(c, background)
     return _view(c)
 
 
 @app.post("/cases/sample")
-def sample_case(archetype: str = "kirana", seed: int = 42):
+def sample_case(archetype: str = "kirana", seed: int = 42, background: bool = False, hard: bool = False):
     """Create a case from a freshly generated synthetic month (for demos and judges)."""
     sys.path.insert(0, str(ROOT))
     from datagen.generate import write_case
 
     case_id = f"sample-{archetype}-{seed}-{uuid.uuid4().hex[:4]}"
-    root = write_case(DATA_DIR / "samples", case_id, seed, archetype)
+    root = write_case(DATA_DIR / "samples", case_id, seed, archetype, hard=hard)
     c = Case(root / "inputs", DATA_DIR / case_id / "work", case_id)
     CASES[case_id] = c
-    c.run(None)
+    _start(c, background)
     return _view(c)
 
 
@@ -110,8 +159,10 @@ class Answer(BaseModel):
 
 
 @app.post("/cases/{case_id}/review/{item_id:path}")
-def answer_item(case_id: str, item_id: str, body: Answer):
+def answer_item(case_id: str, item_id: str, body: Answer, background: bool = False):
     c = _case(case_id)
+    if getattr(c, "busy", False):
+        raise HTTPException(409, "the case is running; answer once it stops")
     if item_id not in c.review:
         raise HTTPException(404, "no such review item")
     try:
@@ -119,15 +170,26 @@ def answer_item(case_id: str, item_id: str, body: Answer):
     except ValueError as e:
         raise HTTPException(422, str(e)) from e
     if not c.open_items():
-        c.run(None)  # resume once nothing blocking is waiting
+        _start(c, background)  # resume once nothing blocking is waiting
     return _view(c)
 
 
 @app.post("/cases/{case_id}/resume")
-def resume(case_id: str):
+def resume(case_id: str, background: bool = False):
     c = _case(case_id)
-    c.run(None)
+    _start(c, background)
     return _view(c)
+
+
+@app.get("/cases/{case_id}/inputs/{path:path}")
+def input_file(case_id: str, path: str):
+    """An uploaded file (invoice photo or PDF, bank statement...), so a reviewer can see what they are keying in."""
+    c = _case(case_id)
+    root = c.inputs.resolve()
+    target = (c.inputs / path).resolve()
+    if not target.is_relative_to(root) or not target.is_file():
+        raise HTTPException(404, "no such file")
+    return FileResponse(target)
 
 
 @app.get("/cases/{case_id}/files/{name}")

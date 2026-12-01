@@ -1,0 +1,26 @@
+[
+  {
+    "type": "payment_name_mismatch",
+    "ref": "U0962214319"
+  },
+  {
+    "type": "not_in_2b",
+    "ref": "invoices/purchase_09.jpg"
+  },
+  {
+    "type": "tax_mismatch",
+    "ref": "invoices/purchase_11.pdf"
+  },
+  {
+    "type": "invalid_gstin",
+    "ref": "invoices/purchase_13.jpg"
+  },
+  {
+    "type": "wrong_period",
+    "ref": "invoices/purchase_20.pdf"
+  },
+  {
+    "type": "duplicate",
+    "ref": "invoices/IMG_wa_08_copy.pdf"
+  }
+]

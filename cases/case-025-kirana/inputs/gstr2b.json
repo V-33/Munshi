@@ -1,0 +1,437 @@
+{
+  "data": {
+    "gstin": "24OMPPZ7088K1ZJ",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "24DROCQ2276Y1Z5",
+          "trdnm": "Sagar & Sons",
+          "inv": [
+            {
+              "inum": "S&/5853",
+              "typ": "R",
+              "dt": "24-11-2026",
+              "val": 2637.33,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 2511.75,
+                  "igst": 0.0,
+                  "cgst": 62.79,
+                  "sgst": 62.79,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "S&/3326",
+              "typ": "R",
+              "dt": "12-11-2026",
+              "val": 3704.84,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 3528.42,
+                  "igst": 0.0,
+                  "cgst": 88.21,
+                  "sgst": 88.21,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "S&/6074",
+              "typ": "R",
+              "dt": "07-11-2026",
+              "val": 1447.93,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1378.99,
+                  "igst": 0.0,
+                  "cgst": 34.47,
+                  "sgst": 34.47,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "S&/7250",
+              "typ": "R",
+              "dt": "20-11-2026",
+              "val": 2005.5,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 40.0,
+                  "txval": 577.5,
+                  "igst": 0.0,
+                  "cgst": 115.5,
+                  "sgst": 115.5,
+                  "cess": 0.0
+                },
+                {
+                  "num": 2,
+                  "rt": 5.0,
+                  "txval": 1140.0,
+                  "igst": 0.0,
+                  "cgst": 28.5,
+                  "sgst": 28.5,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24JRRCQ7523W2ZZ",
+          "trdnm": "Balasubramanian Distributors",
+          "inv": [
+            {
+              "inum": "BD/4823",
+              "typ": "R",
+              "dt": "22-11-2026",
+              "val": 2934.18,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1421.82,
+                  "igst": 0.0,
+                  "cgst": 35.55,
+                  "sgst": 35.55,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "BD/5080",
+              "typ": "R",
+              "dt": "10-11-2026",
+              "val": 2078.54,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 721.55,
+                  "igst": 0.0,
+                  "cgst": 18.04,
+                  "sgst": 18.04,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24IOMCT4890W2Z0",
+          "trdnm": "Batta Marketing",
+          "inv": [
+            {
+              "inum": "BM/6405",
+              "typ": "R",
+              "dt": "14-11-2026",
+              "val": 4378.56,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 40.0,
+                  "txval": 1267.11,
+                  "igst": 0.0,
+                  "cgst": 253.42,
+                  "sgst": 253.42,
+                  "cess": 0.0
+                },
+                {
+                  "num": 2,
+                  "rt": 5.0,
+                  "txval": 2480.57,
+                  "igst": 0.0,
+                  "cgst": 62.02,
+                  "sgst": 62.02,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "BM/1629",
+              "typ": "R",
+              "dt": "08-11-2026",
+              "val": 2105.14,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": []
+            }
+          ]
+        },
+        {
+          "ctin": "09ETVCW5568G1Z7",
+          "trdnm": "Annapurna & Sons",
+          "inv": [
+            {
+              "inum": "A&/5963",
+              "typ": "R",
+              "dt": "24-11-2026",
+              "val": 2056.73,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1958.79,
+                  "igst": 97.94,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "A&/3963",
+              "typ": "R",
+              "dt": "01-11-2026",
+              "val": 1552.99,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1008.18,
+                  "igst": 50.41,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "07ZFUCZ4375I2ZG",
+          "trdnm": "Balaji Enterprises",
+          "inv": [
+            {
+              "inum": "BE/9667",
+              "typ": "R",
+              "dt": "21-11-2026",
+              "val": 2686.66,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 2558.72,
+                  "igst": 127.94,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "BE/7539",
+              "typ": "R",
+              "dt": "19-11-2026",
+              "val": 3299.06,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1105.53,
+                  "igst": 55.28,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24VBKPS6659H3ZH",
+          "trdnm": "Meghana Pvt Ltd",
+          "inv": [
+            {
+              "inum": "MP/9980",
+              "typ": "R",
+              "dt": "04-11-2026",
+              "val": 25417.2,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 21540.0,
+                  "igst": 0.0,
+                  "cgst": 1938.6,
+                  "sgst": 1938.6,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24LVXCC5426N2ZH",
+          "trdnm": "Netlink Fibre Pvt Ltd",
+          "inv": [
+            {
+              "inum": "NF/650",
+              "typ": "R",
+              "dt": "20-11-2026",
+              "val": 1463.2,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1240.0,
+                  "igst": 0.0,
+                  "cgst": 111.6,
+                  "sgst": 111.6,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24MAGCM0234D1ZS",
+          "trdnm": "Mall Distributors",
+          "inv": [
+            {
+              "inum": "MD/9973",
+              "typ": "R",
+              "dt": "15-11-2026",
+              "val": 5107.55,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 4328.43,
+                  "igst": 0.0,
+                  "cgst": 389.56,
+                  "sgst": 389.56,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24QMNCE5721A1ZW",
+          "trdnm": "Balakrishnan Caterers",
+          "inv": [
+            {
+              "inum": "BC/8386",
+              "typ": "R",
+              "dt": "16-11-2026",
+              "val": 669.11,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 637.25,
+                  "igst": 0.0,
+                  "cgst": 15.93,
+                  "sgst": 15.93,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": [
+        {
+          "ctin": "09ETVCW5568G1Z7",
+          "trdnm": "Annapurna & Sons",
+          "nt": [
+            {
+              "ntnum": "CN-79",
+              "typ": "C",
+              "dt": "28-11-2026",
+              "val": 475.46,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 452.82,
+                  "igst": 22.64,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

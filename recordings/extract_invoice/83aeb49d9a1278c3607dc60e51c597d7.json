@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b (via local OCR)",
+  "data": {
+    "title": "invoice",
+    "number": "MM/1416",
+    "date": "2026-11-24",
+    "seller_name": "Mitali Marketing",
+    "seller_gstin": "S8IVECZ5314L2ZK",
+    "buyer_name": "Mangal Electronics",
+    "buyer_gstin": "36NPAFJO151R2Z0",
+    "place_of_supply": "36",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Laptops and computers",
+        "hsn": "8471",
+        "qty": 3,
+        "uqc": "NOS",
+        "unit_price": 29943.6,
+        "taxable_value": 98048.8,
+        "rate_printed": "18",
+        "tax_printed": 15848.78
+      },
+      {
+        "description": "Printers",
+        "hsn": "8431",
+        "qty": 4,
+        "uqc": "NOS",
+        "unit_price": 66528.0,
+        "taxable_value": 93199.2,
+        "rate_printed": "18",
+        "tax_printed": 16765.06
+      }
+    ],
+    "totals": {
+      "taxable": 181188.0,
+      "igst": null,
+      "cgst": 16306.92,
+      "sgst": 16906.92,
+      "total": 213801.84
+    },
+    "notes": "Synthetic document generated for the Minali evaluation set. Note that invoice",
+    "confidence": 0.85
+  }
+}

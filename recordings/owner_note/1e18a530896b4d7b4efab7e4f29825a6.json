@@ -1,0 +1,8 @@
+{
+  "task": "owner_note",
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "data": {
+    "note": "Hi there,\n\nHere is your GST summary for November 2026. You owe **Rs 235,880.50** this month. This total is made up of IGST 92,996.14, CGST 71,442.18, and SGST 71,442.18.\n\nWe used the following input tax credits: IGST 49,122.86, CGST 92,931.12, and SGST 92,931.12. Please note that Rs 41,159.66 of credit is currently waiting for your suppliers to file their returns, so it has not been claimed yet.\n\nHere are the specific decisions we made for this month:\n\n*   **Duplicate File:** We found that `invoices/IMG_wa_04_copy.pdf` is exactly the same as `invoices/purchase_04.pdf`. We have discarded the copy.\n*   **Tax Calculation:** On line 1 of `invoices/purchase_07.jpg`, the printed tax was 15848.78, but 18% of 98048.8 is actually 17648.78. We used the computed tax of 17648.78.\n*   **HSN Code:** HSN 8431 on `invoices/purchase_07.jpg` is not in Munshi's rate table. We left this line out so you can handle it yourself.\n*   **Value Mismatch:** For MM/1416, the value in 2B was 213801.84, but the invoice says 115697.58. We claimed the credit as per the invoice.\n*   **Missing Supplier Data:** MM/1061 from Mitali Marketing (GST Rs 41159.66) is not in your GSTR-2B yet. We deferred this credit to a later month.\n*   **Unmatched Payment:** The Rs 18386.00 paid on 2026-11-11 ('UPI DR PATLA MARKETIN') has no invoice. We treated this as a business purchase with no GST credit.\n\nYour GSTR-1 and GSTR-3B files are ready to upload. Please review them before filing. Remember, Munshi prepares the returns, but a human must sign off and file them; we do not file on your behalf.\n\nBest regards,"
+  }
+}

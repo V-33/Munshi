@@ -47,3 +47,14 @@ def test_load_gstr2b(tmp_path):
         "cdnr": [{"ctin": "07AAACZ6006F1ZJ", "nt": [{"ntnum": "CN-3", "val": 590.0}]}]}}}))
     m = intake.load_gstr2b(tmp_path / "2b.json")
     assert m[("29AAACZ2002B1ZX", "PI-77")]["kind"] == "invoice" and m[("07AAACZ6006F1ZJ", "CN-3")]["kind"] == "credit_note"
+
+
+def test_register_row_against_a_bill_is_a_credit_note(tmp_path):
+    from munshi.agents import intake
+    p = tmp_path / "sales_register.csv"
+    head = "Bill No,Date,Customer State,Item,HSN,Qty,Unit Price,Taxable,GST %,CGST,SGST,IGST,Bill Total,Payment Mode,Against Bill\n"
+    p.write_text(head + "S-1,02/11/2026,29,Biscuits,1905,2,50.00,100.00,5,2.50,2.50,0.00,105.00,CASH,\n"
+                        "R-1,03/11/2026,29,Biscuits,1905,1,50.00,50.00,5,1.25,1.25,0.00,52.50,REFUND,S-1\n")
+    docs = {d.number: d for d in intake.load_register(p, {"name": "Shop", "gstin": "29AAAPZ1001A1ZB", "state_code": "29"})}
+    assert docs["S-1"].title == "invoice" and docs["R-1"].title == "credit_note"
+    assert docs["R-1"].original_number == "S-1" and docs["R-1"].payment_mode == "REFUND"

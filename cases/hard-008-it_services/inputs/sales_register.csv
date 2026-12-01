@@ -1,0 +1,3 @@
+Bill No,Date,Customer State,Item,HSN,Qty,Unit Price,Taxable,GST %,CGST,SGST,IGST,Bill Total,Payment Mode,Against Bill
+B-0001,24/11/2026,33,IT design and development se,998314,1,83150.00,83150.00,18,7483.50,7483.50,0.00,98117.00,UPI,
+B-0002,23/11/2026,33,Maintenance and repair servi,9987,1,3710.00,3710.00,18,333.90,333.90,0.00,4377.80,UPI,

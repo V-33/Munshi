@@ -1,0 +1,21 @@
+{
+  "3b.inward.NONGST.intra": 1780.8,
+  "3b.itc_avl.camt": 11431.11,
+  "3b.itc_avl.samt": 11431.11,
+  "3b.itc_net.camt": 11412.61,
+  "3b.itc_net.samt": 11412.61,
+  "3b.itc_rev.camt": 18.5,
+  "3b.itc_rev.samt": 18.5,
+  "3b.osup_det.camt": 876.6,
+  "3b.osup_det.iamt": 63378.0,
+  "3b.osup_det.samt": 876.6,
+  "3b.osup_det.txval": 361840.0,
+  "g1.b2b.07ZCPCM0183M2Z6.INV/2627/0102.val": 168987.8,
+  "g1.b2b.07ZCPCM0183M2Z6.INV/2627/0103.val": 71106.8,
+  "g1.b2b.27DKCCQ0168K3ZK.INV/2627/0104.val": 6407.4,
+  "g1.b2b.27NTKCN3327T3Z6.INV/2627/0105.val": 5085.8,
+  "g1.b2b.33USMCM0095W2ZZ.INV/2627/0101.val": 175383.4,
+  "sum.cash.igst": 42305.98,
+  "sum.cash_total": 42305.98,
+  "sum.deferred": 22328.56
+}

@@ -1,0 +1,339 @@
+{
+  "data": {
+    "gstin": "24YQAFO0103F2ZK",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "24MIUCI3709C1ZT",
+          "trdnm": "Kaveri & Sons",
+          "inv": [
+            {
+              "inum": "K&/1314",
+              "typ": "R",
+              "dt": "07-11-2026",
+              "val": 8971.53,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 8544.31,
+                  "igst": 0.0,
+                  "cgst": 213.61,
+                  "sgst": 213.61,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24LPZCK0297H2ZT",
+          "trdnm": "Naik Marketing",
+          "inv": [
+            {
+              "inum": "NM/7222",
+              "typ": "R",
+              "dt": "08-11-2026",
+              "val": 14681.26,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 13982.16,
+                  "igst": 0.0,
+                  "cgst": 349.55,
+                  "sgst": 349.55,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "NM/7444",
+              "typ": "R",
+              "dt": "13-11-2026",
+              "val": 14668.4,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 13969.9,
+                  "igst": 0.0,
+                  "cgst": 349.25,
+                  "sgst": 349.25,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "07XYUCT4905I2ZT",
+          "trdnm": "Ganga Traders",
+          "inv": [
+            {
+              "inum": "GT/9549",
+              "typ": "R",
+              "dt": "08-11-2026",
+              "val": 10063.38,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 9584.17,
+                  "igst": 479.21,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24UHSCK7500K1ZA",
+          "trdnm": "Ganesh Wholesale",
+          "inv": [
+            {
+              "inum": "GW/5464",
+              "typ": "R",
+              "dt": "03-11-2026",
+              "val": 10118.54,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 9636.7,
+                  "igst": 0.0,
+                  "cgst": 240.92,
+                  "sgst": 240.92,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "GW/3408",
+              "typ": "R",
+              "dt": "07-11-2026",
+              "val": 10455.32,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 9957.46,
+                  "igst": 0.0,
+                  "cgst": 248.93,
+                  "sgst": 248.93,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "GW/3755",
+              "typ": "R",
+              "dt": "05-11-2026",
+              "val": 5289.52,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 4482.64,
+                  "igst": 0.0,
+                  "cgst": 403.44,
+                  "sgst": 403.44,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27DTZCU5313J3ZG",
+          "trdnm": "Pandey Pvt Ltd",
+          "inv": [
+            {
+              "inum": "PP/1454",
+              "typ": "R",
+              "dt": "18-11-2026",
+              "val": 14013.32,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 13346.02,
+                  "igst": 667.3,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "PP/1081",
+              "typ": "R",
+              "dt": "06-11-2026",
+              "val": 16509.11,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 15722.96,
+                  "igst": 786.15,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24DIHPL8137Q2ZJ",
+          "trdnm": "Wishi Enterprises",
+          "inv": [
+            {
+              "inum": "WE/4661",
+              "typ": "R",
+              "dt": "06-11-2026",
+              "val": 41276.4,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 34980.0,
+                  "igst": 0.0,
+                  "cgst": 3148.2,
+                  "sgst": 3148.2,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24EHACC2901K1ZL",
+          "trdnm": "Netlink Fibre Pvt Ltd",
+          "inv": [
+            {
+              "inum": "NF/5613",
+              "typ": "R",
+              "dt": "15-11-2026",
+              "val": 1203.6,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1020.0,
+                  "igst": 0.0,
+                  "cgst": 91.8,
+                  "sgst": 91.8,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24METCD3271O2ZH",
+          "trdnm": "Goyal Caterers",
+          "inv": [
+            {
+              "inum": "GC/7827",
+              "typ": "R",
+              "dt": "09-11-2026",
+              "val": 1743.0,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1660.0,
+                  "igst": 0.0,
+                  "cgst": 41.5,
+                  "sgst": 41.5,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": [
+        {
+          "ctin": "24UHSCK7500K1ZA",
+          "trdnm": "Ganesh Wholesale",
+          "nt": [
+            {
+              "ntnum": "CN-51",
+              "typ": "C",
+              "dt": "28-11-2026",
+              "val": 690.9,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 658.0,
+                  "igst": 0.0,
+                  "cgst": 16.45,
+                  "sgst": 16.45,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

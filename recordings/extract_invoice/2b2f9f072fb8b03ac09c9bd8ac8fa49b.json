@@ -1,0 +1,57 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b (via local OCR)",
+  "data": {
+    "title": "invoice",
+    "number": "MS/2066",
+    "date": "2026-11-13",
+    "seller_name": "Mani Suppliers",
+    "seller_gstin": "O8XPSCBS5848C1ZT",
+    "buyer_name": "Amble General Store",
+    "buyer_gstin": "29AAJPHO755J2ZH",
+    "place_of_supply": "29",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Namkeen and bhujia",
+        "hsn": "2106",
+        "qty": 45,
+        "uqc": "PAG",
+        "unit_price": 23.35,
+        "taxable_value": 1050.75,
+        "rate_printed": "5",
+        "tax_printed": 52.54
+      },
+      {
+        "description": "Ghee and butter",
+        "hsn": "0405",
+        "qty": 2,
+        "uqc": "KGS",
+        "unit_price": 451.21,
+        "taxable_value": 902.42,
+        "rate_printed": "5",
+        "tax_printed": 45.12
+      },
+      {
+        "description": "Dried puises",
+        "hsn": "0713",
+        "qty": 12,
+        "uqc": "KGS",
+        "unit_price": 84.65,
+        "taxable_value": 1015.8,
+        "rate_printed": "0",
+        "tax_printed": 0.0
+      }
+    ],
+    "totals": {
+      "taxable": 2968.97,
+      "igst": 97.66,
+      "cgst": null,
+      "sgst": null,
+      "total": 3066.63
+    },
+    "notes": null,
+    "confidence": 0.95
+  }
+}

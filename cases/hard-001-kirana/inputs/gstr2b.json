@@ -1,0 +1,422 @@
+{
+  "data": {
+    "gstin": "24AMDPP4675P3ZC",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "08QZSCI2325V2ZP",
+          "trdnm": "Gaba Distributors",
+          "inv": [
+            {
+              "inum": "GD/789",
+              "typ": "R",
+              "dt": "05-11-2026",
+              "val": 826.33,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 786.98,
+                  "igst": 39.35,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "GD/287",
+              "typ": "R",
+              "dt": "16-11-2026",
+              "val": 1308.19,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1245.89,
+                  "igst": 62.3,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "GD/5391",
+              "typ": "R",
+              "dt": "26-11-2026",
+              "val": 1728.18,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1645.89,
+                  "igst": 82.29,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "GD/7557",
+              "typ": "R",
+              "dt": "25-11-2026",
+              "val": 987.9,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 507.24,
+                  "igst": 25.36,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "GD/9141",
+              "typ": "R",
+              "dt": "10-11-2026",
+              "val": 826.33,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 786.98,
+                  "igst": 39.35,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24NGNCN8974D2ZB",
+          "trdnm": "Narayanan Distributors",
+          "inv": [
+            {
+              "inum": "ND/6304",
+              "typ": "R",
+              "dt": "01-11-2026",
+              "val": 866.58,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": []
+            },
+            {
+              "inum": "ND/7473",
+              "typ": "R",
+              "dt": "23-11-2026",
+              "val": 1678.11,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 876.34,
+                  "igst": 0.0,
+                  "cgst": 21.91,
+                  "sgst": 21.91,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "ND/1863",
+              "typ": "R",
+              "dt": "25-11-2026",
+              "val": 2096.76,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1996.92,
+                  "igst": 0.0,
+                  "cgst": 49.92,
+                  "sgst": 49.92,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24IBACM3959G1Z8",
+          "trdnm": "Upadhriti Distributors",
+          "inv": [
+            {
+              "inum": "UD/6956",
+              "typ": "R",
+              "dt": "08-11-2026",
+              "val": 2066.38,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1967.98,
+                  "igst": 0.0,
+                  "cgst": 49.2,
+                  "sgst": 49.2,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "UD/2330",
+              "typ": "R",
+              "dt": "16-11-2026",
+              "val": 2590.19,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 40.0,
+                  "txval": 1053.6,
+                  "igst": 0.0,
+                  "cgst": 210.72,
+                  "sgst": 210.72,
+                  "cess": 0.0
+                },
+                {
+                  "num": 2,
+                  "rt": 5.0,
+                  "txval": 1062.05,
+                  "igst": 0.0,
+                  "cgst": 26.55,
+                  "sgst": 26.55,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24DFOCG5298Y1ZS",
+          "trdnm": "Timothy Industries",
+          "inv": [
+            {
+              "inum": "TI/8707",
+              "typ": "R",
+              "dt": "25-11-2026",
+              "val": 2255.94,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 2148.52,
+                  "igst": 0.0,
+                  "cgst": 53.71,
+                  "sgst": 53.71,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "TI/1111",
+              "typ": "R",
+              "dt": "19-11-2026",
+              "val": 1648.95,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 809.97,
+                  "igst": 0.0,
+                  "cgst": 20.25,
+                  "sgst": 20.25,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24RATCG2098Z2ZO",
+          "trdnm": "Chaudhary & Sons",
+          "inv": [
+            {
+              "inum": "C&/5936",
+              "typ": "R",
+              "dt": "18-11-2026",
+              "val": 1758.46,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1674.72,
+                  "igst": 0.0,
+                  "cgst": 41.87,
+                  "sgst": 41.87,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24PEAPR4804K1Z4",
+          "trdnm": "Navkar Enterprises",
+          "inv": [
+            {
+              "inum": "NE/6838",
+              "typ": "R",
+              "dt": "13-11-2026",
+              "val": 22903.8,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 19410.0,
+                  "igst": 0.0,
+                  "cgst": 1746.9,
+                  "sgst": 1746.9,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24JIFCN7396W3ZG",
+          "trdnm": "Netlink Fibre Pvt Ltd",
+          "inv": [
+            {
+              "inum": "NF/8501",
+              "typ": "R",
+              "dt": "01-11-2026",
+              "val": 2914.6,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2470.0,
+                  "igst": 0.0,
+                  "cgst": 222.3,
+                  "sgst": 222.3,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "08GCUCG8197G2ZF",
+          "trdnm": "Sagar Marketing",
+          "inv": [
+            {
+              "inum": "SM/2506",
+              "typ": "R",
+              "dt": "02-11-2026",
+              "val": 2872.42,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2434.25,
+                  "igst": 438.17,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": [
+        {
+          "ctin": "08QZSCI2325V2ZP",
+          "trdnm": "Gaba Distributors",
+          "nt": [
+            {
+              "ntnum": "CN-80",
+              "typ": "C",
+              "dt": "28-11-2026",
+              "val": 149.15,
+              "pos": "24",
+              "rev": "N",
+              "itcavl": "Y",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 142.05,
+                  "igst": 7.1,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

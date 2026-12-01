@@ -1,0 +1,189 @@
+{
+  "gstin": "27AHTFY5158D3Z6",
+  "fp": "112026",
+  "b2b": [
+    {
+      "ctin": "08AFSCI0201W2ZL",
+      "inv": [
+        {
+          "inum": "INV/2627/0104",
+          "idt": "13-11-2026",
+          "val": 125469.4,
+          "pos": "08",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18.0,
+                "txval": 106330.0,
+                "iamt": 19139.4,
+                "camt": 0.0,
+                "samt": 0.0,
+                "csamt": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "INV/2627/0105",
+          "idt": "05-11-2026",
+          "val": 3811.4,
+          "pos": "08",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18.0,
+                "txval": 3230.0,
+                "iamt": 581.4,
+                "camt": 0.0,
+                "samt": 0.0,
+                "csamt": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ctin": "09IHVCK8397T3Z2",
+      "inv": [
+        {
+          "inum": "INV/2627/0102",
+          "idt": "21-11-2026",
+          "val": 40509.4,
+          "pos": "09",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18.0,
+                "txval": 34330.0,
+                "iamt": 6179.4,
+                "camt": 0.0,
+                "samt": 0.0,
+                "csamt": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ctin": "27UPDCO6656N2ZC",
+      "inv": [
+        {
+          "inum": "INV/2627/0101",
+          "idt": "04-11-2026",
+          "val": 6431.0,
+          "pos": "27",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18.0,
+                "txval": 5450.0,
+                "iamt": 0.0,
+                "camt": 490.5,
+                "samt": 490.5,
+                "csamt": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "INV/2627/0103",
+          "idt": "02-11-2026",
+          "val": 138520.2,
+          "pos": "27",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18.0,
+                "txval": 117390.0,
+                "iamt": 0.0,
+                "camt": 10565.1,
+                "samt": 10565.1,
+                "csamt": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "b2cl": [],
+  "b2cs": [
+    {
+      "sply_ty": "INTRA",
+      "pos": "27",
+      "typ": "OE",
+      "rt": 18.0,
+      "txval": 4530.0,
+      "iamt": 0.0,
+      "camt": 407.7,
+      "samt": 407.7,
+      "csamt": 0.0
+    }
+  ],
+  "cdnr": [],
+  "nil": {
+    "inv": []
+  },
+  "hsn": {
+    "hsn_b2b": [
+      {
+        "num": 1,
+        "hsn_sc": "998314",
+        "desc": "IT design and development se",
+        "uqc": "OTH",
+        "qty": 3.0,
+        "rt": 18.0,
+        "txval": 251920.0,
+        "iamt": 24849.0,
+        "camt": 10248.3,
+        "samt": 10248.3,
+        "csamt": 0.0
+      },
+      {
+        "num": 2,
+        "hsn_sc": "9987",
+        "desc": "Maintenance and repair servi",
+        "uqc": "OTH",
+        "qty": 4.0,
+        "rt": 18.0,
+        "txval": 14810.0,
+        "iamt": 1051.2,
+        "camt": 807.3,
+        "samt": 807.3,
+        "csamt": 0.0
+      }
+    ],
+    "hsn_b2c": [
+      {
+        "num": 1,
+        "hsn_sc": "9987",
+        "desc": "Maintenance and repair servi",
+        "uqc": "OTH",
+        "qty": 1.0,
+        "rt": 18.0,
+        "txval": 4530.0,
+        "iamt": 0.0,
+        "camt": 407.7,
+        "samt": 407.7,
+        "csamt": 0.0
+      }
+    ]
+  }
+}

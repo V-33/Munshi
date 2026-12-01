@@ -26,8 +26,9 @@ test-e2e:         ## tier 3: whole pipeline, verifier tamper tests, API
 golden:           ## the 5 hand-worked cases, both calculators
 	$(PY) -m pytest -q tests/integration/test_golden.py
 
-data:             ## regenerate the committed eval set (deterministic; overwrites cases/)
-	$(PY) -m datagen --n 20 --seed 2026 --out cases
+data:             ## regenerate the committed eval set: 30 normal months + 20 hard ones (deterministic; overwrites cases/)
+	$(PY) -m datagen --n 30 --seed 2026 --out cases
+	$(PY) -m datagen --n 20 --seed 2027 --hard --prefix hard --out cases
 
 eval:             ## run every case, verify it, score it against its answer key
 	$(PY) -m evals --cases cases --out runs

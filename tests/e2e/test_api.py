@@ -27,3 +27,28 @@ def test_sample_case_flow(tmp_path, monkeypatch):
     assert v["verified"], [c for c in v["checks"] if not c["passed"]]
     assert client.get(f"/cases/{case['case_id']}/files/gstr3b.json").status_code == 200
     assert client.get(f"/cases/{case['case_id']}/files/..%2Fstate.json").status_code == 404
+
+
+def test_background_run_inputs_and_documents(tmp_path, monkeypatch):
+    import importlib
+    import time
+
+    monkeypatch.setenv("MUNSHI_DATA_DIR", str(tmp_path))
+    import munshi.api as api
+
+    importlib.reload(api)
+    client = TestClient(api.app)
+    case = client.post("/cases/sample", params={"archetype": "kirana", "seed": 7, "background": True}).json()
+    cid = case["case_id"]
+    for _ in range(200):
+        case = client.get(f"/cases/{cid}").json()
+        if case["status"] != "running":
+            break
+        time.sleep(0.05)
+    assert case["status"] in ("awaiting_review", "done") and case["error"] is None
+    assert "bank_statement.csv" in case["files"] and any(f.startswith("invoices/") for f in case["files"])
+    assert case["documents_detail"] and {"key", "status", "number", "party", "method"} <= set(case["documents_detail"][0])
+    invoice = next(f for f in case["files"] if f.startswith("invoices/"))
+    assert client.get(f"/cases/{cid}/inputs/{invoice}").status_code == 200
+    assert client.get(f"/cases/{cid}/inputs/..%2F..%2Fwork%2Fstate.json").status_code == 404
+    assert client.get(f"/cases/{cid}/inputs/invoices/../../../work/state.json").status_code == 404

@@ -1,0 +1,312 @@
+{
+  "data": {
+    "gstin": "29ZYCFT0921Y3Z8",
+    "rtnprd": "112026",
+    "version": "synthetic-1",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "07AUGCM0044M3ZA",
+          "trdnm": "Anand & Sons",
+          "inv": [
+            {
+              "inum": "A&/2425",
+              "typ": "R",
+              "dt": "04-11-2026",
+              "val": 12404.51,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 11813.82,
+                  "igst": 590.69,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "A&/6509",
+              "typ": "R",
+              "dt": "01-11-2026",
+              "val": 15529.5,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 14790.0,
+                  "igst": 739.5,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "A&/4219",
+              "typ": "R",
+              "dt": "16-11-2026",
+              "val": 16237.46,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 15464.25,
+                  "igst": 773.21,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "36BULCN1049Z2Z6",
+          "trdnm": "Kapoor Agencies",
+          "inv": [
+            {
+              "inum": "KA/9344",
+              "typ": "R",
+              "dt": "04-11-2026",
+              "val": 11225.16,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 10690.63,
+                  "igst": 534.53,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "KA/2180",
+              "typ": "R",
+              "dt": "15-11-2026",
+              "val": 15113.28,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 14393.6,
+                  "igst": 719.68,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            },
+            {
+              "inum": "KA/2780",
+              "typ": "R",
+              "dt": "05-11-2026",
+              "val": 11225.16,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 10690.63,
+                  "igst": 534.53,
+                  "cgst": 0.0,
+                  "sgst": 0.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29ZECCX7047F3Z3",
+          "trdnm": "Shree Suppliers",
+          "inv": [
+            {
+              "inum": "SS/144",
+              "typ": "R",
+              "dt": "10-11-2026",
+              "val": 15541.17,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 14801.11,
+                  "igst": 0.0,
+                  "cgst": 370.03,
+                  "sgst": 370.03,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29KHECI1494P3Z5",
+          "trdnm": "Wali Agencies",
+          "inv": [
+            {
+              "inum": "WA/5403",
+              "typ": "R",
+              "dt": "25-11-2026",
+              "val": 13393.26,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 12755.48,
+                  "igst": 0.0,
+                  "cgst": 318.89,
+                  "sgst": 318.89,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29LASPM0853Z3ZW",
+          "trdnm": "Chopra Suppliers",
+          "inv": [
+            {
+              "inum": "CS/2677",
+              "typ": "R",
+              "dt": "24-11-2026",
+              "val": 42704.2,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 36190.0,
+                  "igst": 0.0,
+                  "cgst": 3257.1,
+                  "sgst": 3257.1,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29VEVCE2756A1ZL",
+          "trdnm": "Skyline Broadband Pvt Ltd",
+          "inv": [
+            {
+              "inum": "SB/1220",
+              "typ": "R",
+              "dt": "21-11-2026",
+              "val": 1770.0,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 1500.0,
+                  "igst": 0.0,
+                  "cgst": 135.0,
+                  "sgst": 135.0,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29KNDCU8660N3ZF",
+          "trdnm": "Ganga Pvt Ltd",
+          "inv": [
+            {
+              "inum": "GP/6414",
+              "typ": "R",
+              "dt": "22-11-2026",
+              "val": 2548.13,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18.0,
+                  "txval": 2159.43,
+                  "igst": 0.0,
+                  "cgst": 194.35,
+                  "sgst": 194.35,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29TCUCL9882X2ZS",
+          "trdnm": "Nair Caterers",
+          "inv": [
+            {
+              "inum": "NC/1607",
+              "typ": "R",
+              "dt": "22-11-2026",
+              "val": 1879.5,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5.0,
+                  "txval": 1790.0,
+                  "igst": 0.0,
+                  "cgst": 44.75,
+                  "sgst": 44.75,
+                  "cess": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "cdnr": []
+    }
+  }
+}

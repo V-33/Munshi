@@ -1,0 +1,47 @@
+{
+  "task": "extract_invoice",
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b (via local OCR)",
+  "data": {
+    "title": "invoice",
+    "number": "RA/971",
+    "date": "2026-11-08",
+    "seller_name": "RACHANA AGENCIES",
+    "seller_gstin": "29APDCU1262N2Z2",
+    "buyer_name": "Buch Tech Solutions",
+    "buyer_gstin": "29VBOFR4476Y3ZT",
+    "place_of_supply": "29",
+    "original_number": null,
+    "lines": [
+      {
+        "description": "Laptops and computers",
+        "hsn": "8471",
+        "qty": 2,
+        "uqc": null,
+        "unit_price": 48600.0,
+        "taxable_value": 97200.0,
+        "rate_printed": "18",
+        "tax_printed": null
+      },
+      {
+        "description": "Computer parts and accessori",
+        "hsn": "8473",
+        "qty": 1,
+        "uqc": null,
+        "unit_price": 2790.0,
+        "taxable_value": 2790.0,
+        "rate_printed": "18",
+        "tax_printed": null
+      }
+    ],
+    "totals": {
+      "taxable": 99990.0,
+      "igst": null,
+      "cgst": 8999.1,
+      "sgst": 8999.1,
+      "total": 117988.2
+    },
+    "notes": null,
+    "confidence": 0.95
+  }
+}
