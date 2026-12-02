@@ -7,6 +7,11 @@ figure it files can be re-checked independently with one command.
 
 Homingo Hackathon Ed. 01 · Problem A2 "The full-stack AI firm" · Agents track.
 
+**Live demo: [munshi-one.vercel.app](https://munshi-one.vercel.app)**. Open a recorded sample month, or download the
+demo month from the upload form, upload it as a zip, and compare Munshi's GSTR-3B with the answer key inside it.
+The API runs on a free Render instance that sleeps when idle; if it takes too long to wake, the site falls back to a
+recorded run of the same pipeline and says so.
+
 > Munshi prepares returns for human sign-off. It does not file on the GST portal. All data in this
 > repository is synthetic.
 
@@ -20,6 +25,8 @@ Traditional firms don't want these clients: the fee is small and the paperwork i
 Munshi is the firm that takes them on. The routine work is done by agents; people decide only what needs a person.
 
 ## What happens to one month
+
+![Munshi architecture](docs/architecture.svg)
 
 ```
  upload ──► Intake ──► Extraction ──► Categorisation ──► Reconciliation ──► [Human review] ──► Tax ──► QA ──► Deliverable
@@ -65,6 +72,9 @@ With keys (free tiers), copy `.env.example` to `.env` and fill `GEMINI_API_KEY` 
 recorded under `recordings/`, so later runs (and CI) replay them without calling a model.
 
 Web app: `make api` (FastAPI on :8000) and `make web` (Next.js on :3000), then "Try a sample month".
+`make replay` re-records the sample months the site can play with no server, and `make kit` rebuilds the
+downloadable demo month and its answer key. Deployment (Vercel for the site, Render for the API from
+[render.yaml](render.yaml)) is described in [frontend/README.md](frontend/README.md).
 
 ## How a filing is verified
 
@@ -179,7 +189,8 @@ frontend/            Next.js + Tailwind web app
 | Model | Qwen 3.8 27B on Groq (free plan) | Backup photo reader when Gemini is busy; backup text model when gpt-oss-120b hits its daily limit |
 | Local OCR | Tesseract (`apt-get install tesseract-ocr`, via pytesseract) | Last-resort photo reader when every vision model is busy |
 | Python | FastAPI, Uvicorn, Pydantic, httpx, pdfplumber, PyMuPDF, ReportLab, Pillow, jsonschema, RapidFuzz, Faker, openpyxl, pytest, Hypothesis | API, validation, documents, matching, synthetic data, tests |
-| Web | Next.js, React, Tailwind CSS, TypeScript | Upload page, case timeline, reviewer console |
+| Web | Next.js, React, Tailwind CSS, TypeScript, GSAP, fflate | Upload page, case timeline, reviewer console, animations, opening zip uploads in the browser |
+| Hosting | Vercel (web app), Render free plan (API) | Live demo |
 | Reference | CBIC GST rate notifications; GSTN GSTR-1 / GSTR-3B / GSTR-2B JSON field names; the public GSTIN check-digit algorithm | Rate table, return formats, validation |
 | AI coding tool | Claude | Coding assistant during development |
 

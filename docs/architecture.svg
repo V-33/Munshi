@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" font-family="Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#57534e"/>
+    </marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#1f6b47"/>
+    </marker>
+    <style>
+      .t{font-size:15px;font-weight:700;fill:#1c1917}
+      .s{font-size:11.5px;fill:#57534e}
+      .k{font-size:10.5px;font-weight:700;letter-spacing:.12em;fill:#78716c}
+      .w{font-size:15px;font-weight:700;fill:#fff}
+      .ws{font-size:11.5px;fill:#d6e9dd}
+      .m{font-family:"JetBrains Mono",Menlo,monospace;font-size:11px;fill:#44403c}
+      .ag{fill:#fff;stroke:#1f6b47;stroke-width:1.6}
+      .code{fill:#eef6f1;stroke:#1f6b47;stroke-width:1.6;stroke-dasharray:5 3}
+      .hu{fill:#fff4e5;stroke:#c2600c;stroke-width:1.8}
+      .ln{stroke:#57534e;stroke-width:1.5;fill:none}
+      .dl{stroke:#a8a29e;stroke-width:1.3;fill:none;stroke-dasharray:4 4}
+    </style>
+  </defs>
+
+  <rect width="1200" height="700" fill="#fbfaf7"/>
+
+  <text x="40" y="44" font-size="24" font-weight="800" fill="#1c1917">Munshi: how one month is closed</text>
+  <text x="40" y="68" class="s" font-size="13">Agents read and judge. Plain code calculates. A separate verifier, sharing no code with the pipeline, re-checks every filing.</text>
+
+  <!-- interface layer -->
+  <rect x="40" y="92" width="1120" height="52" rx="10" fill="#1c1917"/>
+  <text x="62" y="115" class="w">Web app</text>
+  <text x="62" y="133" class="ws" fill="#d6d3d1">Next.js on Vercel: upload, live case timeline, reviewer console, downloads</text>
+  <text x="640" y="115" class="w">API</text>
+  <text x="640" y="133" class="ws" fill="#d6d3d1">FastAPI on Render: runs cases in the background, serves inputs and outputs</text>
+  <path d="M600 104v28" stroke="#57534e"/>
+
+  <!-- upload -->
+  <text x="40" y="180" class="k">CUSTOMER UPLOADS</text>
+  <text x="40" y="198" class="m">invoices (PDF, photos) · bank statement CSV · GSTR-2B JSON · sales register</text>
+
+  <!-- pipeline row -->
+  <text x="40" y="232" class="k">THE PIPELINE</text>
+
+  <g>
+    <rect class="ag" x="40" y="244" width="122" height="96" rx="10"/>
+    <text x="54" y="270" class="t">Intake</text>
+    <text x="54" y="290" class="s">classify files</text>
+    <text x="54" y="306" class="s">find duplicates</text>
+    <text x="54" y="322" class="s">flag what's missing</text>
+
+    <rect class="ag" x="180" y="244" width="122" height="96" rx="10"/>
+    <text x="194" y="270" class="t">Extraction</text>
+    <text x="194" y="290" class="s">PDF text layer</text>
+    <text x="194" y="306" class="s">photos via vision</text>
+    <text x="194" y="322" class="s">self-checks totals</text>
+
+    <rect class="ag" x="320" y="244" width="122" height="96" rx="10"/>
+    <text x="334" y="270" class="t">Categorise</text>
+    <text x="334" y="290" class="s">HSN → account</text>
+    <text x="334" y="306" class="s">bank narrations</text>
+    <text x="334" y="322" class="s">rate from table</text>
+
+    <rect class="ag" x="460" y="244" width="122" height="96" rx="10"/>
+    <text x="474" y="270" class="t">Reconcile</text>
+    <text x="474" y="290" class="s">bank ⇄ invoices</text>
+    <text x="474" y="306" class="s">purchases ⇄ 2B</text>
+    <text x="474" y="322" class="s">splits, typos</text>
+
+    <rect class="hu" x="600" y="244" width="122" height="96" rx="10"/>
+    <text x="614" y="270" class="t" fill="#9a3412">A person</text>
+    <text x="614" y="290" class="s">only flagged items</text>
+    <text x="614" y="306" class="s">one click each</text>
+    <text x="614" y="322" class="s">blocks closing</text>
+
+    <rect class="code" x="740" y="244" width="122" height="96" rx="10"/>
+    <text x="754" y="270" class="t">Tax</text>
+    <text x="754" y="290" class="s">GSTR-1, GSTR-3B</text>
+    <text x="754" y="306" class="s">set-off, cash due</text>
+    <text x="754" y="322" class="s">integer paise</text>
+
+    <rect class="code" x="880" y="244" width="122" height="96" rx="10"/>
+    <text x="894" y="270" class="t">QA critic</text>
+    <text x="894" y="290" class="s">schemas, invariants</text>
+    <text x="894" y="306" class="s">tax type, tracing</text>
+    <text x="894" y="322" class="s">can halt a return</text>
+
+    <rect x="1020" y="244" width="140" height="96" rx="10" fill="#1f6b47"/>
+    <text x="1034" y="270" class="w">Deliverables</text>
+    <text x="1034" y="290" class="ws">GSTR-1, 3B JSON</text>
+    <text x="1034" y="306" class="ws">ledger, P&amp;L</text>
+    <text x="1034" y="322" class="ws">owner note, log</text>
+  </g>
+
+  <g class="ln" marker-end="url(#a)">
+    <path d="M162 292h16"/><path d="M302 292h16"/><path d="M442 292h16"/><path d="M582 292h16"/>
+    <path d="M722 292h16"/><path d="M862 292h16"/><path d="M1002 292h16"/>
+  </g>
+  <path d="M150 204v38" class="ln" marker-end="url(#a)"/>
+
+  <!-- escalation arcs to the person -->
+  <path d="M241 244C241 196 660 196 660 242" class="dl" stroke="#c2600c" marker-end="url(#a)"/>
+  <text x="330" y="236" class="s" fill="#9a3412">anything uncertain is escalated, never guessed</text>
+
+  <!-- legend -->
+  <g transform="translate(660 176)">
+    <rect class="ag" width="22" height="14" rx="3"/><text x="30" y="11" class="s">agent (uses a model)</text>
+    <rect class="code" x="170" width="22" height="14" rx="3"/><text x="200" y="11" class="s">plain code, no model</text>
+    <rect class="hu" x="340" width="22" height="14" rx="3"/><text x="370" y="11" class="s">human in the loop</text>
+  </g>
+
+  <!-- model router -->
+  <rect x="180" y="400" width="402" height="150" rx="12" fill="#fff" stroke="#d6d3d1"/>
+  <text x="198" y="424" class="k">MODEL ROUTER (FREE TIERS ONLY)</text>
+  <text x="198" y="448" class="t" font-size="13">Photos</text>
+  <text x="198" y="466" class="m">Gemini 3.8 Flash → Gemini 3.5 Flash</text>
+  <text x="198" y="482" class="m">→ Qwen 3.8 27B on Groq → Tesseract OCR</text>
+  <text x="198" y="506" class="t" font-size="13">Text</text>
+  <text x="198" y="524" class="m">gpt-oss-120b on Groq → Qwen → Gemini</text>
+  <text x="198" y="542" class="s">2-min circuit breaker · every call logged · responses recorded for CI</text>
+  <g class="dl" marker-end="url(#a)">
+    <path d="M241 398v-56"/><path d="M381 398v-56"/>
+  </g>
+
+  <!-- reference data -->
+  <rect x="740" y="400" width="262" height="72" rx="12" fill="#fff" stroke="#d6d3d1"/>
+  <text x="758" y="424" class="k">REFERENCE DATA</text>
+  <text x="758" y="444" class="s">HSN rate table from CBIC notifications</text>
+  <text x="758" y="461" class="s">GSTN return shapes as JSON Schemas</text>
+  <path d="M801 398v-56" class="dl" marker-end="url(#a)"/>
+  <path d="M760 398C700 380 420 380 400 344" class="dl" marker-end="url(#a)"/>
+
+  <!-- verifier -->
+  <rect x="1010" y="400" width="150" height="150" rx="12" fill="#1c1917"/>
+  <text x="1026" y="424" class="k" fill="#a8a29e">INDEPENDENT</text>
+  <text x="1026" y="448" class="w">make verify</text>
+  <text x="1026" y="468" class="ws" fill="#d6d3d1">reference calc</text>
+  <text x="1026" y="484" class="ws" fill="#d6d3d1">(Decimal, own code)</text>
+  <text x="1026" y="504" class="ws" fill="#d6d3d1">recomputes to paisa</text>
+  <text x="1026" y="520" class="ws" fill="#d6d3d1">traces every line</text>
+  <text x="1026" y="536" class="ws" fill="#d6d3d1">to a file (SHA-256)</text>
+  <path d="M1090 342v56" stroke="#1f6b47" stroke-width="1.8" marker-end="url(#g)"/>
+
+  <!-- evals -->
+  <rect x="40" y="590" width="1120" height="80" rx="12" fill="#eef6f1" stroke="#b7d8c5"/>
+  <text x="58" y="614" class="k" fill="#1f6b47">HOW WE KNOW IT WORKS</text>
+  <text x="58" y="638" class="s" font-size="13" fill="#1c1917">Synthetic generator writes the true month first, then the messy documents  →  50 months with answer keys (30 normal, 20 hard)</text>
+  <text x="58" y="658" class="s" font-size="13" fill="#1c1917">make eval: 50/50 returns exact · 185/185 planted problems escalated · 0 silent errors · 5 hand-worked golden cases · CORD v2 receipt benchmark</text>
+</svg>
