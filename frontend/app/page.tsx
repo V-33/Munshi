@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { API, FORCE_REPLAY, REPLAYS, client } from "@/lib/api";
 import { replay } from "@/lib/replay";
 import { checkGstin } from "@/lib/gstin";
+import { Kit, expandFiles, loadKit } from "@/lib/kit";
 import { useApiHealth } from "@/components/ModeBadge";
 import { HeroScene } from "@/components/landing/HeroScene";
 import { HeroCopy } from "@/components/landing/HeroCopy";
@@ -34,6 +35,15 @@ export default function Home() {
   const [busy, setBusy] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [gstin, setGstin] = useState("");
+  const [bizName, setBizName] = useState("");
+  const [period, setPeriod] = useState("2026-11");
+  const [bizType, setBizType] = useState("");
+  const [kit, setKit] = useState<Kit | null>(null);
+  useEffect(() => { loadKit().then(setKit); }, []);
+  async function addFiles(list: File[]) {
+    try { const got = await expandFiles(list); setFiles((f) => [...f, ...got]); }
+    catch { setError("That zip could not be opened."); }
+  }
   const [files, setFiles] = useState<File[]>([]);
   const [drag, setDrag] = useState(false);
   const input = useRef<HTMLInputElement>(null);
@@ -179,23 +189,33 @@ export default function Home() {
               <h3 className="font-semibold">Upload your own month</h3>
               <p className="mt-1 text-sm text-stone-600">Invoices as PDFs or photos, the bank statement CSV, the sales register CSV and the GSTR-2B JSON.</p>
             </div>
+            {kit && (
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-2 rounded-lg bg-ledger-50 px-3 py-2.5 text-xs text-ledger-900">
+                <span className="font-semibold">No files handy?</span>
+                <a href="/demo-kit/munshi-demo-month.zip" download className="font-semibold text-ledger-700 underline underline-offset-2">Download a demo month (.zip)</a>
+                <button type="button" className="font-semibold text-ledger-700 underline underline-offset-2"
+                  onClick={() => { setBizName(kit.name); setGstin(kit.gstin); setPeriod(kit.period); setBizType(kit.business_type ?? ""); }}>Use the demo kit&apos;s details</button>
+                <span className="w-full text-stone-600">Synthetic business, with an answer key. For a real photo, print one invoice from the zip and add a phone picture of it.</span>
+              </div>
+            )}
             <div className="grid gap-3 sm:grid-cols-3">
-              <label className="label">Business name<input name="name" required className="input mt-1" /></label>
+              <input type="hidden" name="business_type" value={bizType} />
+              <label className="label">Business name<input name="name" required value={bizName} onChange={(e) => setBizName(e.target.value)} className="input mt-1" /></label>
               <label className="label">GSTIN
                 <input name="gstin" required value={gstin} maxLength={15} onChange={(e) => setGstin(e.target.value.toUpperCase())} className={`input num mt-1 ${g && gstin.length === 15 && !g.ok ? "input-bad" : ""}`} />
                 {g && <span className={`mt-1 block text-[11px] ${g.ok ? "text-ledger-700" : "text-stone-500"}`}>{g.ok ? "✓ valid GSTIN" : g.reason}</span>}
               </label>
-              <label className="label">Month<input name="period" type="month" required defaultValue="2026-11" className="input mt-1" /></label>
+              <label className="label">Month<input name="period" type="month" required value={period} onChange={(e) => setPeriod(e.target.value)} className="input mt-1" /></label>
             </div>
             <div
               onDragOver={(e) => { e.preventDefault(); setDrag(true); }}
               onDragLeave={() => setDrag(false)}
-              onDrop={(e) => { e.preventDefault(); setDrag(false); setFiles((f) => [...f, ...Array.from(e.dataTransfer.files)]); }}
+              onDrop={(e) => { e.preventDefault(); setDrag(false); addFiles(Array.from(e.dataTransfer.files)); }}
               onClick={() => input.current?.click()}
               className={`cursor-pointer rounded-xl border-2 border-dashed px-4 py-8 text-center transition ${drag ? "scale-[1.01] border-ledger-500 bg-ledger-50" : "border-stone-300 hover:border-stone-400"}`}>
               <p className="text-sm font-medium">Drop the month&apos;s files here, or click to choose</p>
-              <p className="text-xs text-stone-500">PDF, JPG, PNG, CSV, JSON</p>
-              <input ref={input} type="file" multiple className="hidden" onChange={(e) => setFiles((f) => [...f, ...Array.from(e.target.files ?? [])])} />
+              <p className="text-xs text-stone-500">PDF, JPG, PNG, CSV, JSON, or one .zip of them all</p>
+              <input ref={input} type="file" multiple className="hidden" onChange={(e) => { addFiles(Array.from(e.target.files ?? [])); e.target.value = ""; }} />
             </div>
             {files.length > 0 && (
               <ul className="flex max-h-32 flex-wrap gap-1.5 overflow-auto">
