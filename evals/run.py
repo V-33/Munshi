@@ -19,7 +19,7 @@ from verifier.verify import verify
 
 from .oracle import Oracle
 
-FLOORS = {"return_exact_pct": 90.0, "verify_pass_pct": 100.0, "silent_error_cases": 0}
+FLOORS = {"return_exact_pct": 90.0, "returns_identical_pct": 90.0, "verify_pass_pct": 100.0, "silent_error_cases": 0}
 INFO_TYPES = {"missing_document"}
 
 
@@ -52,6 +52,31 @@ def _extraction_scores(case: Case, truth_by_file: dict) -> Counter:
     return c
 
 
+# Free text a person types or the invoice prints; not a figure the portal checks against anything.
+FREE_TEXT = {"desc"}
+
+
+def field_diffs(want, got, path=""):
+    """Every place where a produced return differs from the answer key's, field for field (not only the figures
+    `project` compares: also units, quantities, rates, dates, places of supply and the HSN summary)."""
+    if isinstance(want, dict) and isinstance(got, dict):
+        for k in sorted(set(want) | set(got)):
+            if k in FREE_TEXT:
+                continue
+            if k not in want or k not in got:
+                yield f"{path}.{k}", want.get(k, "<missing>"), got.get(k, "<missing>")
+            else:
+                yield from field_diffs(want[k], got[k], f"{path}.{k}")
+    elif isinstance(want, list) and isinstance(got, list):
+        if len(want) != len(got):
+            yield f"{path}.length", len(want), len(got)
+            return
+        for i, (a, b) in enumerate(zip(want, got)):
+            yield from field_diffs(a, b, f"{path}[{i}]")
+    elif want != got:
+        yield path, want, got
+
+
 def run_case(case_dir: Path, out: Path) -> dict:
     ak = case_dir / "answer_key"
     oracle = Oracle(ak)
@@ -74,6 +99,10 @@ def run_case(case_dir: Path, out: Path) -> dict:
     res["exact_3b"] = not [x for x in d if x[0].startswith("3b.")]
     res["exact_1"] = not [x for x in d if x[0].startswith("g1.")]
     res["exact_all"] = not d
+    fields = [(f"{name}{p}", a, b) for name in ("gstr1", "gstr3b")
+              for p, a, b in field_diffs(L(ak / f"{name}.json"), L(outdir / f"{name}.json"))]
+    res["identical"] = not fields
+    res["field_diffs"] = fields[:10]
     res["cash_error"] = abs(exp.get("sum.cash_total", 0) - got.get("sum.cash_total", 0))
     v = verify(outdir, case_dir / "inputs")
     res["verified"] = all(c["passed"] for c in v)
@@ -137,10 +166,11 @@ def summarise(results: list[dict]) -> dict:
         "return_exact_pct": pct("exact_all"),
         "gstr3b_exact_pct": pct("exact_3b"),
         "gstr1_exact_pct": pct("exact_1"),
+        "returns_identical_pct": pct("identical"),
         "verify_pass_pct": pct("verified"),
         "mean_cash_error_rs": round(sum(r["cash_error"] for r in done) / max(1, len(done)), 2),
         # The oracle answers every escalated item correctly, so any figure still wrong was never flagged.
-        "silent_error_cases": sum(1 for r in done if not r["exact_all"]),
+        "silent_error_cases": sum(1 for r in done if not (r["exact_all"] and r["identical"])),
         "escalation_recall_pct": round(100 * caught / exp, 1) if exp else 100.0,
         "unexpected_escalations": sum(len(r["unexpected_escalations"]) for r in done),
         "no_touch_pct": pct("no_touch"),
@@ -159,10 +189,12 @@ def summarise(results: list[dict]) -> dict:
 def to_markdown(s: dict, results: list[dict], mode: str) -> str:
     rows = [
         ("Cases", s["cases"]),
-        ("Returns exactly right (GSTR-1 and GSTR-3B, every figure)", f"{s['return_exact_pct']}%"),
+        ("Returns exactly right (every GSTR-3B figure, GSTR-1 invoice and table totals, tax payable)", f"{s['return_exact_pct']}%"),
         ("GSTR-3B exactly right", f"{s['gstr3b_exact_pct']}%"),
+        ("Returns identical to the answer key, field for field (units, quantities, HSN summary too)",
+         f"{s['returns_identical_pct']}%"),
         ("`make verify` passes", f"{s['verify_pass_pct']}%"),
-        ("Silent errors (wrong figure, no escalation)", s["silent_error_cases"]),
+        ("Silent errors (a wrong figure or field, no escalation)", s["silent_error_cases"]),
         ("Planted problems escalated to a human", f"{s['escalation_recall_pct']}%"),
         ("Escalations not in the answer key", s["unexpected_escalations"]),
         ("Cases closed with no human touch", f"{s['no_touch_pct']}%"),
@@ -179,7 +211,7 @@ def to_markdown(s: dict, results: list[dict], mode: str) -> str:
     for r in results:
         md.append(f"| {r['case']} | {'yes' if r.get('exact_all') else 'no'} | {'yes' if r.get('verified') else 'no'} | "
                   f"{r.get('human_touches', '-')} | {', '.join(r.get('escalations_missed', [])) or '-'} | "
-                  f"{r['diff'][0] if r.get('diff') else '-'} |")
+                  f"{r['diff'][0] if r.get('diff') else (r['field_diffs'][0] if r.get('field_diffs') else '-')} |")
     return "\n".join(md) + "\n"
 
 

@@ -89,7 +89,7 @@ def _view_once(c: Case) -> dict:
         "review": [json.loads(i.model_dump_json()) for i in list(c.review.values()) if i.status != "withdrawn"],
         "summary": c.returns["summary"] if c.returns else None,
         "gstr3b": c.returns["gstr3b"] if c.returns else None,
-        "qa": c.qa, "outputs": c.outputs, "llm_calls": getattr(c, "llm_calls", []), "timings": c.timings,
+        "qa": c.qa, "outputs": c.outputs, "llm_calls": c.calls_so_far(), "timings": c.timings,
         "documents": len([r for r in c.records.values() if r["status"] == "active"]),
         "bank_lines": len(c.bank), "bank_matched": sum(1 for t in c.bank if t.matched_docs),
     }

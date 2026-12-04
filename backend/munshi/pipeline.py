@@ -405,7 +405,10 @@ class Case:
                 r = lookup(ln.hsn)
                 if r is None:
                     continue
-                line = {"description": ln.description, "hsn": ln.hsn, "qty": ln.qty, "uqc": ln.uqc or r.uqc,
+                # The sales register and many bills print no unit, so the reader falls back to "OTH"; the HSN
+                # summary in GSTR-1 needs the real unit, which the rate table has for every code.
+                uqc = ln.uqc if ln.uqc and ln.uqc != "OTH" else r.uqc
+                line = {"description": ln.description, "hsn": ln.hsn, "qty": ln.qty, "uqc": uqc,
                         "rate": r.rate, "taxable_value": f"{ln.taxable_value:.2f}"}
                 if rec["direction"] == "purchase" and r.blocked_itc:
                     line["itc_blocked"] = True
@@ -452,9 +455,26 @@ class Case:
 
     # ------------------------------------------------------------- driver
     def run(self, reviewer: Reviewer | None = None, max_rounds: int = 3) -> str:
+        """Run until the case is done or waits for a person. Time and model calls are added up on every exit,
+        including a pause for review, so a case's totals cover all of its runs."""
         t0 = time.time()
         router = get_router()
-        n_calls = len(router.log)
+        self._calls_from = len(router.log)
+        try:
+            return self._run(reviewer, max_rounds)
+        finally:
+            self.llm_calls = getattr(self, "llm_calls", []) + [c.to_dict() for c in router.log[self._calls_from:]]
+            self._calls_from = None
+            self.timings["seconds"] = round(self.timings.get("seconds", 0) + time.time() - t0, 2)
+            self.save()
+
+    def calls_so_far(self) -> list[dict]:
+        """Model calls of finished runs plus those of a run still in progress (for a live progress view)."""
+        start = getattr(self, "_calls_from", None)
+        live = [c.to_dict() for c in get_router().log[start:]] if start is not None else []
+        return getattr(self, "llm_calls", []) + live
+
+    def _run(self, reviewer: Reviewer | None, max_rounds: int) -> str:
         if self.status == "new":  # a case resumed after review skips intake and extraction
             self.status = "running"
             self.step_intake()
@@ -468,15 +488,12 @@ class Case:
             if reviewer is None:
                 if self.open_items():
                     self.status = "awaiting_review"
-                    self.llm_calls = getattr(self, "llm_calls", []) + [c.to_dict() for c in router.log[n_calls:]]
-                    self.save()
                     return self.status
                 break
             for ans in reviewer(self, pending):
                 self.resolve(ans["id"], ans["answer"], ans.get("by", "reviewer"), ans.get("payload"))
         if self.open_items():
             self.status = "awaiting_review"
-            self.save()
             return self.status
         self.step_tax()
         self.step_qa()
@@ -490,9 +507,6 @@ class Case:
         else:
             self.step_deliver()
             self.status = "done"
-        self.llm_calls = getattr(self, "llm_calls", []) + [c.to_dict() for c in router.log[n_calls:]]
-        self.timings["seconds"] = round(self.timings.get("seconds", 0) + time.time() - t0, 2)
-        self.save()
         return self.status
 
     def resolve(self, iid: str, answer: str, by: str = "reviewer", payload: dict | None = None):

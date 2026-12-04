@@ -59,7 +59,8 @@ digit are treated the same way and escalated.
 * `b2cs`: all other sales to unregistered buyers, aggregated by supply type, POS and rate, net of B2C credit notes.
 * `cdnr`: credit notes issued to registered buyers.
 * `nil`: nil/exempt/non-GST outward value by supply type (`INTRB2B`, `INTRAB2B`, `INTRB2C`, `INTRAB2C`).
-* `hsn`: HSN summary split into `hsn_b2b` and `hsn_b2c`, by HSN and rate, net of credit notes.
+* `hsn`: HSN summary split into `hsn_b2b` and `hsn_b2c`, by HSN and rate, net of credit notes. The unit (UQC) is the
+  one printed on the document, or the rate table's unit when it prints none (the POS register never does).
 * Dates are `dd-mm-yyyy`; the period is `MMYYYY`.
 
 ## Paying the tax (set-off)
