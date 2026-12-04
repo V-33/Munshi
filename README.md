@@ -107,17 +107,22 @@ so every photo goes to a person for keying. Full table: [evals/results/latest.md
 
 | Metric | All 50 | Normal 30 | Hard 20 |
 |---|---|---|---|
-| Returns exactly right (every GSTR-1 and GSTR-3B figure) | 100% (50/50) | 30/30 | 20/20 |
+| Returns exactly right (every GSTR-3B figure, every GSTR-1 invoice value and table total, tax payable) | 100% (50/50) | 30/30 | 20/20 |
+| Returns identical to the answer key, field for field (also units, quantities, rates, dates and the HSN summary) | 100% (50/50) | 30/30 | 20/20 |
 | `make verify` passes | 100% | 30/30 | 20/20 |
-| Silent errors (a wrong figure nobody was asked about) | 0 | 0 | 0 |
+| Silent errors (a wrong figure or field nobody was asked about) | 0 | 0 | 0 |
 | Planted problems escalated to a human | 100% (185/185) | 75/75 | 110/110 |
 | Escalations not in the answer key | 0 | 0 | 0 |
 | Bank matching precision / recall (after review) | 100% / 100% | | |
 | Human touches per case (incl. keying photos) | 6.8 | 5.8 | 8.2 |
-| Seconds per case | 0.26 | | |
+| Seconds per case | 0.23 | | |
 
 In replay mode (CI's mode: the recorded answers of the live Gemini, Groq and OCR runs, which read some photos and
-misread a few), the result is the same: 50/50 exact, no silent errors, 6.3 touches per case. A model read whose
+misread a few), the result is the same: 50/50 exact and identical field for field, no silent errors, 6.3 touches per
+case. With live models on the first 20 normal months ([evals/results/live/latest.md](evals/results/live/latest.md),
+run on 1 Dec, before the field-for-field check existed), 20/20 were exact with no silent errors, 4.6 touches per case
+and 9.7 seconds per case. On the free tiers a busy model adds waits, so a live month on the web app can take a few
+minutes. A model read whose
 GSTIN is invalid or whose figures don't add up goes back to a person instead of into the books.
 
 The hard months add problems the normal ones don't have: a bill whose printed tax is wrong (the business pays the
@@ -138,7 +143,7 @@ table: [evals/results/cord.md](evals/results/cord.md); `python -m evals.cord --n
 parser was written for, so extraction accuracy here says little about real invoices. Every photo is keyed in by the
 evaluation's stand-in reviewer (an "oracle" that answers from the answer key), and each of those counts as a human
 touch. We wrote the handling for the hard problems after planting them, so the hard set shows the rules work as
-designed, not how Munshi does on problems nobody anticipated. A live-model run of all 50 months is next.
+designed, not how Munshi does on problems nobody anticipated. The 20 hard months have not been run with live models yet.
 
 Cost: [docs/economics.md](docs/economics.md) estimates 10 to 15 minutes of reviewer time and no model cost per shop-month, against Rs 2,000 to 4,000 a month for a filing service today.
 

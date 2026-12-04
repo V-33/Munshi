@@ -52,3 +52,18 @@ def test_background_run_inputs_and_documents(tmp_path, monkeypatch):
     assert client.get(f"/cases/{cid}/inputs/{invoice}").status_code == 200
     assert client.get(f"/cases/{cid}/inputs/..%2F..%2Fwork%2Fstate.json").status_code == 404
     assert client.get(f"/cases/{cid}/inputs/invoices/../../../work/state.json").status_code == 404
+
+
+def test_paused_case_keeps_its_time_and_model_calls(tmp_path, monkeypatch):
+    """A run that stops for review still adds its seconds (the web app shows them), not only the final run."""
+    import importlib
+
+    monkeypatch.setenv("MUNSHI_DATA_DIR", str(tmp_path))
+    import munshi.api as api
+
+    importlib.reload(api)
+    client = TestClient(api.app)
+    case = client.post("/cases/sample", params={"archetype": "electronics", "seed": 101}).json()
+    assert case["status"] == "awaiting_review"
+    assert case["timings"]["seconds"] > 0
+    assert isinstance(case["llm_calls"], list)

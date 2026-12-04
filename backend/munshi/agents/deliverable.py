@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import csv
 import json
+import re
 from collections import defaultdict
 from decimal import Decimal
 from pathlib import Path
@@ -41,6 +42,20 @@ def pnl(case) -> list[tuple[str, Decimal]]:
     return rows
 
 
+_NUM = re.compile(r"\d[\d,]*(?:\.\d+)?")
+
+
+def _numbers(text: str) -> set[str]:
+    """Every number in a text, with grouping commas removed (so 1,33,941.04 and 133,941.04 are the same)."""
+    return {n.replace(",", "").rstrip(".") for n in _NUM.findall(text)}
+
+
+def _same_numbers(original: str, rewrite: str) -> bool:
+    """A rewrite may change words, never figures: it keeps every number and adds none.
+    Anything else and the plain note, built from the tax tool's figures, is sent instead."""
+    return _numbers(rewrite) == _numbers(original)
+
+
 def owner_note(case) -> str:
     s = case.returns["summary"]
     g3 = case.returns["gstr3b"]
@@ -76,7 +91,7 @@ def owner_note(case) -> str:
             "owner_note", "Rewrite this note to a small-business owner in plain, warm English. Keep every number and "
             "every decision exactly as given. Return JSON {\"note\": markdown}.", text))
         note = res.data.get("note", "")
-        if note and f"{s['cash_payable_total']:,.2f}" in note:  # reject a rewrite that dropped the headline figure
+        if note and f"{s['cash_payable_total']:,.2f}" in note and _same_numbers(text, note):
             return note
     except NotAvailable:
         pass

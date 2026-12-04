@@ -3,10 +3,11 @@
 | Metric | Value |
 |---|---|
 | Cases | 50 |
-| Returns exactly right (GSTR-1 and GSTR-3B, every figure) | 100.0% |
+| Returns exactly right (every GSTR-3B figure, GSTR-1 invoice and table totals, tax payable) | 100.0% |
 | GSTR-3B exactly right | 100.0% |
+| Returns identical to the answer key, field for field (units, quantities, HSN summary too) | 100.0% |
 | `make verify` passes | 100.0% |
-| Silent errors (wrong figure, no escalation) | 0 |
+| Silent errors (a wrong figure or field, no escalation) | 0 |
 | Planted problems escalated to a human | 100.0% |
 | Escalations not in the answer key | 0 |
 | Cases closed with no human touch | 0.0% |
@@ -14,7 +15,7 @@
 | Photos keyed in by a human per case | 3.22 |
 | Bank matching precision / recall | 100.0% / 100.0% |
 | Extraction field accuracy | date 100.0%, gstin 100.0%, hsn 100.0%, line_count 100.0%, number 100.0%, taxable_value 100.0% |
-| Seconds per case | 0.28 |
+| Seconds per case | 0.22 |
 | Model calls served | none (offline) |
 
 | Case | Exact | Verified | Touches | Missed escalations | Diff (first) |
