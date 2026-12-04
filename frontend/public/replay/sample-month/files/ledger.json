@@ -58,7 +58,7 @@
           "description": "Computer parts and accessori",
           "hsn": "8473",
           "qty": 2.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "1569.08"
         },
@@ -66,7 +66,7 @@
           "description": "Air conditioners",
           "hsn": "8415",
           "qty": 1.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "31380.00"
         },
@@ -74,7 +74,7 @@
           "description": "Television sets",
           "hsn": "8528",
           "qty": 1.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "41850.00"
         }
@@ -102,7 +102,7 @@
           "description": "Computer parts and accessori",
           "hsn": "8473",
           "qty": 3.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "3450.00"
         }
@@ -130,7 +130,7 @@
           "description": "Laptops and computers",
           "hsn": "8471",
           "qty": 7.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "203238.00"
         }
@@ -159,7 +159,7 @@
           "description": "Laptops and computers",
           "hsn": "8471",
           "qty": 1.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "40340.00"
         },
@@ -167,7 +167,7 @@
           "description": "Mobile phones",
           "hsn": "8517",
           "qty": 2.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "22760.00"
         }
@@ -195,7 +195,7 @@
           "description": "Mobile phones",
           "hsn": "8517",
           "qty": 1.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "12890.00"
         },
@@ -203,7 +203,7 @@
           "description": "Air conditioners",
           "hsn": "8415",
           "qty": 2.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "70760.00"
         },
@@ -211,7 +211,7 @@
           "description": "Laptops and computers",
           "hsn": "8471",
           "qty": 1.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "64780.00"
         }
@@ -239,7 +239,7 @@
           "description": "Mobile phones",
           "hsn": "8517",
           "qty": 1.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "17460.00"
         }
@@ -267,7 +267,7 @@
           "description": "Laptops and computers",
           "hsn": "8471",
           "qty": 1.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "56880.00"
         },
@@ -283,7 +283,7 @@
           "description": "Mobile phones",
           "hsn": "8517",
           "qty": 1.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "11780.00"
         }
@@ -311,7 +311,7 @@
           "description": "Mobile phones",
           "hsn": "8517",
           "qty": 1.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "27730.00"
         }
@@ -339,7 +339,7 @@
           "description": "Television sets",
           "hsn": "8528",
           "qty": 1.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "39210.00"
         },
@@ -375,7 +375,7 @@
           "description": "Air conditioners",
           "hsn": "8415",
           "qty": 1.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "32620.00"
         },
@@ -456,7 +456,7 @@
           "description": "Television sets",
           "hsn": "8528",
           "qty": 1.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "22110.00"
         },
@@ -492,7 +492,7 @@
           "description": "Computer parts and accessori",
           "hsn": "8473",
           "qty": 2.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "2840.00"
         },
@@ -500,7 +500,7 @@
           "description": "Printers",
           "hsn": "8443",
           "qty": 2.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "20300.00"
         }
@@ -556,7 +556,7 @@
           "description": "Air conditioners",
           "hsn": "8415",
           "qty": 1.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "31780.00"
         }
@@ -584,7 +584,7 @@
           "description": "Printers",
           "hsn": "8443",
           "qty": 1.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "9720.00"
         },
@@ -592,7 +592,7 @@
           "description": "Television sets",
           "hsn": "8528",
           "qty": 1.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "30030.00"
         }
@@ -656,7 +656,7 @@
           "description": "Computer parts and accessori",
           "hsn": "8473",
           "qty": 2.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "3620.00"
         },
@@ -672,7 +672,7 @@
           "description": "Air conditioners",
           "hsn": "8415",
           "qty": 1.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "27260.00"
         }
@@ -700,7 +700,7 @@
           "description": "Air conditioners",
           "hsn": "8415",
           "qty": 2.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "68720.00"
         },
@@ -708,7 +708,7 @@
           "description": "Television sets",
           "hsn": "8528",
           "qty": 1.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "25310.00"
         },
@@ -716,7 +716,7 @@
           "description": "Computer parts and accessori",
           "hsn": "8473",
           "qty": 2.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "3760.00"
         }
@@ -744,7 +744,7 @@
           "description": "Computer parts and accessori",
           "hsn": "8473",
           "qty": 47.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "124644.00"
         },
@@ -752,7 +752,7 @@
           "description": "Television sets",
           "hsn": "8528",
           "qty": 3.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "95839.20"
         },
@@ -760,7 +760,7 @@
           "description": "Air conditioners",
           "hsn": "8415",
           "qty": 5.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "124600.00"
         }
@@ -818,7 +818,7 @@
           "description": "Laptops and computers",
           "hsn": "8471",
           "qty": 2.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "117260.00"
         }
@@ -978,7 +978,7 @@
           "description": "Mobile phones",
           "hsn": "8517",
           "qty": 1.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "21240.00"
         }
@@ -1006,7 +1006,7 @@
           "description": "Printers",
           "hsn": "8443",
           "qty": 1.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "13420.00"
         }
@@ -1034,7 +1034,7 @@
           "description": "Mobile phones",
           "hsn": "8517",
           "qty": 16.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "354240.00"
         }
@@ -1063,7 +1063,7 @@
           "description": "Laptops and computers",
           "hsn": "8471",
           "qty": 2.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "71020.00"
         },
@@ -1071,7 +1071,7 @@
           "description": "Air conditioners",
           "hsn": "8415",
           "qty": 1.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "36620.00"
         }
@@ -1099,7 +1099,7 @@
           "description": "Printers",
           "hsn": "8443",
           "qty": 2.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "22760.00"
         }
@@ -1127,7 +1127,7 @@
           "description": "Printers",
           "hsn": "8443",
           "qty": 16.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "148608.00"
         },
@@ -1135,7 +1135,7 @@
           "description": "Computer parts and accessori",
           "hsn": "8473",
           "qty": 78.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "152380.80"
         }
@@ -1222,7 +1222,7 @@
           "description": "Computer parts and accessori",
           "hsn": "8473",
           "qty": 5.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "16300.00"
         },
@@ -1230,7 +1230,7 @@
           "description": "Laptops and computers",
           "hsn": "8471",
           "qty": 1.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "32470.00"
         },
@@ -1238,7 +1238,7 @@
           "description": "Television sets",
           "hsn": "8528",
           "qty": 2.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "68020.00"
         }
@@ -1266,7 +1266,7 @@
           "description": "Printers",
           "hsn": "8443",
           "qty": 2.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "16440.00"
         },
@@ -1274,7 +1274,7 @@
           "description": "Mobile phones",
           "hsn": "8517",
           "qty": 2.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "27200.00"
         }
@@ -1302,7 +1302,7 @@
           "description": "Air conditioners",
           "hsn": "8415",
           "qty": 2.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "59060.00"
         }
@@ -1338,7 +1338,7 @@
           "description": "Printers",
           "hsn": "8443",
           "qty": 1.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "14280.00"
         },
@@ -1346,7 +1346,7 @@
           "description": "Air conditioners",
           "hsn": "8415",
           "qty": 1.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "26140.00"
         }
@@ -1419,7 +1419,7 @@
           "description": "Television sets",
           "hsn": "8528",
           "qty": 2.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "50260.00"
         }
@@ -1447,7 +1447,7 @@
           "description": "Mobile phones",
           "hsn": "8517",
           "qty": 1.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "13830.00"
         },
@@ -1455,7 +1455,7 @@
           "description": "Laptops and computers",
           "hsn": "8471",
           "qty": 2.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "119780.00"
         },
@@ -1463,7 +1463,7 @@
           "description": "Television sets",
           "hsn": "8528",
           "qty": 2.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "65620.00"
         }
@@ -1491,7 +1491,7 @@
           "description": "Television sets",
           "hsn": "8528",
           "qty": 2.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "48940.00"
         }
@@ -1519,7 +1519,7 @@
           "description": "Computer parts and accessori",
           "hsn": "8473",
           "qty": 5.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "14200.00"
         },
@@ -1527,7 +1527,7 @@
           "description": "Laptops and computers",
           "hsn": "8471",
           "qty": 2.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "117260.00"
         }
@@ -1555,7 +1555,7 @@
           "description": "Printers",
           "hsn": "8443",
           "qty": 1.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "8580.00"
         },
@@ -1563,7 +1563,7 @@
           "description": "Mobile phones",
           "hsn": "8517",
           "qty": 1.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "16050.00"
         }
@@ -1591,7 +1591,7 @@
           "description": "Laptops and computers",
           "hsn": "8471",
           "qty": 1.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "57660.00"
         }
@@ -1619,7 +1619,7 @@
           "description": "Mobile phones",
           "hsn": "8517",
           "qty": 2.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "30180.00"
         }
@@ -1647,7 +1647,7 @@
           "description": "Printers",
           "hsn": "8443",
           "qty": 1.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "7110.00"
         },
@@ -1655,7 +1655,7 @@
           "description": "Air conditioners",
           "hsn": "8415",
           "qty": 2.0,
-          "uqc": "OTH",
+          "uqc": "NOS",
           "rate": "18",
           "taxable_value": "71680.00"
         }
