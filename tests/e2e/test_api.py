@@ -67,3 +67,29 @@ def test_paused_case_keeps_its_time_and_model_calls(tmp_path, monkeypatch):
     assert case["status"] == "awaiting_review"
     assert case["timings"]["seconds"] > 0
     assert isinstance(case["llm_calls"], list)
+
+
+def test_cases_cannot_be_listed_and_delete_erases_files(tmp_path, monkeypatch):
+    """Privacy: no endpoint lists other visitors' cases, and DELETE erases a case's files from disk."""
+    import importlib
+
+    monkeypatch.setenv("MUNSHI_DATA_DIR", str(tmp_path))
+    import munshi.api as api
+
+    importlib.reload(api)
+    client = TestClient(api.app)
+    case = client.post("/cases/sample", params={"archetype": "kirana", "seed": 9}).json()
+    cid = case["case_id"]
+    assert client.get("/cases").status_code in (404, 405)
+    assert (tmp_path / cid).is_dir() and (tmp_path / "samples" / cid).is_dir()
+    assert client.delete(f"/cases/{cid}").json() == {"deleted": True}
+    assert not (tmp_path / cid).exists() and not (tmp_path / "samples" / cid).exists()
+    assert client.get(f"/cases/{cid}").status_code == 404
+    assert client.get(f"/cases/{cid}/inputs/bank_statement.csv").status_code == 404
+    assert client.delete(f"/cases/{cid}").json() == {"deleted": False}
+
+
+def test_api_never_writes_recordings():
+    import munshi.api as api
+
+    assert api.get_router().recordings.save is False

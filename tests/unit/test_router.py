@@ -71,3 +71,11 @@ def test_busy_provider_is_skipped_for_a_while(tmp_path):
     r.cool_until["gemini"] = 0
     r.complete(LLMRequest("v", "s", "third", [Image(b"z")]))
     assert provs["gemini"].calls == 2  # tried again once the cooldown is over
+
+
+def test_recordings_can_be_read_only(tmp_path):
+    """The web API reads committed recordings but never writes a visitor's model answers to disk."""
+    provs = {"gemini": Fake("gemini", True), "groq": Fake("groq", False)}
+    r = Router("live", provs, Recordings(tmp_path, save=False))
+    r.complete(LLMRequest("t", "s", "u"))
+    assert not any(tmp_path.rglob("*.json"))

@@ -163,6 +163,22 @@ Cost: [docs/economics.md](docs/economics.md) estimates 10 to 15 minutes of revie
 WhatsApp inbox; GSTR-2B download and return filing through a GST Suvidha Provider (GSP) API. The synthetic adapters
 in this repo stand in for these.
 
+## Data protection
+
+The live demo is for **synthetic data only**: it runs on free AI model tiers, and Google's free Gemini tier may use
+inputs to improve its products. Full details in [docs/privacy.md](docs/privacy.md).
+
+* **Nothing is kept.** No database: uploads live on the API's temporary disk (`/tmp` on Render's free plan) and are
+  erased when it restarts. A finished case has a **Delete this case** button that erases its files at once.
+* **Cases are private by link.** No endpoint lists cases; each upload gets a 128-bit random id.
+* **Keys stay on the server.** Model API keys are set only in Render, never in the repo or the web app.
+* **Documents are data, not instructions.** Instruction-like text in a bill is ignored and flagged to a person.
+* **Production design** (not built yet): paid model tiers that do not train on customer data, storage in India,
+  DPDP Act 2023 compliance, read-only bank data via Account Aggregator consent, filing through a GSP with the owner's
+  OTP (never the portal password), per-case access with an audit log, encryption at rest, and raw images deleted
+  after 90 days while books are kept as long as GST law requires.
+* **Trust in the numbers:** every return can be re-checked independently with `make verify`.
+
 ## Scope
 
 In: regular taxpayer, monthly returns, B2B and B2C, intra- and inter-state, nil/exempt and non-GST lines, credit
@@ -182,6 +198,7 @@ golden/              5 hand-worked cases
 schemas/             JSON Schemas: GSTR-1, GSTR-3B, month ledger
 data/                HSN rate table, state codes
 docs/gst-rules.md    the rules both calculators implement
+docs/privacy.md      how uploads are handled today and the production privacy design
 frontend/            Next.js + Tailwind web app
 ```
 

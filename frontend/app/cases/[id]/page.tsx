@@ -1,6 +1,8 @@
 "use client";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
+import { client } from "@/lib/api";
 import { isReplayId } from "@/lib/replay";
 import { useCase, useReveal } from "@/lib/useCase";
 import { itemLabel } from "@/lib/steps";
@@ -140,6 +142,8 @@ export default function CasePage({ params }: { params: { id: string } }) {
             </section>
           )}
 
+          {done && !isReplayId(c.case_id) && <DeleteCase id={c.case_id} />}
+
           {!done && !running && open.length === 0 && openNonBlocking.length === 0 && c.status !== "qa_failed" && (
             <p className="text-sm text-stone-500">Waiting for the case to finish…</p>
           )}
@@ -172,6 +176,44 @@ export default function CasePage({ params }: { params: { id: string } }) {
         </section>
       )}
     </div>
+  );
+}
+
+function DeleteCase({ id }: { id: string }) {
+  const router = useRouter();
+  const [confirming, setConfirming] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [err, setErr] = useState<string | null>(null);
+
+  async function remove() {
+    setBusy(true); setErr(null);
+    try {
+      await client.remove(id);
+      router.push("/?deleted=1");
+    } catch (e) {
+      setErr((e as Error).message); setBusy(false);
+    }
+  }
+
+  return (
+    <section className="card animate-rise">
+      <h2 className="font-semibold">Done with this case?</h2>
+      <p className="mt-1 text-sm text-stone-600">
+        Deleting erases the uploaded files, the books and the returns from the server now, instead of waiting for it to restart.
+        Download anything you want to keep first.
+      </p>
+      <div className="mt-3 flex flex-wrap items-center gap-3">
+        {!confirming ? (
+          <button type="button" className="text-sm font-medium text-flag-700 underline underline-offset-2" onClick={() => setConfirming(true)}>Delete this case</button>
+        ) : (
+          <>
+            <button type="button" className="btn-danger" disabled={busy} onClick={remove}>{busy ? "Deleting…" : "Yes, delete everything"}</button>
+            <button type="button" className="text-sm text-stone-500 hover:text-ink" disabled={busy} onClick={() => setConfirming(false)}>Cancel</button>
+          </>
+        )}
+        {err && <span className="text-sm text-flag-700">{err}</span>}
+      </div>
+    </section>
   );
 }
 

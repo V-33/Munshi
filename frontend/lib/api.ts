@@ -63,6 +63,11 @@ export const client = {
       body: JSON.stringify({ answer, payload, by: "reviewer" }),
     });
   },
+  /** Erase a live case and its files from the server. Recorded replays have nothing on the server. */
+  async remove(id: string): Promise<{ deleted: boolean }> {
+    if (isReplayId(id)) return { deleted: false };
+    return api<{ deleted: boolean }>(`/cases/${id}`, { method: "DELETE" });
+  },
   async verify(id: string): Promise<VerifyResult> {
     return isReplayId(id) ? replay.verify(id) : api<VerifyResult>(`/cases/${id}/verify`);
   },

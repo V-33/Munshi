@@ -1,6 +1,7 @@
 """Recorded responses, keyed by a hash of the request. Lets CI and judges run without API keys."""
 import hashlib
 import json
+import os
 from pathlib import Path
 
 from ..paths import RECORDINGS
@@ -18,8 +19,11 @@ def request_key(req: LLMRequest) -> str:
 
 
 class Recordings:
-    def __init__(self, root: Path = RECORDINGS):
+    def __init__(self, root: Path = RECORDINGS, save: bool | None = None):
         self.root = root
+        # save=False (or MUNSHI_SAVE_RECORDINGS=0) keeps live answers out of the recordings folder. The web API
+        # turns it off, so fields read from a visitor's upload are never written outside that visitor's case folder.
+        self.save = os.getenv("MUNSHI_SAVE_RECORDINGS", "1") != "0" if save is None else save
 
     def path(self, req: LLMRequest) -> Path:
         return self.root / req.task / f"{request_key(req)}.json"
@@ -31,6 +35,8 @@ class Recordings:
         return None
 
     def put(self, req: LLMRequest, provider: str, model: str, data: dict):
+        if not self.save:
+            return
         p = self.path(req)
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(json.dumps({"task": req.task, "provider": provider, "model": model, "data": data}, indent=2))
