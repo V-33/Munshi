@@ -203,4 +203,4 @@ Photos go Gemini 3.8 Flash → Gemini 3.5 Flash → Qwen on Groq → local OCR +
 
 ## Team
 
-Roles: agents and orchestration · domain, data and evals · product · story and integration. (Names to be added.)
+**The Fab Four:** Varun M (team captain), Ganesh Raman, Nanda Kishor, Siranjeevi K.
