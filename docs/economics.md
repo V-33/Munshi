@@ -30,14 +30,19 @@ Two public price pages:
   ([taxgarden.in](https://taxgarden.in/blog/gst-filing-cost-small-business-india-2026))
 * Sleekbill, a billing-software vendor, says charges are "usually Rs 1,000" per return.
   ([sleekbill.in](https://sleekbill.in/gst-filing-charges/))
+* IndiaFilings, one of the largest online filing services, sells monthly GSTR-1 and GSTR-3B filing at Rs 998 a
+  month, and lists Rs 1,000 to Rs 2,500 a month as the usual range for a small business with 20 to 100 invoices.
+  ([indiafilings.com](https://www.indiafilings.com/gst-return-filing/charges))
 
-So a micro-business pays roughly **Rs 2,000 to Rs 4,000 a month** for its two monthly returns. That price
-usually does not include reconciled books, a bank reconciliation or a P&L, and the work often takes days.
+So the cheapest done-for-you filing costs about **Rs 1,000 a month**, and a small business more often pays
+**Rs 1,000 to Rs 2,500** (a CA, Rs 2,000 to Rs 4,000). That price covers the two returns only: not reconciled
+books, a bank reconciliation or a P&L, and the work often takes days.
 
 ## What this means
 
 At about 10 to 15 minutes of reviewer time and no model cost at this scale, the cost of a month is mostly the
 reviewer's time. Even at Rs 500 an hour, that comes to about Rs 100 to Rs 125 a month. So Munshi could charge
-well under today's Rs 2,000 to Rs 4,000 and still include the books. Until we have real customers, these are
+**Rs 499 a month**, half the cheapest filing-only service, include the books and the bank reconciliation, and
+still keep about three quarters of the fee. Until we have real customers, these are
 estimates. The two figures to confirm first are the minutes per touch and the share of photos the live models
 read.
