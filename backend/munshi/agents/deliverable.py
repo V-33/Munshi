@@ -80,6 +80,17 @@ def owner_note(case) -> str:
     carry = sum(s["credit_carried_forward"].values())
     if carry:
         lines.append(f"Rs {carry:,.2f} of unused credit carries forward to next month.")
+    rows = pnl(case)
+    sales, profit = rows[0][1], rows[-1][1]
+    expenses = -sum((v for _, v in rows[1:-1]), Decimal(0))
+    other = [r for r in rows[1:-1] if not r[0].startswith("Less: Purchases")]
+    biggest = min(other, key=lambda r: r[1], default=None)  # expense rows are negative
+    lines += ["", "## Your month in numbers",
+              f"Sales Rs {sales:,.2f}, expenses Rs {expenses:,.2f}, so **profit Rs {profit:,.2f}** "
+              "before stock changes and depreciation. These figures leave out GST you collect or claim back."]
+    if biggest is not None and biggest[1]:
+        lines.append(f"Apart from stock and purchases, your biggest cost was {biggest[0].removeprefix('Less: ').lower()} "
+                     f"at Rs {-biggest[1]:,.2f}.")
     if resolved:
         lines += ["", "## Decisions made this month"]
         lines += [f"- {i.question} **{next(o.label for o in i.options if o.key == i.answer)}**" for i in resolved]

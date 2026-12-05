@@ -27,6 +27,12 @@ def test_sample_case_flow(tmp_path, monkeypatch):
     assert v["verified"], [c for c in v["checks"] if not c["passed"]]
     assert client.get(f"/cases/{case['case_id']}/files/gstr3b.json").status_code == 200
     assert client.get(f"/cases/{case['case_id']}/files/..%2Fstate.json").status_code == 404
+    # the owner note's month-in-numbers line uses the P&L's own figures
+    note = client.get(f"/cases/{case['case_id']}/files/owner_note.md").text
+    pnl = dict(line.rsplit(",", 1) for line in client.get(f"/cases/{case['case_id']}/files/pnl.csv").text.splitlines()[1:])
+    profit = float(pnl["Profit before stock adjustment and depreciation"])
+    sales = float(pnl["Sales (net of returns)"])
+    assert f"profit Rs {profit:,.2f}" in note and f"Sales Rs {sales:,.2f}" in note
 
 
 def test_background_run_inputs_and_documents(tmp_path, monkeypatch):
