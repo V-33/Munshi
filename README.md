@@ -145,7 +145,7 @@ evaluation's stand-in reviewer (an "oracle" that answers from the answer key), a
 touch. We wrote the handling for the hard problems after planting them, so the hard set shows the rules work as
 designed, not how Munshi does on problems nobody anticipated. The 20 hard months have not been run with live models yet.
 
-Cost: [docs/economics.md](docs/economics.md) estimates 10 to 15 minutes of reviewer time and no model cost per shop-month, against Rs 2,000 to 4,000 a month for a filing service today.
+Cost: [docs/economics.md](docs/economics.md) estimates 10 to 15 minutes of reviewer time and no model cost per shop-month, against about Rs 1,000 a month for the cheapest filing-only service today (Rs 1,000 to 2,500 is typical for a small business). At Rs 499 a month with the books included, Munshi would cost half as much and still keep most of the fee.
 
 ## Data
 
