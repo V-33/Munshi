@@ -80,6 +80,10 @@ downloadable demo month and its answer key. Deployment (Vercel for the site, Ren
 
 The rule: **the code that produces a filing never grades it.**
 
+For the owner's side of this, in plain words: [docs/trust.md](docs/trust.md), **how an owner knows the filing is
+right**. *"You don't have to trust us. Your bills, your bank and the government's own record all agree, and if we're
+ever wrong, we pay."* Seven points, each marked as in the demo today or planned.
+
 1. **Two independent calculators.** The pipeline's tax tool ([backend/munshi/tax.py](backend/munshi/tax.py), integer
    paise) and the reference calculator ([refcalc/](refcalc/), Decimal) implement [docs/gst-rules.md](docs/gst-rules.md)
    separately and share no code. A property test checks they agree on hundreds of random months.
@@ -221,6 +225,7 @@ schemas/             JSON Schemas: GSTR-1, GSTR-3B, month ledger
 data/                HSN rate table, state codes
 docs/gst-rules.md    the rules both calculators implement
 docs/privacy.md      how uploads are handled today and the production privacy design
+docs/trust.md        how an owner knows the filing is right, in plain words
 frontend/            Next.js + Tailwind web app
 ```
 
