@@ -7,6 +7,8 @@ figure it files can be re-checked independently with one command.
 
 Homingo Hackathon Ed. 01 · Problem A2 "The full-stack AI firm" · Agents track.
 
+**Demo video (3.5 min): [watch on Google Drive](https://drive.google.com/file/d/1EiMq_J_oUM8gwhR47HOYYZrSlzz6b1M-/view?usp=sharing)**
+
 **Live demo: [munshi-one.vercel.app](https://munshi-one.vercel.app)**. Open a recorded sample month, or download the
 demo month from the upload form, upload it as a zip, and compare Munshi's GSTR-3B with the answer key inside it.
 The API runs on a free Render instance that sleeps when idle; if it takes too long to wake, the site falls back to a
