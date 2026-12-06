@@ -28,6 +28,9 @@ app = FastAPI(title="Munshi", version="0.1.0")
 app.add_middleware(CORSMiddleware, allow_origins=os.getenv("MUNSHI_CORS", "http://localhost:3000").split(","),
                    allow_methods=["*"], allow_headers=["*"])
 CASES: dict[str, Case] = {}
+# Model answers for visitors' uploads must not outlive their case, so the API never adds to recordings/
+# (it still reads the committed ones, which is how the sample months replay without spending free quota).
+get_router().recordings.save = False
 
 
 def _case(case_id: str) -> Case:
@@ -113,7 +116,7 @@ async def create_case(name: str = Form(...), gstin: str = Form(...), period: str
     ok, why = validate(gstin)
     if not ok:
         raise HTTPException(422, f"GSTIN is not valid: {why}")
-    case_id = uuid.uuid4().hex[:10]
+    case_id = uuid.uuid4().hex  # 128 random bits: the id in the case link is what keeps the case private
     inputs = DATA_DIR / case_id / "inputs"
     (inputs / "invoices").mkdir(parents=True)
     (inputs / "business.json").write_text(json.dumps({"name": name, "gstin": gstin.upper(), "state_code": gstin[:2],
@@ -142,9 +145,8 @@ def sample_case(archetype: str = "kirana", seed: int = 42, background: bool = Fa
     return _view(c)
 
 
-@app.get("/cases")
-def list_cases():
-    return [{"case_id": c.case_id, "status": c.status, "business": c.business.get("name")} for c in CASES.values()]
+# There is deliberately no endpoint that lists cases: a case is reachable only by its unguessable id,
+# so one visitor cannot browse another's uploads. See docs/privacy.md.
 
 
 @app.get("/cases/{case_id}")
@@ -215,7 +217,10 @@ def verify_case(case_id: str):
 
 @app.delete("/cases/{case_id}")
 def delete_case(case_id: str):
+    """Erase a case now: its uploads, working files and returns, and the in-memory record."""
     c = CASES.pop(case_id, None)
     if c:
-        shutil.rmtree(c.workdir.parent, ignore_errors=True)
+        shutil.rmtree(c.workdir.parent, ignore_errors=True)  # DATA_DIR/<id>: uploads (inputs/) and work/
+        if c.inputs.parent.parent == DATA_DIR / "samples":  # a generated sample keeps its inputs apart
+            shutil.rmtree(c.inputs.parent, ignore_errors=True)
     return {"deleted": bool(c)}

@@ -4,6 +4,10 @@
 Input tax credit used: IGST 0.00, CGST 19,796.53, SGST 19,796.53.
 Rs 285.12 of credit is waiting for your suppliers to file; it is not claimed yet.
 
+## Your month in numbers
+Sales Rs 438,270.00, expenses Rs 246,080.90, so **profit Rs 192,189.10** before stock changes and depreciation. These figures leave out GST you collect or claim back.
+Apart from stock and purchases, your biggest cost was rent at Rs 26,800.00.
+
 ## Decisions made this month
 - Munshi could not read invoices/purchase_03.jpg with enough confidence. Please key in the invoice fields. **Enter the fields**
 - Munshi could not read invoices/purchase_04.jpg with enough confidence. Please key in the invoice fields. **Enter the fields**

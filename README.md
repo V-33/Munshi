@@ -80,6 +80,10 @@ downloadable demo month and its answer key. Deployment (Vercel for the site, Ren
 
 The rule: **the code that produces a filing never grades it.**
 
+For the owner's side of this, in plain words: [docs/trust.md](docs/trust.md), **how an owner knows the filing is
+right**. *"You don't have to trust us. Your bills, your bank and the government's own record all agree, and if we're
+ever wrong, we pay."* Seven points, each marked as in the demo today or planned.
+
 1. **Two independent calculators.** The pipeline's tax tool ([backend/munshi/tax.py](backend/munshi/tax.py), integer
    paise) and the reference calculator ([refcalc/](refcalc/), Decimal) implement [docs/gst-rules.md](docs/gst-rules.md)
    separately and share no code. A property test checks they agree on hundreds of random months.
@@ -163,6 +167,44 @@ Cost: [docs/economics.md](docs/economics.md) estimates 10 to 15 minutes of revie
 WhatsApp inbox; GSTR-2B download and return filing through a GST Suvidha Provider (GSP) API. The synthetic adapters
 in this repo stand in for these.
 
+## What the owner reads
+
+Returns are for the tax department; the owner gets a short note in plain words. Every figure in it comes from the
+tax tool and the P&L, never from a model. A model may reword the note, but the rewrite is thrown away unless it keeps
+every number exactly and adds none (`backend/munshi/agents/deliverable.py`).
+
+This is the note for the sample month (Hayer Electronics, electronics seed 101) after a reviewer keys in the one
+unreadable photo (the decisions are shortened here). The GST figure matches the answer key to the paisa:
+
+> **You owe Rs 133,941.04 in GST this month** (IGST 0.00, CGST 50,597.06, SGST 83,343.98).
+> Input tax credit used: IGST 171,687.12, CGST 126,944.81, SGST 126,944.81.
+>
+> **Your month in numbers:** Sales Rs 3,108,432.08, expenses Rs 2,378,699.60, so **profit Rs 729,732.48** before
+> stock changes and depreciation. These figures leave out GST you collect or claim back.
+> Apart from stock and purchases, your biggest cost was rent at Rs 36,980.00.
+>
+> **Decisions made this month:** the unreadable bill was keyed in by hand; a WhatsApp copy of a bill was discarded;
+> a Rs 13,017 payment with no bill was booked as a business purchase without GST credit.
+
+When credit is held back because a supplier has not filed yet, or unused credit carries forward, the note says so
+with the amount.
+
+## Data protection
+
+The live demo is for **synthetic data only**: it runs on free AI model tiers, and Google's free Gemini tier may use
+inputs to improve its products. Full details in [docs/privacy.md](docs/privacy.md).
+
+* **Nothing is kept.** No database: uploads live on the API's temporary disk (`/tmp` on Render's free plan) and are
+  erased when it restarts. A finished case has a **Delete this case** button that erases its files at once.
+* **Cases are private by link.** No endpoint lists cases; each upload gets a 128-bit random id.
+* **Keys stay on the server.** Model API keys are set only in Render, never in the repo or the web app.
+* **Documents are data, not instructions.** Instruction-like text in a bill is ignored and flagged to a person.
+* **Production design** (not built yet): paid model tiers that do not train on customer data, storage in India,
+  DPDP Act 2023 compliance, read-only bank data via Account Aggregator consent, filing through a GSP with the owner's
+  OTP (never the portal password), per-case access with an audit log, encryption at rest, and raw images deleted
+  after 90 days while books are kept as long as GST law requires.
+* **Trust in the numbers:** every return can be re-checked independently with `make verify`.
+
 ## Scope
 
 In: regular taxpayer, monthly returns, B2B and B2C, intra- and inter-state, nil/exempt and non-GST lines, credit
@@ -182,6 +224,8 @@ golden/              5 hand-worked cases
 schemas/             JSON Schemas: GSTR-1, GSTR-3B, month ledger
 data/                HSN rate table, state codes
 docs/gst-rules.md    the rules both calculators implement
+docs/privacy.md      how uploads are handled today and the production privacy design
+docs/trust.md        how an owner knows the filing is right, in plain words
 frontend/            Next.js + Tailwind web app
 ```
 

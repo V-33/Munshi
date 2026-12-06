@@ -34,6 +34,12 @@ export default function Home() {
   const live = health === "live";
   const [busy, setBusy] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
+  const [deleted, setDeleted] = useState(false);
+  useEffect(() => {
+    if (!window.location.search.includes("deleted")) return;
+    setDeleted(true);
+    window.history.replaceState(null, "", window.location.pathname);
+  }, []);
   const [gstin, setGstin] = useState("");
   const [bizName, setBizName] = useState("");
   const [period, setPeriod] = useState("2026-11");
@@ -185,6 +191,7 @@ export default function Home() {
           </div>
 
           <form className="card space-y-4" onSubmit={upload}>
+            {deleted && <p className="rounded-lg bg-ledger-50 px-3 py-2 text-xs text-ledger-900">The case and its files were deleted from the server.</p>}
             <div>
               <h3 className="font-semibold">Upload your own month</h3>
               <p className="mt-1 text-sm text-stone-600">Invoices as PDFs or photos, the bank statement CSV, the sales register CSV and the GSTR-2B JSON.</p>
@@ -216,6 +223,12 @@ export default function Home() {
               <p className="text-sm font-medium">Drop the month&apos;s files here, or click to choose</p>
               <p className="text-xs text-stone-500">PDF, JPG, PNG, CSV, JSON, or one .zip of them all</p>
               <input ref={input} type="file" multiple className="hidden" onChange={(e) => { addFiles(Array.from(e.target.files ?? [])); e.target.value = ""; }} />
+            </div>
+            <div role="note" className="rounded-lg border border-flag-200 bg-flag-50 px-3 py-2.5 text-xs text-stone-700">
+              <span className="font-semibold text-flag-700">This is a demo. Upload sample or synthetic bills, not real ones.</span>{" "}
+              Files are read by free AI model tiers (Google&apos;s free Gemini tier may use inputs to improve its models), are kept only
+              in the server&apos;s temporary storage, and are erased when it restarts. You can delete a case yourself once it closes.{" "}
+              <a href="https://github.com/V-33/Munshi/blob/main/docs/privacy.md" target="_blank" rel="noreferrer" className="font-semibold underline underline-offset-2">How Munshi handles data</a>
             </div>
             {files.length > 0 && (
               <ul className="flex max-h-32 flex-wrap gap-1.5 overflow-auto">
