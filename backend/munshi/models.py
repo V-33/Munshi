@@ -51,6 +51,10 @@ class ExtractedDoc(BaseModel):
     confidence: float = 1.0
     method: str = "parser"  # parser | register | llm:<provider>/<model> | manual
     payment_mode: str | None = None  # from a POS register: CASH / UPI
+    # A second, independent read of the money figures and the bill number ("read twice"):
+    read_from: str | None = None  # "text" (a PDF's text layer) or "image" (a photo or scan)
+    second_read: str | None = None  # who confirmed the figures: "pdf text", "GSTR-2B", "<provider>/<model>"
+    unconfirmed: list[str] = []  # figures the second read did not find or read differently
 
 
 class BankTxn(BaseModel):

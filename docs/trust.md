@@ -19,6 +19,18 @@ links each bill number to the file itself, and `ledger.csv` has a Source column 
 *Planned:* clicking a figure in the return itself (say, the CGST total) to list the bills behind it. Today you
 go from bill to ledger, not from return figure to bill.
 
+A fingerprint proves which file a figure came from, not that it was read correctly. So no figure a model read
+reaches a return on one read alone:
+
+* A digital PDF: every amount and the bill number the model returned must be printed in the PDF's own text layer.
+* A photo or scan: GSTR-2B confirms it when the supplier filed the same bill for the same amount (within Rs 1).
+  Otherwise a second, different model reads the figures again.
+* If the two reads disagree, the bill goes to a person to key in from the original. If no second reader is
+  available, a person is asked to check the figures, and the month is not "ready to file" until they do.
+
+The documents table shows, for each bill, who confirmed its figures ("checked by pdf text", "checked by GSTR-2B",
+or the second model), or "read once".
+
 ## 2. Count it yourself
 
 *In the demo today.* Every bill you uploaded ends up in exactly one of two places: in the books, or set aside by a

@@ -79,3 +79,10 @@ def test_recordings_can_be_read_only(tmp_path):
     r = Router("live", provs, Recordings(tmp_path, save=False))
     r.complete(LLMRequest("t", "s", "u"))
     assert not any(tmp_path.rglob("*.json"))
+
+
+def test_a_second_read_skips_the_first_reader(tmp_path):
+    r, provs = make(tmp_path)
+    provs["groq_vision"] = Fake("groq_vision", True)
+    res = r.complete(LLMRequest("confirm", "s", "u", [Image(b"x")], exclude=("gemini",)))
+    assert res.provider == "groq_vision" and provs["gemini"].calls == 0

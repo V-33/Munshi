@@ -21,6 +21,8 @@ from .oracle import Oracle
 
 FLOORS = {"return_exact_pct": 90.0, "returns_identical_pct": 90.0, "verify_pass_pct": 100.0, "silent_error_cases": 0}
 INFO_TYPES = {"missing_document"}
+# A figure read once because no second reader answered (in replay mode, a read with no recording). Reported apart.
+READ_ONCE = "unconfirmed_read"
 
 
 def _extraction_scores(case: Case, truth_by_file: dict) -> Counter:
@@ -123,7 +125,8 @@ def run_case(case_dir: Path, out: Path) -> dict:
         else:
             missed.append(e)
     exp_keys = {(e["type"], e["ref"]) for e in expected}
-    extra = [i.id for i in items if i.type not in {"unreadable_document"} | INFO_TYPES
+    res["read_once"] = sum(1 for i in items if i.type == READ_ONCE)
+    extra = [i.id for i in items if i.type not in {"unreadable_document", READ_ONCE} | INFO_TYPES
              and not any((i.type, r) in exp_keys for r in i.refs + [i.id.split(":", 1)[1]])]
     res.update(human_touches=len(touched), manual_entry=len(manual_files), escalations_expected=len(expected),
                escalations_caught=len(caught), escalations_covered_by_manual=len(covered),
@@ -176,6 +179,7 @@ def summarise(results: list[dict]) -> dict:
         "no_touch_pct": pct("no_touch"),
         "human_touches_per_case": round(sum(r["human_touches"] for r in done) / max(1, len(done)), 2),
         "manual_entry_per_case": round(sum(r["manual_entry"] for r in done) / max(1, len(done)), 2),
+        "read_once_per_case": round(sum(r.get("read_once", 0) for r in done) / max(1, len(done)), 2),
         "bank_match_precision_pct": round(100 * tp / (tp + fp), 1) if tp + fp else 100.0,
         "bank_match_recall_pct": round(100 * tp / (tp + fn), 1) if tp + fn else 100.0,
         "extraction_field_accuracy_pct": {f: round(100 * ext[f + "_ok"] / ext[f + "_total"], 1) for f in fields},
@@ -200,6 +204,7 @@ def to_markdown(s: dict, results: list[dict], mode: str) -> str:
         ("Cases closed with no human touch", f"{s['no_touch_pct']}%"),
         ("Human touches per case (incl. manual keying)", s["human_touches_per_case"]),
         ("Photos keyed in by a human per case", s["manual_entry_per_case"]),
+        ("Photos with no second read, checked by a human, per case", s["read_once_per_case"]),
         ("Bank matching precision / recall", f"{s['bank_match_precision_pct']}% / {s['bank_match_recall_pct']}%"),
         ("Extraction field accuracy", ", ".join(f"{k} {v}%" for k, v in s["extraction_field_accuracy_pct"].items())),
         ("Seconds per case", s["seconds_per_case"]),

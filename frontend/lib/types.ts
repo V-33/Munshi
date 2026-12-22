@@ -78,6 +78,8 @@ export type CaseView = {
 export type DocRow = {
   key: string; status: string; kind: string | null; file: string | null; number: string | null; date: string | null;
   party: string | null; taxable: number | string | null; total: number | string | null; method: string | null; flags: string[];
+  /** who confirmed a model's read: "pdf text", "GSTR-2B", a second model, or "unavailable" */
+  second_read?: string | null;
 };
 
 export type VerifyResult = { verified: boolean; checks: { check: string; passed: boolean; details?: unknown[] }[] };

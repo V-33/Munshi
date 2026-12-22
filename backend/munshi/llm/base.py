@@ -32,6 +32,7 @@ class LLMRequest:
     images: list[Image] = field(default_factory=list)
     json_schema: dict | None = None
     temperature: float = 0.0
+    exclude: tuple = ()  # providers not to use, e.g. the one whose read this request double-checks
 
 
 @dataclass

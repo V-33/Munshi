@@ -51,7 +51,8 @@ Munshi is the firm that takes them on. The routine work is done by agents; peopl
 GSTR-2B; payment over Rs 5,000 with no invoice; likely duplicate; unreadable document; printed tax off by more than
 Rs 1 a line (or a wrong grand total); a bill dated outside the month; a payment whose payee name matches no bill
 but whose amount equals exactly one unpaid bill; HSN outside our rate table; instruction-like text inside a document;
-a large swing in liability vs last month; credit shown in GSTR-2B that the return does not claim (a wrong discard or a
+a large swing in liability vs last month; two independent reads of a bill's figures that disagree (a PDF's text
+layer, GSTR-2B or a second model; see [docs/trust.md](docs/trust.md)); credit shown in GSTR-2B that the return does not claim (a wrong discard or a
 misread bill number). Everything else closes on its own. A case cannot be finalised while a blocking item is open, and
 it is marked "ready to file" only when nothing at all is open and the independent verifier passes.
 

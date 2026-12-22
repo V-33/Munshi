@@ -49,7 +49,10 @@ export function Documents({ c }: { c: CaseView }) {
                     <td className="pr-2">{r.party}</td>
                     <td className="pr-2 text-stone-600">{r.kind ? KIND[r.kind] ?? r.kind : ""}</td>
                     <td className="num pr-2 text-right">{r.total != null && r.total !== "" ? rupees(Number(r.total)) : ""}</td>
-                    <td className="pr-2 text-stone-600">{method(r.method)}</td>
+                    <td className="pr-2 text-stone-600">
+                      {method(r.method)}
+                      {r.second_read && <div className={`text-[11px] ${r.second_read === "unavailable" ? "text-flag-700" : "text-stone-400"}`}>{r.second_read === "unavailable" ? "read once" : `checked by ${r.second_read}`}</div>}
+                    </td>
                     <td>
                       <span className={`chip ${STATUS[r.status] ?? "bg-stone-100"}`}>{r.status.replace("_", " ")}</span>
                       {r.flags?.map((f, i) => <div key={i} className="mt-0.5 text-[11px] text-flag-700">{f}</div>)}

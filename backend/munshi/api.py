@@ -100,7 +100,8 @@ def _documents(c: Case) -> list[dict]:
                     "date": d.date if d else None, "party": party,
                     "taxable": f"{sum(l.taxable_value for l in d.lines):.2f}" if d else None,
                     "total": f"{r['total']:.2f}" if d and r.get("total") else None,
-                    "method": d.method if d else None, "flags": list(r.get("flags", []))})
+                    "method": d.method if d else None, "second_read": d.second_read if d else None,
+                    "flags": list(r.get("flags", []))})
     return out
 
 

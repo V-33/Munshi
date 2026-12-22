@@ -230,6 +230,43 @@ class Case:
                  [("manual", "Enter the fields"), ("discard", "Not a bill for this month, discard")], "manual",
                  confidence=0.3)
 
+    def _read_twice(self, rec) -> bool:
+        """No figure a model read reaches a return on one read alone. A digital PDF's figures must be printed in its
+        own text layer (checked at extraction). A photo's figures are confirmed by GSTR-2B when the supplier filed
+        the same bill for the same amount, and otherwise read again by a different model. Any disagreement goes to a
+        person to key in; if no second reader is available, a person is asked to check the figures."""
+        d = rec["doc"]
+        if not d.method.startswith("llm:"):
+            return True  # parsed text, the sales register and a person's keying are exact
+        ref = d.file
+        if d.unconfirmed:
+            self._send_to_person(rec, f"A second read of {ref} does not confirm the {'; '.join(d.unconfirmed[:3])} "
+                                      "that Munshi read.")
+            return False
+        if d.read_from != "image" or d.second_read:
+            if d.second_read == "unavailable" and self.answer(f"unconfirmed_read:{ref}") == "rekey":
+                self._send_to_person(rec, f"You chose to key in {ref} yourself.")
+                return False
+            return True
+        hit = self.gstr2b.get(((d.seller_gstin or "").upper(), d.number.strip().upper())) if rec["direction"] == "purchase" else None
+        if hit and d.totals.total is not None and abs(Decimal(str(hit["val"])) - d.totals.total) <= 1:
+            d.second_read = "GSTR-2B"  # the supplier filed this bill for the same amount
+            return True
+        who, diffs = extraction.second_read_image(self.inputs / ref.split("#")[0], d)
+        if who is None:
+            d.second_read = "unavailable"
+            self.ask("unconfirmed_read", ref, f"Munshi read the figures on {ref} once and could not get a second, "
+                     "independent read to confirm them. Please check the amounts against the bill.",
+                     [("ok", "I checked the figures, they are right"), ("rekey", "Let me key it in")], "ok",
+                     blocking=False, confidence=0.5, impact=float(d.totals.total or sum(l.taxable_value for l in d.lines)))
+            return True
+        d.second_read = who
+        if diffs:
+            d.unconfirmed = diffs
+            self._send_to_person(rec, f"Two independent reads of {ref} disagree: {'; '.join(diffs[:3])}.")
+            return False
+        return True
+
     def _check_doc(self, rec):
         """Per-document checks: rates from the table, printed tax, GSTINs, instructions, near-duplicates."""
         d, biz = rec["doc"], self.business
@@ -237,6 +274,8 @@ class Case:
         if rec["direction"] == "purchase":
             self._repair_gstin_from_2b(rec)
         if not self._gstin_readable(rec):
+            return False
+        if not self._read_twice(rec):
             return False
         party_gstin = d.buyer_gstin if rec["direction"] == "sales" else d.seller_gstin
         pos = d.place_of_supply or (biz["state_code"] if rec["direction"] == "purchase" else None)

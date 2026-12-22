@@ -67,7 +67,8 @@ class Router:
 
     def _try_chain(self, req: LLMRequest) -> LLMResult:
         first, last_err, busy = None, None, False
-        chain = [(n, o) for n, o in self._chain(req) if self.providers.get(n) is not None and self.providers[n].available()]
+        chain = [(n, o) for n, o in self._chain(req) if self.providers.get(n) is not None and self.providers[n].available()
+                 and n not in req.exclude]
         now = time.time()
         warm = [(n, o) for n, o in chain if self.cool_until.get(n, 0) <= now]
         for name, via_ocr in warm or chain:

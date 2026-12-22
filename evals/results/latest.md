@@ -13,9 +13,10 @@
 | Cases closed with no human touch | 0.0% |
 | Human touches per case (incl. manual keying) | 6.76 |
 | Photos keyed in by a human per case | 3.22 |
+| Photos with no second read, checked by a human, per case | 0.0 |
 | Bank matching precision / recall | 100.0% / 100.0% |
 | Extraction field accuracy | date 100.0%, gstin 100.0%, hsn 100.0%, line_count 100.0%, number 100.0%, taxable_value 100.0% |
-| Seconds per case | 0.22 |
+| Seconds per case | 0.17 |
 | Model calls served | none (offline) |
 
 | Case | Exact | Verified | Touches | Missed escalations | Diff (first) |
