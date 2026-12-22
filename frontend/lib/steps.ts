@@ -58,6 +58,7 @@ export const ITEM_LABEL: Record<string, string> = {
   missing_document: "Missing document",
   liability_swing: "Big change vs last month",
   payment_name_mismatch: "Payee name differs",
+  unclaimed_2b_credit: "Credit in 2B not claimed",
 };
 
 export const itemLabel = (t: string) => ITEM_LABEL[t] ?? t.replace(/_/g, " ");

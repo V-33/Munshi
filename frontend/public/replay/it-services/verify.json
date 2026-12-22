@@ -57,6 +57,11 @@
    "details": []
   },
   {
+   "check": "credit shown in GSTR-2B is claimed, or a reviewer chose to leave it out",
+   "passed": true,
+   "details": []
+  },
+  {
    "check": "every uploaded invoice is in the ledger or was discarded by a reviewer",
    "passed": true,
    "details": []

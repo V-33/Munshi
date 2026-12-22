@@ -6,6 +6,7 @@ import { client } from "@/lib/api";
 import { isReplayId } from "@/lib/replay";
 import { useCase, useReveal } from "@/lib/useCase";
 import { itemLabel } from "@/lib/steps";
+import type { CaseView } from "@/lib/types";
 import { periodLabel, rupees } from "@/lib/format";
 import { EventLog, ModelCalls, Pipeline } from "@/components/Timeline";
 import { Documents } from "@/components/Documents";
@@ -18,7 +19,15 @@ const STATUS: Record<string, [string, string]> = {
   awaiting_review: ["Needs a person", "bg-flag-100 text-flag-700"],
   qa_failed: ["QA checks failed", "bg-flag-100 text-flag-700"],
   done: ["Closed, ready to file", "bg-ledger-100 text-ledger-700"],
+  not_ready: ["Closed, not ready to file", "bg-flag-100 text-flag-700"],
 };
+
+/** "Ready to file" needs a closed month with nothing left open, warnings included, and (on the live API) the
+ * independent verifier passing. A recorded replay has no server verdict, so it goes by its open items. */
+function notReadyReasons(c: CaseView): string[] {
+  if (c.not_ready) return c.not_ready;
+  return c.review.filter((i) => i.status === "open").map((i) => `Open: ${i.question}`);
+}
 
 export default function CasePage({ params }: { params: { id: string } }) {
   const { c, error } = useCase(params.id);
@@ -47,8 +56,9 @@ export default function CasePage({ params }: { params: { id: string } }) {
   const open = c.review.filter((i) => i.status === "open" && i.blocking);
   const openNonBlocking = c.review.filter((i) => i.status === "open" && !i.blocking);
   const resolved = c.review.filter((i) => i.status === "resolved");
-  const status = running ? STATUS.running : STATUS[c.status] ?? [c.status, "bg-stone-100"];
   const done = !running && c.status === "done";
+  const notReady = done ? notReadyReasons(c) : [];
+  const status = running ? STATUS.running : done && notReady.length ? STATUS.not_ready : STATUS[c.status] ?? [c.status, "bg-stone-100"];
   const touched = c.review.filter((i) => i.status !== "withdrawn").length;
 
   return (
@@ -100,6 +110,21 @@ export default function CasePage({ params }: { params: { id: string } }) {
         <section className="rounded-xl border border-flag-200 bg-flag-50 p-5">
           <h2 className="font-semibold text-flag-700">The run stopped with an error</h2>
           <p className="num mt-1 whitespace-pre-wrap text-xs">{c.error}</p>
+        </section>
+      )}
+
+      {done && notReady.length > 0 && (
+        <section className="animate-rise rounded-xl border border-flag-200 bg-flag-50 p-5">
+          <div className="flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <h2 className="font-semibold text-flag-700">Not ready to file yet</h2>
+              <p className="mt-1 text-sm text-stone-700">The returns are drafted, but {notReady.length === 1 ? "one thing needs" : `${notReady.length} things need`} a look first.</p>
+            </div>
+            <Link href={`/cases/${c.case_id}/review`} className="btn-primary">Open the reviewer console →</Link>
+          </div>
+          <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-stone-700">
+            {notReady.map((r) => <li key={r}>{r}</li>)}
+          </ul>
         </section>
       )}
 

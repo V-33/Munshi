@@ -51,6 +51,20 @@ def check(case) -> dict:
                  and case.answer(f"not_in_2b:{d['source']['locator']}") != "claim"]
     ok("credit is claimed only on documents found in GSTR-2B (or approved by a reviewer)", not unmatched, ", ".join(unmatched))
 
+    # The reverse: credit GSTR-2B shows is claimed, unless a person decided to leave it (wrong discards, misread numbers).
+    claimed = {((d["counterparty"]["gstin"] or "").upper(), d["number"].upper()) for d in case.month["documents"]
+               if d["kind"] == "purchase_invoice" and d.get("in_gstr2b")}
+    left = {i.id.split(":", 1)[1].upper() for i in case.review.values()
+            if i.type == "unclaimed_2b_credit" and i.status == "resolved" and i.answer == "leave"}
+    decided = {((d["counterparty"]["gstin"] or "").upper(), d["number"].upper()) for d in case.month["documents"]
+               if case.answer(f"2b_value_mismatch:{d['source']['locator']}") == "defer"
+               or case.answer(f"invalid_gstin:{d['source']['locator']}") == "no_itc"}
+    unclaimed = [f"{hit.get('inum', k[1])} (Rs {hit['tax']:,.2f})" for k, hit in case.gstr2b.items()
+                 if hit.get("kind") == "invoice" and hit.get("itcavl", "Y") == "Y" and hit.get("tax")
+                 and (k[0].upper(), k[1]) not in claimed and f"{k[0]}/{hit.get('inum', k[1])}".upper() not in left
+                 and (k[0].upper(), k[1]) not in decided]
+    ok("credit shown in GSTR-2B is claimed, or a reviewer chose to leave it", not unclaimed, ", ".join(unclaimed))
+
     # Every ledger document traces to an uploaded file with the same hash.
     missing = [d["number"] for d in case.month["documents"]
                if not (Path(case.inputs) / d["source"]["file"]).exists()]

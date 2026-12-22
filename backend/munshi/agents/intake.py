@@ -106,7 +106,9 @@ def load_gstr2b(path: Path) -> dict:
     out = {}
     for s in data.get("b2b", []):
         for inv in s.get("inv", []):
-            out[(s["ctin"], inv["inum"].strip().upper())] = {"val": inv["val"], "kind": "invoice", "itcavl": inv.get("itcavl", "Y")}
+            tax = sum(it.get(k, 0) for it in inv.get("items", inv.get("itms", [])) for k in ("igst", "cgst", "sgst", "cess"))
+            out[(s["ctin"], inv["inum"].strip().upper())] = {"val": inv["val"], "kind": "invoice", "itcavl": inv.get("itcavl", "Y"),
+                                                              "tax": round(tax, 2), "inum": inv["inum"].strip()}
     for s in data.get("cdnr", []):
         for nt in s.get("nt", []):
             out[(s["ctin"], nt["ntnum"].strip().upper())] = {"val": nt["val"], "kind": "credit_note", "itcavl": nt.get("itcavl", "Y")}

@@ -9,6 +9,7 @@
     "tax type follows supplier state and place of supply",
     "net ITC <= ITC available",
     "credit is claimed only on documents found in GSTR-2B (or approved by a reviewer)",
+    "credit shown in GSTR-2B is claimed, or a reviewer chose to leave it",
     "every ledger document traces to an uploaded file",
     "every bank line is categorised or matched",
     "cash payable is never negative",

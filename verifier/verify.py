@@ -12,6 +12,8 @@ Checks
   6. GSTR-1 and GSTR-3B agree on taxable outward supplies.
   7. No document is counted twice (same party, same number).
   8. Every uploaded invoice is either in the ledger or was discarded by a recorded review decision.
+  9. The reverse of 5: credit that GSTR-2B shows is claimed, unless a recorded review decision left it out.
+     Without this, a wrong discard or a misread bill number loses real credit while every other check passes.
 """
 from __future__ import annotations
 
@@ -98,12 +100,17 @@ def verify(outputs: Path, inputs: Path) -> list[dict]:
 
     approved_claims = {r["id"].split(":", 1)[1] for r in review
                        if r["type"] in ("not_in_2b", "2b_value_mismatch") and r.get("answer") == "claim"}
-    twob = set()
+    twob, twob_credit = set(), {}
     p2b = inputs / "gstr2b.json"
     if p2b.exists():
         dd = json.loads(p2b.read_text())["data"]["docdata"]
         twob = {(s["ctin"], i["inum"].upper()) for s in dd.get("b2b", []) for i in s["inv"]}
         twob |= {(s["ctin"], n["ntnum"].upper()) for s in dd.get("cdnr", []) for n in s["nt"]}
+        for s in dd.get("b2b", []):
+            for i in s["inv"]:
+                tax = sum(it.get(k, 0) for it in i.get("items", i.get("itms", [])) for k in ("igst", "cgst", "sgst", "cess"))
+                if i.get("itcavl", "Y") == "Y" and tax > 0:
+                    twob_credit[(s["ctin"].upper(), i["inum"].strip().upper())] = (i["inum"].strip(), round(tax, 2))
     bad = [d["number"] for d in ledger["documents"]
            if d.get("in_gstr2b") and ((d["counterparty"]["gstin"] or ""), d["number"].upper()) not in twob
            and d["source"].get("locator", d["source"]["file"]) not in approved_claims]
@@ -123,6 +130,24 @@ def verify(outputs: Path, inputs: Path) -> list[dict]:
     tx1 -= sum(i["itm_det"]["txval"] for e in g1["cdnr"] for n in e["nt"] for i in n["itms"])
     tx3 = g3["sup_details"]["osup_det"]["txval"]
     check("GSTR-1 and GSTR-3B agree on taxable outward supplies", [] if abs(tx1 - tx3) < 0.005 else [f"{tx1:.2f} vs {tx3:.2f}"])
+
+    claimed = {((d["counterparty"]["gstin"] or "").upper(), d["number"].strip().upper()) for d in ledger["documents"]
+               if d["kind"] == "purchase_invoice" and d.get("in_gstr2b")}
+    by_file = {d["source"].get("locator", d["source"]["file"]): d for d in ledger["documents"]}
+    left_out = set()
+    for r in review:
+        if r.get("status") != "resolved":
+            continue
+        ref = r["id"].split(":", 1)[1]
+        if r["type"] == "unclaimed_2b_credit" and r.get("answer") == "leave":
+            ctin, _, num = ref.partition("/")
+            left_out.add((ctin.upper(), num.strip().upper()))
+        elif (r["type"], r.get("answer")) in (("2b_value_mismatch", "defer"), ("invalid_gstin", "no_itc")) and ref in by_file:
+            d = by_file[ref]
+            left_out.add(((d["counterparty"]["gstin"] or "").upper(), d["number"].strip().upper()))
+    check("credit shown in GSTR-2B is claimed, or a reviewer chose to leave it out",
+          [f"{num}: Rs {tax:,.2f} not claimed" for k, (num, tax) in sorted(twob_credit.items())
+           if k not in claimed and k not in left_out])
 
     in_ledger = {d["source"]["file"] for d in ledger["documents"]}
     decided = {r["id"].split(":", 1)[1] for r in review if r.get("answer") == "discard"}

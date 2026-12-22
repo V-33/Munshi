@@ -51,7 +51,9 @@ Munshi is the firm that takes them on. The routine work is done by agents; peopl
 GSTR-2B; payment over Rs 5,000 with no invoice; likely duplicate; unreadable document; printed tax off by more than
 Rs 1 a line (or a wrong grand total); a bill dated outside the month; a payment whose payee name matches no bill
 but whose amount equals exactly one unpaid bill; HSN outside our rate table; instruction-like text inside a document;
-a large swing in liability vs last month. Everything else closes on its own. A case cannot be finalised while a blocking item is open.
+a large swing in liability vs last month; credit shown in GSTR-2B that the return does not claim (a wrong discard or a
+misread bill number). Everything else closes on its own. A case cannot be finalised while a blocking item is open, and
+it is marked "ready to file" only when nothing at all is open and the independent verifier passes.
 
 **LLMs read and judge; code calculates.** The model may read an HSN code off an invoice; the rate always comes from
 [data/hsn_rates.csv](data/hsn_rates.csv), built from the CBIC rate notifications as amended from 22 Sept 2025.
@@ -96,8 +98,9 @@ ever wrong, we pay."* Seven points, each marked as in the demo today or planned.
    pipeline code:
    GSTR-1/3B and ledger against JSON Schemas; both returns recomputed by the reference calculator to the paisa;
    every GSTIN's check digit; every ledger line traced to an uploaded file by SHA-256; credit only on documents in the
-   uploaded GSTR-2B (or approved by a reviewer); GSTR-1 and GSTR-3B agreeing on outward supplies; no document counted
-   twice; every uploaded invoice either in the ledger or discarded by a recorded decision.
+   uploaded GSTR-2B (or approved by a reviewer), and the reverse: every credit GSTR-2B shows is claimed unless a
+   recorded decision left it out; GSTR-1 and GSTR-3B agreeing on outward supplies; no document counted twice; every
+   uploaded invoice either in the ledger or discarded by a recorded decision.
 4. **Answer keys.** The synthetic generator writes the true month first, computes the true returns with the reference
    calculator, and only then renders the messy documents. `make eval` scores the pipeline against those keys.
 

@@ -167,7 +167,7 @@ export function HeroScene() {
           </div>
           <div className="stamp invisible absolute -right-4 -top-5 rotate-[-8deg] rounded-lg border-[3px] border-ledger-500 bg-paper/90 px-3 py-1 text-center font-sans text-ledger-700 shadow-lg">
             <p className="text-[13px] font-extrabold uppercase tracking-widest">Verified</p>
-            <p className="font-mono text-[10px]">12 / 12 checks</p>
+            <p className="font-mono text-[10px]">13 / 13 checks</p>
           </div>
         </div>
       </div>

@@ -41,6 +41,12 @@ portal builds from what your suppliers filed. A bill missing from 2B is held bac
 supplier", not claimed. The verifier checks this (`credit claimed only on documents in GSTR-2B (or approved by a
 reviewer)`).
 
+It also checks the other way round. Every credit your GSTR-2B shows must be claimed, unless a person decided to
+leave it out (`credit shown in GSTR-2B is claimed, or a reviewer chose to leave it out`). Otherwise a bill discarded
+by mistake, or a bill number misread so it no longer matches 2B, would quietly cost you credit while every other
+check passed. Munshi asks about each such credit, with the amount, before the month can close, and a question that
+can drop a bill in 2B (for example "discard this bill") says how much credit that gives up.
+
 *Planned:* the GST portal also auto-drafts a GSTR-3B for every business. Munshi would fetch that draft through a GST
 Suvidha Provider and show it beside its own figure; when they differ, it explains each difference. Today the owner
 can compare the two by hand on the portal.

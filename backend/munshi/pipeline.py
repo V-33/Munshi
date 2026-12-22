@@ -89,6 +89,21 @@ class Case:
     def active(self, direction=None):
         return [r for r in self.records.values() if r["status"] == "active" and (direction is None or r["direction"] == direction)]
 
+    def _2b_credit(self, rec) -> Decimal:
+        """GST credit that GSTR-2B shows for this purchase bill (0 if it is not a bill in 2B). The supplier has
+        filed it, so leaving this bill out gives up real credit: a question that can drop it says how much."""
+        d = rec.get("doc")
+        if d is None or rec.get("kind") != "purchase_invoice":
+            return Decimal(0)
+        hit = self.gstr2b.get(((d.seller_gstin or "").upper(), d.number.strip().upper()))
+        if not hit or hit.get("kind") != "invoice" or hit.get("itcavl", "Y") != "Y":
+            return Decimal(0)
+        return Decimal(str(hit.get("tax", 0)))
+
+    def _discard_label(self, rec, label: str) -> str:
+        at_stake = self._2b_credit(rec)
+        return f"{label} (gives up Rs {at_stake:,.2f} of GST credit shown in your GSTR-2B)" if at_stake else label
+
     # -------------------------------------------------------------- steps
     def step_intake(self):
         self.found = intake.classify(self.inputs)
@@ -261,7 +276,7 @@ class Case:
                 # Many bills print tax only as a total per rate, so the error shows up in the grand total.
                 asks.append(("tax_mismatch", ref, f"{ref} totals Rs {d.totals.total}, but its lines at the scheduled "
                              f"rates come to Rs {total}. The printed tax looks wrong.",
-                             [("computed", "Use the computed tax"), ("discard", "Leave this bill out")], "computed",
+                             [("computed", "Use the computed tax"), ("discard", self._discard_label(rec, "Leave this bill out"))], "computed",
                              abs(d.totals.total - total)))
         if asks and not d.method.startswith(("parser", "register", "manual", "truth")):
             # A model read whose own figures don't add up is more likely misread than misprinted: a person
@@ -275,15 +290,20 @@ class Case:
             if not ok:
                 self.ask("invalid_gstin", ref, f"The GSTIN {party_gstin} on {ref} ({d.seller_name if rec['direction'] == 'purchase' else d.buyer_name}) "
                          f"is not valid ({why}). Input tax credit cannot be claimed on it.",
-                         [("no_itc", "Book it without claiming GST credit"), ("discard", "Discard this bill")], "no_itc",
+                         [("no_itc", "Book it without claiming GST credit"), ("discard", self._discard_label(rec, "Discard this bill"))], "no_itc",
                          impact=float(total - sum(l.taxable_value for l in d.lines)), confidence=0.99)
         if d.notes and extraction.detect_instructions(d.notes):
+            at_stake = self._2b_credit(rec)
+            in_2b = (f" The supplier has filed this bill in your GSTR-2B, so discarding it gives up Rs {at_stake:,.2f} "
+                     "of GST credit.") if at_stake else ""
             self.ask("suspicious_instruction", ref, f"{ref} contains text addressed to software ('{d.notes[:120]}'). "
-                     "Munshi ignored it. No action is needed unless you think this bill is not genuine.",
-                     [("ack", "Understood"), ("discard", "Discard this bill")], "ack", blocking=False, confidence=0.9)
+                     f"Munshi ignored it. No action is needed unless you think this bill is not genuine.{in_2b}",
+                     [("ack", "Understood, keep the bill"), ("discard", self._discard_label(rec, "Discard this bill"))], "ack",
+                     blocking=False, confidence=0.9, impact=float(at_stake))
         if d.date[:7] != self.business["period"]:
             self.ask("wrong_period", ref, f"{ref} is dated {d.date}, outside {self.business['period']}.",
-                     [("discard", "Leave it out of this month"), ("keep", "Include it")], "discard", impact=float(total))
+                     [("discard", self._discard_label(rec, "Leave it out of this month")), ("keep", "Include it")], "discard",
+                     impact=float(total))
         return True
 
     def step_categorise(self):
@@ -387,7 +407,75 @@ class Case:
         for iid, item in self.review.items():  # a question whose cause has gone away is withdrawn, not left hanging
             if item.type in ("payment_without_invoice", "payment_name_mismatch") and iid not in raised:
                 item.status = "withdrawn"
+        self._check_unclaimed_2b()
         self.log("reconcile", f"{sum(1 for t in self.bank if t.matched_docs)} of {len(self.bank)} bank lines matched")
+
+    # Answers that keep a bill in the books, used when the reviewer asks to claim credit they had dropped.
+    KEEP_ANSWER = {"suspicious_instruction": "ack", "wrong_period": "keep", "tax_mismatch": "computed", "duplicate": "keep"}
+
+    def _claims_credit(self, rec) -> bool:
+        d = rec["doc"]
+        ans = self.answer(f"not_in_2b:{d.file}") or self.answer(f"2b_value_mismatch:{d.file}")
+        return (bool(rec["in_2b"]) or ans == "claim") and self.answer(f"invalid_gstin:{d.file}") != "no_itc"
+
+    def _check_unclaimed_2b(self):
+        """The reverse of the GSTR-2B match: credit the supplier has filed for us that this return does not claim.
+        A wrong discard or a misread bill number would otherwise lose that credit with every check still passing."""
+        if any(i.type in ("unreadable_document", "duplicate") and i.status == "open" for i in self.review.values()):
+            return  # a photo still to be keyed in may be the missing bill
+        by_key = {}
+        for rec in self.records.values():
+            d = rec.get("doc")
+            if d is not None and rec.get("kind") == "purchase_invoice":
+                by_key.setdefault(((d.seller_gstin or "").upper(), d.number.strip().upper()), []).append(rec)
+        raised = set()
+        for (ctin, num), hit in self.gstr2b.items():
+            if hit.get("kind") != "invoice" or hit.get("itcavl", "Y") != "Y" or not hit.get("tax"):
+                continue
+            recs = by_key.get((ctin.upper(), num), [])
+            active = [r for r in recs if r["status"] == "active"]
+            if any(self._claims_credit(r) for r in active):
+                continue
+            if any(self._open(f"{t}:{r['doc'].file}") for r in recs for t in ("2b_value_mismatch", "not_in_2b", "invalid_gstin",
+                                                                              "tax_mismatch", "wrong_period", "suspicious_instruction")):
+                continue  # its own question comes first
+            if any(self.answer(f"2b_value_mismatch:{r['doc'].file}") == "defer" or
+                   self.answer(f"invalid_gstin:{r['doc'].file}") == "no_itc" for r in active):
+                continue  # the reviewer already decided about this credit, with the amount in front of them
+            name = hit.get("inum", num)
+            amount = Decimal(str(hit["tax"]))
+            cause = None
+            for r in recs:
+                for t in ("suspicious_instruction", "wrong_period", "tax_mismatch", "duplicate"):
+                    if r["status"] == "discarded" and self.answer(f"{t}:{r['doc'].file}") == "discard":
+                        cause = (f"{t}:{r['doc'].file}", r)
+            ref = f"{ctin}/{name}"
+            raised.add(f"unclaimed_2b_credit:{ref}")
+            if cause:
+                iid, r = cause
+                self.ask("unclaimed_2b_credit", ref, f"Your GSTR-2B shows bill {name} from {ctin} with Rs {amount:,.2f} of GST "
+                         f"credit, but this return does not claim it because {r['doc'].file} was discarded. The supplier has "
+                         "filed this bill, so the credit is real unless the bill is not genuine.",
+                         [("restore", f"Keep {r['doc'].file} and claim the credit"), ("leave", "Leave the credit unclaimed")],
+                         "restore", impact=float(amount), confidence=0.9, refs=[r["doc"].file],
+                         payload={"cause": iid, "record": r["key"]})
+            else:
+                close = [r["doc"].file for rs in by_key.values() for r in rs if r["status"] == "active"
+                         and r["doc"].seller_gstin and r["doc"].seller_gstin.upper() == ctin.upper() and not self._claims_credit(r)]
+                unread = [i.id.split(":", 1)[1] for i in self.review.values()
+                          if i.type == "unreadable_document" and i.answer == "discard"]
+                why = (f"No uploaded bill matches it. {', '.join(close)} from the same supplier is not matched to GSTR-2B: "
+                       "check its bill number." if close else "No uploaded bill matches it.")
+                if unread and not close:
+                    why += f" It may be {' or '.join(unread[:3])}, discarded as unreadable."
+                self.ask("unclaimed_2b_credit", ref, f"Your GSTR-2B shows bill {name} from {ctin} with Rs {amount:,.2f} of GST "
+                         f"credit, but this return does not claim it. {why} The credit can still be claimed in a later "
+                         "month once the bill is in the books.",
+                         [("leave", "Leave it unclaimed this month")], "leave", impact=float(amount), confidence=0.9,
+                         refs=close[:1] or [self.found.get("gstr2b") or "gstr2b.json"])
+        for iid, item in self.review.items():
+            if item.type == "unclaimed_2b_credit" and iid not in raised and item.status == "open":
+                item.status = "withdrawn"
 
     def ledger(self) -> dict:
         """The approved month in the canonical format both calculators read."""
@@ -516,8 +604,14 @@ class Case:
         if item.type == "unreadable_document" and answer == "manual" and not (payload or item.payload):
             raise ValueError("manual entry needs the invoice fields in `payload`")
         item.status, item.answer, item.answered_by = "resolved", answer, by
-        if payload is not None:
+        if payload is not None and item.type != "unclaimed_2b_credit":  # that item's payload is Munshi's, not the reviewer's
             item.payload = payload
+        if item.type == "unclaimed_2b_credit" and answer == "restore":
+            cause = self.review[item.payload["cause"]]
+            cause.answer, cause.answered_by = self.KEEP_ANSWER[cause.type], by
+            rec = self.records[item.payload["record"]]
+            if rec["status"] == "discarded":
+                rec["status"] = "active"
 
     # --------------------------------------------------------- persistence
     def save(self):

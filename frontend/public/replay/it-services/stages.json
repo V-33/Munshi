@@ -3,7 +3,7 @@
  "stages": [
   {
    "view": {
-    "case_id": "sample-it_services-42-4560",
+    "case_id": "sample-it_services-42-89b9",
     "status": "awaiting_review",
     "error": null,
     "business": {
@@ -16,22 +16,22 @@
     "timeline": [
      {
       "state": "intake",
-      "at": 1796453735.6412334,
+      "at": 1797945657.2315469,
       "note": "13 invoice files, 16 bank lines"
      },
      {
       "state": "extract",
-      "at": 1796453735.7892013,
+      "at": 1797945657.3445477,
       "note": "15 documents"
      },
      {
       "state": "categorise",
-      "at": 1796453735.789833,
+      "at": 1797945657.3450556,
       "note": ""
      },
      {
       "state": "reconcile",
-      "at": 1796453735.7912652,
+      "at": 1797945657.346235,
       "note": "10 of 16 bank lines matched"
      }
     ],
@@ -341,6 +341,8 @@
     "gstr3b": null,
     "qa": null,
     "outputs": {},
+    "ready_to_file": false,
+    "not_ready": [],
     "llm_calls": [
      {
       "task": "extract_invoice",
@@ -351,7 +353,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.657451
+      "at": 1797945657.2447362
      },
      {
       "task": "extract_invoice",
@@ -362,7 +364,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.6775386
+      "at": 1797945657.260862
      },
      {
       "task": "extract_invoice",
@@ -373,7 +375,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.678027
+      "at": 1797945657.2613
      },
      {
       "task": "extract_invoice",
@@ -384,7 +386,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.6781876
+      "at": 1797945657.2614589
      },
      {
       "task": "extract_invoice",
@@ -395,7 +397,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.6913457
+      "at": 1797945657.271383
      },
      {
       "task": "extract_invoice",
@@ -406,7 +408,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.7047732
+      "at": 1797945657.2815335
      },
      {
       "task": "extract_invoice",
@@ -417,7 +419,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.7159386
+      "at": 1797945657.2901998
      },
      {
       "task": "extract_invoice",
@@ -428,7 +430,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.7168193
+      "at": 1797945657.2908657
      },
      {
       "task": "extract_invoice",
@@ -439,7 +441,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.729557
+      "at": 1797945657.3007824
      },
      {
       "task": "extract_invoice",
@@ -450,7 +452,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.7458394
+      "at": 1797945657.3134956
      },
      {
       "task": "extract_invoice",
@@ -461,7 +463,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.7587426
+      "at": 1797945657.323199
      },
      {
       "task": "extract_invoice",
@@ -472,7 +474,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.7717066
+      "at": 1797945657.3331552
      },
      {
       "task": "extract_invoice",
@@ -483,7 +485,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.7886174
+      "at": 1797945657.3442972
      },
      {
       "task": "categorise_bank_txn",
@@ -494,7 +496,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.7911606
+      "at": 1797945657.346147
      },
      {
       "task": "categorise_bank_txn",
@@ -505,7 +507,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.791206
+      "at": 1797945657.3461866
      },
      {
       "task": "categorise_bank_txn",
@@ -516,7 +518,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.79123
+      "at": 1797945657.346207
      },
      {
       "task": "categorise_bank_txn",
@@ -527,11 +529,11 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.7912495
+      "at": 1797945657.3462229
      }
     ],
     "timings": {
-     "seconds": 0.15
+     "seconds": 0.12
     },
     "documents": 12,
     "bank_lines": 16,
@@ -620,7 +622,7 @@
   },
   {
    "view": {
-    "case_id": "sample-it_services-42-4560",
+    "case_id": "sample-it_services-42-89b9",
     "status": "awaiting_review",
     "error": null,
     "business": {
@@ -633,32 +635,32 @@
     "timeline": [
      {
       "state": "intake",
-      "at": 1796453735.6412334,
+      "at": 1797945657.2315469,
       "note": "13 invoice files, 16 bank lines"
      },
      {
       "state": "extract",
-      "at": 1796453735.7892013,
+      "at": 1797945657.3445477,
       "note": "15 documents"
      },
      {
       "state": "categorise",
-      "at": 1796453735.789833,
+      "at": 1797945657.3450556,
       "note": ""
      },
      {
       "state": "reconcile",
-      "at": 1796453735.7912652,
+      "at": 1797945657.346235,
       "note": "10 of 16 bank lines matched"
      },
      {
       "state": "categorise",
-      "at": 1796453735.8205507,
+      "at": 1797945657.3646622,
       "note": ""
      },
      {
       "state": "reconcile",
-      "at": 1796453735.82177,
+      "at": 1797945657.365371,
       "note": "13 of 16 bank lines matched"
      }
     ],
@@ -1078,6 +1080,8 @@
     "gstr3b": null,
     "qa": null,
     "outputs": {},
+    "ready_to_file": false,
+    "not_ready": [],
     "llm_calls": [
      {
       "task": "extract_invoice",
@@ -1088,7 +1092,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.657451
+      "at": 1797945657.2447362
      },
      {
       "task": "extract_invoice",
@@ -1099,7 +1103,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.6775386
+      "at": 1797945657.260862
      },
      {
       "task": "extract_invoice",
@@ -1110,7 +1114,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.678027
+      "at": 1797945657.2613
      },
      {
       "task": "extract_invoice",
@@ -1121,7 +1125,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.6781876
+      "at": 1797945657.2614589
      },
      {
       "task": "extract_invoice",
@@ -1132,7 +1136,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.6913457
+      "at": 1797945657.271383
      },
      {
       "task": "extract_invoice",
@@ -1143,7 +1147,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.7047732
+      "at": 1797945657.2815335
      },
      {
       "task": "extract_invoice",
@@ -1154,7 +1158,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.7159386
+      "at": 1797945657.2901998
      },
      {
       "task": "extract_invoice",
@@ -1165,7 +1169,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.7168193
+      "at": 1797945657.2908657
      },
      {
       "task": "extract_invoice",
@@ -1176,7 +1180,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.729557
+      "at": 1797945657.3007824
      },
      {
       "task": "extract_invoice",
@@ -1187,7 +1191,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.7458394
+      "at": 1797945657.3134956
      },
      {
       "task": "extract_invoice",
@@ -1198,7 +1202,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.7587426
+      "at": 1797945657.323199
      },
      {
       "task": "extract_invoice",
@@ -1209,7 +1213,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.7717066
+      "at": 1797945657.3331552
      },
      {
       "task": "extract_invoice",
@@ -1220,7 +1224,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.7886174
+      "at": 1797945657.3442972
      },
      {
       "task": "categorise_bank_txn",
@@ -1231,7 +1235,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.7911606
+      "at": 1797945657.346147
      },
      {
       "task": "categorise_bank_txn",
@@ -1242,7 +1246,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.791206
+      "at": 1797945657.3461866
      },
      {
       "task": "categorise_bank_txn",
@@ -1253,7 +1257,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.79123
+      "at": 1797945657.346207
      },
      {
       "task": "categorise_bank_txn",
@@ -1264,7 +1268,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.7912495
+      "at": 1797945657.3462229
      },
      {
       "task": "categorise_bank_txn",
@@ -1275,11 +1279,11 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.821725
+      "at": 1797945657.3653224
      }
     ],
     "timings": {
-     "seconds": 0.15
+     "seconds": 0.12
     },
     "documents": 15,
     "bank_lines": 16,
@@ -1302,7 +1306,7 @@
   },
   {
    "view": {
-    "case_id": "sample-it_services-42-4560",
+    "case_id": "sample-it_services-42-89b9",
     "status": "done",
     "error": null,
     "business": {
@@ -1315,57 +1319,57 @@
     "timeline": [
      {
       "state": "intake",
-      "at": 1796453735.6412334,
+      "at": 1797945657.2315469,
       "note": "13 invoice files, 16 bank lines"
      },
      {
       "state": "extract",
-      "at": 1796453735.7892013,
+      "at": 1797945657.3445477,
       "note": "15 documents"
      },
      {
       "state": "categorise",
-      "at": 1796453735.789833,
+      "at": 1797945657.3450556,
       "note": ""
      },
      {
       "state": "reconcile",
-      "at": 1796453735.7912652,
+      "at": 1797945657.346235,
       "note": "10 of 16 bank lines matched"
      },
      {
       "state": "categorise",
-      "at": 1796453735.8205507,
+      "at": 1797945657.3646622,
       "note": ""
      },
      {
       "state": "reconcile",
-      "at": 1796453735.82177,
+      "at": 1797945657.365371,
       "note": "13 of 16 bank lines matched"
      },
      {
       "state": "categorise",
-      "at": 1796453735.8447618,
+      "at": 1797945657.3758116,
       "note": ""
      },
      {
       "state": "reconcile",
-      "at": 1796453735.8458369,
+      "at": 1797945657.3765163,
       "note": "13 of 16 bank lines matched"
      },
      {
       "state": "tax",
-      "at": 1796453735.8529525,
+      "at": 1797945657.3775156,
       "note": "cash payable Rs 39295.54"
      },
      {
       "state": "qa",
-      "at": 1796453735.8588035,
+      "at": 1797945657.381225,
       "note": "passed"
      },
      {
       "state": "deliver",
-      "at": 1796453735.860549,
+      "at": 1797945657.3821952,
       "note": "10 files"
      }
     ],
@@ -1940,6 +1944,7 @@
       "tax type follows supplier state and place of supply",
       "net ITC <= ITC available",
       "credit is claimed only on documents found in GSTR-2B (or approved by a reviewer)",
+      "credit shown in GSTR-2B is claimed, or a reviewer chose to leave it",
       "every ledger document traces to an uploaded file",
       "every bank line is categorised or matched",
       "cash payable is never negative",
@@ -1958,6 +1963,8 @@
      "pnl": "pnl.csv",
      "owner_note": "owner_note.md"
     },
+    "ready_to_file": true,
+    "not_ready": [],
     "llm_calls": [
      {
       "task": "extract_invoice",
@@ -1968,7 +1975,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.657451
+      "at": 1797945657.2447362
      },
      {
       "task": "extract_invoice",
@@ -1979,7 +1986,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.6775386
+      "at": 1797945657.260862
      },
      {
       "task": "extract_invoice",
@@ -1990,7 +1997,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.678027
+      "at": 1797945657.2613
      },
      {
       "task": "extract_invoice",
@@ -2001,7 +2008,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.6781876
+      "at": 1797945657.2614589
      },
      {
       "task": "extract_invoice",
@@ -2012,7 +2019,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.6913457
+      "at": 1797945657.271383
      },
      {
       "task": "extract_invoice",
@@ -2023,7 +2030,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.7047732
+      "at": 1797945657.2815335
      },
      {
       "task": "extract_invoice",
@@ -2034,7 +2041,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.7159386
+      "at": 1797945657.2901998
      },
      {
       "task": "extract_invoice",
@@ -2045,7 +2052,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.7168193
+      "at": 1797945657.2908657
      },
      {
       "task": "extract_invoice",
@@ -2056,7 +2063,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.729557
+      "at": 1797945657.3007824
      },
      {
       "task": "extract_invoice",
@@ -2067,7 +2074,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.7458394
+      "at": 1797945657.3134956
      },
      {
       "task": "extract_invoice",
@@ -2078,7 +2085,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.7587426
+      "at": 1797945657.323199
      },
      {
       "task": "extract_invoice",
@@ -2089,7 +2096,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.7717066
+      "at": 1797945657.3331552
      },
      {
       "task": "extract_invoice",
@@ -2100,7 +2107,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.7886174
+      "at": 1797945657.3442972
      },
      {
       "task": "categorise_bank_txn",
@@ -2111,7 +2118,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.7911606
+      "at": 1797945657.346147
      },
      {
       "task": "categorise_bank_txn",
@@ -2122,7 +2129,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.791206
+      "at": 1797945657.3461866
      },
      {
       "task": "categorise_bank_txn",
@@ -2133,7 +2140,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.79123
+      "at": 1797945657.346207
      },
      {
       "task": "categorise_bank_txn",
@@ -2144,7 +2151,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.7912495
+      "at": 1797945657.3462229
      },
      {
       "task": "categorise_bank_txn",
@@ -2155,7 +2162,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.821725
+      "at": 1797945657.3653224
      },
      {
       "task": "categorise_bank_txn",
@@ -2166,7 +2173,7 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.845809
+      "at": 1797945657.3764815
      },
      {
       "task": "owner_note",
@@ -2177,11 +2184,11 @@
       "cached": false,
       "fallback_from": null,
       "error": "no recording",
-      "at": 1796453735.8604681
+      "at": 1797945657.3821099
      }
     ],
     "timings": {
-     "seconds": 0.17
+     "seconds": 0.13
     },
     "documents": 15,
     "bank_lines": 16,

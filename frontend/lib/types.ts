@@ -67,6 +67,10 @@ export type CaseView = {
   /** set when a background run crashed */
   error?: string | null;
   documents_detail?: DocRow[];
+  /** live API: closed, nothing left open (warnings included) and the independent verifier passed */
+  ready_to_file?: boolean;
+  /** live API: what stands between a closed month and "ready to file" */
+  not_ready?: string[];
   /** replay only: shown when the reviewer's choice differs from the recorded run */
   notice?: string;
 };

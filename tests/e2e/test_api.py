@@ -23,6 +23,7 @@ def test_sample_case_flow(tmp_path, monkeypatch):
             assert r.status_code == 200, r.text
             case = r.json()
     assert case["status"] == "done", case["qa"]
+    assert case["ready_to_file"] and case["not_ready"] == []
     v = client.get(f"/cases/{case['case_id']}/verify").json()
     assert v["verified"], [c for c in v["checks"] if not c["passed"]]
     assert client.get(f"/cases/{case['case_id']}/files/gstr3b.json").status_code == 200

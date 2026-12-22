@@ -39,17 +39,47 @@ def _case(case_id: str) -> Case:
     return CASES[case_id]
 
 
+def _verify(c: Case) -> dict:
+    sys.path.insert(0, str(ROOT))
+    from verifier.verify import verify
+
+    res = verify(c.workdir / "outputs", c.inputs)
+    return {"verified": all(r["passed"] for r in res), "checks": res}
+
+
+def _run(c: Case) -> None:
+    """Run the pipeline, then, if it closed the month, the independent verifier: "ready to file" needs both."""
+    c.verification = None
+    c.run(None)
+    if c.status == "done":
+        c.verification = _verify(c)
+
+
+def _ready(c: Case) -> tuple[bool, list[str]]:
+    """Ready to file only when the month is closed, nothing at all is left open (warnings included) and the
+    independent verifier passed. Otherwise say what is in the way."""
+    if c.status != "done" or getattr(c, "busy", False):
+        return False, []
+    why = [f"Open: {i.question}" for i in c.open_items(blocking_only=False)]
+    v = getattr(c, "verification", None)
+    if v is None:
+        why.append("The independent verifier has not run on these returns")
+    else:
+        why += [f"Verifier: {r['check']} ({'; '.join(map(str, r['details'][:3]))})" for r in v["checks"] if not r["passed"]]
+    return not why, why
+
+
 def _start(c: Case, background: bool) -> None:
     """Run (or resume) a case. In the background, the call returns at once and GET /cases/{id} shows progress."""
     if getattr(c, "busy", False):
         raise HTTPException(409, "the case is already running")
     if not background:
-        c.run(None)
+        _run(c)
         return
 
     def work():
         try:
-            c.run(None)
+            _run(c)
         except Exception as e:  # noqa: BLE001 - reported to the client through the case view
             c.error = f"{type(e).__name__}: {e}"
             traceback.print_exc()
@@ -84,6 +114,7 @@ def _view(c: Case) -> dict:
 
 
 def _view_once(c: Case) -> dict:
+    ready, not_ready = _ready(c)
     files = sorted(str(p.relative_to(c.inputs)) for p in c.inputs.rglob("*") if p.is_file()) if c.inputs.is_dir() else []
     return {
         "case_id": c.case_id, "status": "running" if getattr(c, "busy", False) else c.status,
@@ -92,7 +123,7 @@ def _view_once(c: Case) -> dict:
         "review": [json.loads(i.model_dump_json()) for i in list(c.review.values()) if i.status != "withdrawn"],
         "summary": c.returns["summary"] if c.returns else None,
         "gstr3b": c.returns["gstr3b"] if c.returns else None,
-        "qa": c.qa, "outputs": c.outputs, "llm_calls": c.calls_so_far(), "timings": c.timings,
+        "qa": c.qa, "outputs": c.outputs, "ready_to_file": ready, "not_ready": not_ready, "llm_calls": c.calls_so_far(), "timings": c.timings,
         "documents": len([r for r in c.records.values() if r["status"] == "active"]),
         "bank_lines": len(c.bank), "bank_matched": sum(1 for t in c.bank if t.matched_docs),
     }
@@ -208,11 +239,8 @@ def verify_case(case_id: str):
     c = _case(case_id)
     if c.status != "done":
         raise HTTPException(409, "the case is not finished")
-    sys.path.insert(0, str(ROOT))
-    from verifier.verify import verify
-
-    res = verify(c.workdir / "outputs", c.inputs)
-    return {"verified": all(r["passed"] for r in res), "checks": res}
+    c.verification = _verify(c)
+    return c.verification
 
 
 @app.delete("/cases/{case_id}")
