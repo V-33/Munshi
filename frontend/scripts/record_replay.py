@@ -31,6 +31,10 @@ from evals.oracle import Oracle  # noqa: E402
 from munshi import api  # noqa: E402
 
 
+def _public(view: dict) -> dict:
+    return {k: v for k, v in view.items() if k not in ("key", "you", "reviewers")}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--archetype", default="kirana")
@@ -45,6 +49,10 @@ def main():
 
     view = client.post(f"/cases/sample?archetype={args.archetype}&seed={args.seed}").json()
     case_id = view["case_id"]
+    # answers go in with a reviewer key, as in the live app; keys and who-is-looking never reach the recording
+    client.headers["X-Munshi-Key"] = view["key"]
+    client.headers["X-Munshi-Key"] = client.post(f"/cases/{case_id}/reviewers", json={"name": "reviewer"}).json()["key"]
+    view = _public(view)
     case = api.CASES[case_id]
     oracle = Oracle(case.inputs.parent / "answer_key")
     stages = []
@@ -58,10 +66,9 @@ def main():
             a["by"] = "reviewer"
         stages.append({"view": view, "answers": answers})
         for a in answers:
-            r = client.post(f"/cases/{case_id}/review/{a['id']}",
-                            json={"answer": a["answer"], "payload": a["payload"], "by": "reviewer"})
+            r = client.post(f"/cases/{case_id}/review/{a['id']}", json={"answer": a["answer"], "payload": a["payload"]})
             r.raise_for_status()
-            view = r.json()
+            view = _public(r.json())
     if view["status"] != "done":
         sys.exit(f"the case ended as {view['status']}, not done")
 

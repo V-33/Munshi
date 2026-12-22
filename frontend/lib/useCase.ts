@@ -1,6 +1,7 @@
 "use client";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { client } from "./api";
+import { captureKeyFromUrl } from "./keys";
 import type { CaseView } from "./types";
 
 /** Loads a case and keeps polling while the backend is still running it (background mode). */
@@ -10,6 +11,7 @@ export function useCase(id: string) {
   const timer = useRef<ReturnType<typeof setTimeout>>();
 
   const load = useCallback(async () => {
+    captureKeyFromUrl(id); // a shared link carries its key once; after that it lives in this browser
     try {
       const v = await client.get(id);
       setC(v);

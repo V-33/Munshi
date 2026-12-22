@@ -11,6 +11,8 @@ import { periodLabel, rupees } from "@/lib/format";
 import { EventLog, ModelCalls, Pipeline } from "@/components/Timeline";
 import { Documents } from "@/components/Documents";
 import { AnswerKeyMatch } from "@/components/AnswerKeyMatch";
+import { Access } from "@/components/Access";
+import { forgetKey } from "@/lib/keys";
 import { Downloads, OwnerNote, PnL, ResultHero, VerifyPanel } from "@/components/Deliverables";
 
 const STATUS: Record<string, [string, string]> = {
@@ -30,7 +32,7 @@ function notReadyReasons(c: CaseView): string[] {
 }
 
 export default function CasePage({ params }: { params: { id: string } }) {
-  const { c, error } = useCase(params.id);
+  const { c, error, reload } = useCase(params.id);
   const total = c?.timeline.length ?? 0;
   const { shown, revealing, skip } = useReveal(params.id, total);
   const [showCalls, setShowCalls] = useState(false);
@@ -45,7 +47,10 @@ export default function CasePage({ params }: { params: { id: string } }) {
       <div className="card max-w-xl">
         <h1 className="font-semibold">This case could not be loaded</h1>
         <p className="mt-1 text-sm text-stone-600">{error}</p>
-        <p className="mt-2 text-sm text-stone-600">Cases on the free API live in memory and are lost when it restarts. Start a new one from the home page.</p>
+        <p className="mt-2 text-sm text-stone-600">
+          A case opens only with its private link, which carries a key. If you have that link, open it in this browser.
+          Cases on the free API also live in memory and are lost when it restarts. Start a new one from the home page.
+        </p>
         <Link href="/" className="btn-primary mt-4">Back to the start</Link>
       </div>
     ) : <p className="text-stone-500">Loading the case…</p>;
@@ -71,6 +76,7 @@ export default function CasePage({ params }: { params: { id: string } }) {
         </div>
         <div className="flex flex-wrap items-center gap-2">
           {isReplayId(c.case_id) && <span className="chip bg-stone-100 text-stone-600" title="Every figure comes from a recorded run of the real pipeline">Recorded run</span>}
+          {c.you && <span className="chip bg-stone-100 text-stone-600">{c.you.role === "owner" ? "You own this case" : `Reviewing as ${c.you.name}`}</span>}
           <span className={`chip ${status[1]}`}>{status[0]}</span>
         </div>
       </div>
@@ -167,7 +173,9 @@ export default function CasePage({ params }: { params: { id: string } }) {
             </section>
           )}
 
-          {done && !isReplayId(c.case_id) && <DeleteCase id={c.case_id} />}
+          {c.you?.role === "owner" && !running && <Access c={c} onChange={reload} />}
+
+          {done && c.you?.role === "owner" && <DeleteCase id={c.case_id} />}
 
           {!done && !running && open.length === 0 && openNonBlocking.length === 0 && c.status !== "qa_failed" && (
             <p className="text-sm text-stone-500">Waiting for the case to finish…</p>
@@ -214,6 +222,7 @@ function DeleteCase({ id }: { id: string }) {
     setBusy(true); setErr(null);
     try {
       await client.remove(id);
+      forgetKey(id);
       router.push("/?deleted=1");
     } catch (e) {
       setErr((e as Error).message); setBusy(false);

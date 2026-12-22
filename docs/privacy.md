@@ -16,7 +16,8 @@ what we would build before taking real customers. None of the production items a
 * **Nothing is kept.** There is no database. A case lives in the server's memory and its temporary disk, and is gone
   when the server restarts (the free host restarts it after a quiet spell and on every deploy). You can also delete
   a finished case yourself with **Delete this case**.
-* **A case is only reachable by its link.** There is no list of cases, and each case id is 128 random bits.
+* **A case opens only with its key.** There is no list of cases. The case id only names a case; every request also
+  needs a secret key. The owner gets theirs when the case is created, and can give named reviewers their own.
 * **Text in a document is data, never instructions.** A bill that tries to talk to the AI is flagged to a person,
   not obeyed.
 * **You do not have to trust our arithmetic.** Every return comes with a verifier you can run yourself
@@ -38,7 +39,8 @@ what we would build before taking real customers. None of the production items a
    document being read is sent, not the whole case. If every model is busy, a photo is read by Tesseract OCR on the
    server itself.
 
-There is no database, no analytics, no cookies and no user accounts in the demo.
+There is no database, no analytics, no cookies and no user accounts in the demo. Access keys are kept in your
+browser's local storage, only for the cases you opened.
 
 ### What the free AI tiers mean for privacy
 
@@ -50,9 +52,19 @@ There is no database, no analytics, no cookies and no user accounts in the demo.
 
 ### Who can see a case
 
-* There is no endpoint that lists cases. A case is reachable only by its id, which is in the link you were sent to
-  after uploading. Upload ids are 128-bit random (`uuid4`), so they cannot be guessed.
-* Anyone you share that link with can open the case, because the demo has no logins. Treat the link like the files.
+* There is no endpoint that lists cases, and case ids are 128-bit random (`uuid4`), samples included.
+* An id alone opens nothing. Every request needs an access key (header `X-Munshi-Key`, or `?key=` on a plain file
+  link). A missing or wrong key gets the same "no such case" answer as a missing case, so a guessed id tells nothing.
+  The server keeps only SHA-256 hashes of keys.
+* **Owner key.** Creating a case returns the owner key once; the web app keeps it in your browser and offers your
+  private link (the case link with the key) to save. The owner can read the case, answer questions, invite and
+  remove reviewers, and delete the case.
+* **Reviewer keys.** The owner makes one per reviewer, with the reviewer's name. A reviewer can read the case and
+  answer questions, but cannot delete it or invite anyone. Removing a reviewer cancels their key at once.
+* **Who decided what.** Each answer is recorded under the name on the key that made it. A name the browser sends is
+  ignored, so the review log cannot be signed as someone else.
+* These keys are not full logins: whoever holds a private link holds that key, so treat it like the files. Real
+  accounts (phone OTP, with an audit log) are in the production design below.
 * File downloads are checked so a path cannot reach outside the case's own folder (tested in `tests/e2e/test_api.py`).
 
 ### Deleting a case

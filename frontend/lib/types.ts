@@ -67,6 +67,12 @@ export type CaseView = {
   /** set when a background run crashed */
   error?: string | null;
   documents_detail?: DocRow[];
+  /** live API: who is looking, from the access key they sent */
+  you?: { role: "owner" | "reviewer"; name: string };
+  /** live API, owner only: names of the reviewers who hold a key */
+  reviewers?: string[];
+  /** live API: the owner key, only in the response that created the case */
+  key?: string;
   /** live API: closed, nothing left open (warnings included) and the independent verifier passed */
   ready_to_file?: boolean;
   /** live API: what stands between a closed month and "ready to file" */

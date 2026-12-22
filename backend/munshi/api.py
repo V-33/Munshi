@@ -4,8 +4,11 @@
 """
 from __future__ import annotations
 
+import hashlib
+import hmac
 import json
 import os
+import secrets
 import shutil
 import sys
 import threading
@@ -13,7 +16,7 @@ import traceback
 import uuid
 from pathlib import Path
 
-from fastapi import FastAPI, File, Form, HTTPException, UploadFile
+from fastapi import FastAPI, File, Form, Header, HTTPException, Query, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from pydantic import BaseModel
@@ -33,10 +36,54 @@ CASES: dict[str, Case] = {}
 get_router().recordings.save = False
 
 
-def _case(case_id: str) -> Case:
-    if case_id not in CASES:
-        raise HTTPException(404, "no such case")
-    return CASES[case_id]
+# Access keys. The case id only names a case; every request also needs a key, sent as the X-Munshi-Key header (or
+# ?key= on a plain file link). Creating a case returns its owner key once. The owner can read, answer, invite
+# reviewers and delete; a reviewer key, made by the owner with the reviewer's name, can read and answer only. A
+# review decision is recorded under the name on the key that made it, never a name the client sends. Keys are kept
+# only as SHA-256 hashes. See docs/privacy.md.
+OWNER, REVIEWER = "owner", "reviewer"
+
+
+def _hash(key: str) -> str:
+    return hashlib.sha256(key.encode()).hexdigest()
+
+
+def _new_key(c: Case, role: str, name: str) -> str:
+    key = secrets.token_urlsafe(24)
+    if not hasattr(c, "access"):
+        c.access = {}
+    c.access[_hash(key)] = {"role": role, "name": name}
+    return key
+
+
+def _who(c: Case, key: str | None) -> dict | None:
+    if not key:
+        return None
+    h = _hash(key)
+    for stored, who in getattr(c, "access", {}).items():
+        if hmac.compare_digest(stored, h):
+            return who
+    return None
+
+
+def _case(case_id: str, key: str | None = None, owner: bool = False) -> Case:
+    """The case, if the key opens it. A missing or wrong key gets the same 404 as a missing case, so a guessed id
+    tells nothing. A reviewer key on an owner-only action gets 403."""
+    c = CASES.get(case_id)
+    who = _who(c, key) if c else None
+    if who is None:
+        raise HTTPException(404, "no such case, or this link is missing its key")
+    if owner and who["role"] != OWNER:
+        raise HTTPException(403, "only the case owner can do this")
+    return c
+
+
+def _key(x_munshi_key: str | None, key: str | None) -> str | None:
+    return x_munshi_key or key
+
+
+KEY_HEADER = Header(default=None, alias="X-Munshi-Key")
+KEY_QUERY = Query(default=None, description="the access key, for plain file links that cannot send a header")
 
 
 def _verify(c: Case) -> dict:
@@ -105,13 +152,22 @@ def _documents(c: Case) -> list[dict]:
     return out
 
 
-def _view(c: Case) -> dict:
+def _view(c: Case, who: dict | None = None, key: str | None = None) -> dict:
     for _ in range(5):  # a background run may change the case while we read it; just read again
         try:
-            return _view_once(c)
+            v = _view_once(c)
+            break
         except RuntimeError:
             continue
-    return _view_once(c)
+    else:
+        v = _view_once(c)
+    if who:
+        v["you"] = {"role": who["role"], "name": who["name"]}
+        if who["role"] == OWNER:
+            v["reviewers"] = sorted(w["name"] for w in getattr(c, "access", {}).values() if w["role"] == REVIEWER)
+    if key:
+        v["key"] = key  # only in the response that creates the case or a reviewer: it is not stored in clear
+    return v
 
 
 def _view_once(c: Case) -> dict:
@@ -148,7 +204,7 @@ async def create_case(name: str = Form(...), gstin: str = Form(...), period: str
     ok, why = validate(gstin)
     if not ok:
         raise HTTPException(422, f"GSTIN is not valid: {why}")
-    case_id = uuid.uuid4().hex  # 128 random bits: the id in the case link is what keeps the case private
+    case_id = uuid.uuid4().hex  # unguessable, but it only names the case: the owner key opens it
     inputs = DATA_DIR / case_id / "inputs"
     (inputs / "invoices").mkdir(parents=True)
     (inputs / "business.json").write_text(json.dumps({"name": name, "gstin": gstin.upper(), "state_code": gstin[:2],
@@ -158,9 +214,10 @@ async def create_case(name: str = Form(...), gstin: str = Form(...), period: str
         dest = inputs / ("invoices" if Path(fname).suffix.lower() in (".pdf", ".jpg", ".jpeg", ".png") else ".") / fname
         dest.write_bytes(await f.read())
     c = Case(inputs, DATA_DIR / case_id / "work", case_id)
+    key = _new_key(c, OWNER, "owner")
     CASES[case_id] = c
     _start(c, background)
-    return _view(c)
+    return _view(c, _who(c, key), key)
 
 
 @app.post("/cases/sample")
@@ -169,12 +226,13 @@ def sample_case(archetype: str = "kirana", seed: int = 42, background: bool = Fa
     sys.path.insert(0, str(ROOT))
     from datagen.generate import write_case
 
-    case_id = f"sample-{archetype}-{seed}-{uuid.uuid4().hex[:4]}"
+    case_id = f"sample-{archetype}-{seed}-{uuid.uuid4().hex}"
     root = write_case(DATA_DIR / "samples", case_id, seed, archetype, hard=hard)
     c = Case(root / "inputs", DATA_DIR / case_id / "work", case_id)
+    key = _new_key(c, OWNER, "owner")
     CASES[case_id] = c
     _start(c, background)
-    return _view(c)
+    return _view(c, _who(c, key), key)
 
 
 # There is deliberately no endpoint that lists cases: a case is reachable only by its unguessable id,
@@ -182,43 +240,72 @@ def sample_case(archetype: str = "kirana", seed: int = 42, background: bool = Fa
 
 
 @app.get("/cases/{case_id}")
-def get_case(case_id: str):
-    return _view(_case(case_id))
+def get_case(case_id: str, x_munshi_key: str | None = KEY_HEADER, key: str | None = KEY_QUERY):
+    k = _key(x_munshi_key, key)
+    c = _case(case_id, k)
+    return _view(c, _who(c, k))
 
 
 class Answer(BaseModel):
     answer: str
     payload: dict | None = None
-    by: str = "reviewer"
+
+
+class Invite(BaseModel):
+    name: str
+
+
+@app.post("/cases/{case_id}/reviewers")
+def invite_reviewer(case_id: str, body: Invite, x_munshi_key: str | None = KEY_HEADER):
+    """The owner makes a reviewer key with the reviewer's name. Decisions made with it are recorded under that name."""
+    c = _case(case_id, x_munshi_key, owner=True)
+    name = " ".join(body.name.split())[:60]
+    if not name or name.lower() == "owner":
+        raise HTTPException(422, "give the reviewer's name")
+    if any(w["name"].lower() == name.lower() for w in getattr(c, "access", {}).values()):
+        raise HTTPException(422, f"{name} already has a key; remove it first to make a new one")
+    key = _new_key(c, REVIEWER, name)
+    return {"name": name, "key": key}
+
+
+@app.delete("/cases/{case_id}/reviewers/{name}")
+def remove_reviewer(case_id: str, name: str, x_munshi_key: str | None = KEY_HEADER):
+    c = _case(case_id, x_munshi_key, owner=True)
+    gone = [h for h, w in c.access.items() if w["role"] == REVIEWER and w["name"] == name]
+    for h in gone:
+        del c.access[h]
+    return {"removed": bool(gone)}
 
 
 @app.post("/cases/{case_id}/review/{item_id:path}")
-def answer_item(case_id: str, item_id: str, body: Answer, background: bool = False):
-    c = _case(case_id)
+def answer_item(case_id: str, item_id: str, body: Answer, background: bool = False,
+                x_munshi_key: str | None = KEY_HEADER):
+    c = _case(case_id, x_munshi_key)
+    who = _who(c, x_munshi_key)
     if getattr(c, "busy", False):
         raise HTTPException(409, "the case is running; answer once it stops")
     if item_id not in c.review:
         raise HTTPException(404, "no such review item")
     try:
-        c.resolve(item_id, body.answer, body.by, body.payload)
+        c.resolve(item_id, body.answer, who["name"], body.payload)
     except ValueError as e:
         raise HTTPException(422, str(e)) from e
     if not c.open_items():
         _start(c, background)  # resume once nothing blocking is waiting
-    return _view(c)
+    return _view(c, who)
 
 
 @app.post("/cases/{case_id}/resume")
-def resume(case_id: str, background: bool = False):
-    c = _case(case_id)
+def resume(case_id: str, background: bool = False, x_munshi_key: str | None = KEY_HEADER):
+    c = _case(case_id, x_munshi_key)
     _start(c, background)
-    return _view(c)
+    return _view(c, _who(c, x_munshi_key))
 
 
 @app.get("/cases/{case_id}/inputs/{path:path}")
-def input_file(case_id: str, path: str):
+def input_file(case_id: str, path: str, x_munshi_key: str | None = KEY_HEADER, key: str | None = KEY_QUERY):
     """An uploaded file (invoice photo or PDF, bank statement...), so a reviewer can see what they are keying in."""
-    c = _case(case_id)
+    c = _case(case_id, _key(x_munshi_key, key))
     root = c.inputs.resolve()
     target = (c.inputs / path).resolve()
     if not target.is_relative_to(root) or not target.is_file():
@@ -227,8 +314,8 @@ def input_file(case_id: str, path: str):
 
 
 @app.get("/cases/{case_id}/files/{name}")
-def download(case_id: str, name: str):
-    c = _case(case_id)
+def download(case_id: str, name: str, x_munshi_key: str | None = KEY_HEADER, key: str | None = KEY_QUERY):
+    c = _case(case_id, _key(x_munshi_key, key))
     path = (c.workdir / "outputs" / name).resolve()
     if path.parent != (c.workdir / "outputs").resolve() or not path.is_file():
         raise HTTPException(404, "no such file")
@@ -236,8 +323,8 @@ def download(case_id: str, name: str):
 
 
 @app.get("/cases/{case_id}/verify")
-def verify_case(case_id: str):
-    c = _case(case_id)
+def verify_case(case_id: str, x_munshi_key: str | None = KEY_HEADER):
+    c = _case(case_id, x_munshi_key)
     if c.status != "done":
         raise HTTPException(409, "the case is not finished")
     c.verification = _verify(c)
@@ -245,8 +332,9 @@ def verify_case(case_id: str):
 
 
 @app.delete("/cases/{case_id}")
-def delete_case(case_id: str):
-    """Erase a case now: its uploads, working files and returns, and the in-memory record."""
+def delete_case(case_id: str, x_munshi_key: str | None = KEY_HEADER):
+    """Erase a case now: its uploads, working files and returns, and the in-memory record. Owner only."""
+    _case(case_id, x_munshi_key, owner=True)
     c = CASES.pop(case_id, None)
     if c:
         shutil.rmtree(c.workdir.parent, ignore_errors=True)  # DATA_DIR/<id>: uploads (inputs/) and work/

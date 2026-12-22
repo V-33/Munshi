@@ -1,5 +1,6 @@
 import type { CaseView, VerifyResult } from "./types";
 import { replay, isReplayId } from "./replay";
+import { getKey, setKey } from "./keys";
 
 export * from "./types";
 export { rupees, rupeesShort } from "./format";
@@ -44,37 +45,56 @@ export async function checkHealth(timeoutMs = 4000): Promise<ApiHealth> {
   }
 }
 
+/** The case's access key as a header (see lib/keys.ts). */
+const keyed = (id: string, headers: Record<string, string> = {}): Record<string, string> => {
+  const k = getKey(id);
+  return k ? { ...headers, "X-Munshi-Key": k } : headers;
+};
+const keyQuery = (id: string) => {
+  const k = getKey(id);
+  return k ? `?key=${encodeURIComponent(k)}` : "";
+};
+/** A new case comes back with its owner key, once: keep it in this browser. */
+const keep = (v: CaseView) => { if (v.key) setKey(v.case_id, v.key); return v; };
+
 /** One client for both the live API and recorded replays; replay case ids start with "replay-". */
 export const client = {
   async sample(archetype: string, seed = Math.floor(Math.random() * 100000), hard = false): Promise<CaseView> {
-    return api<CaseView>(`/cases/sample?archetype=${archetype}&seed=${seed}&background=1${hard ? "&hard=1" : ""}`, { method: "POST" });
+    return keep(await api<CaseView>(`/cases/sample?archetype=${archetype}&seed=${seed}&background=1${hard ? "&hard=1" : ""}`, { method: "POST" }));
   },
   async upload(form: FormData): Promise<CaseView> {
-    return api<CaseView>(`/cases?background=1`, { method: "POST", body: form });
+    return keep(await api<CaseView>(`/cases?background=1`, { method: "POST", body: form }));
   },
   async get(id: string): Promise<CaseView> {
-    return isReplayId(id) ? replay.get(id) : api<CaseView>(`/cases/${id}`);
+    return isReplayId(id) ? replay.get(id) : api<CaseView>(`/cases/${id}`, { headers: keyed(id) });
+  },
+  /** Owner only: a key for a named reviewer. Their decisions are recorded under that name. */
+  async invite(id: string, name: string): Promise<{ name: string; key: string }> {
+    return api(`/cases/${id}/reviewers`, { method: "POST", headers: keyed(id, { "Content-Type": "application/json" }), body: JSON.stringify({ name }) });
+  },
+  async uninvite(id: string, name: string): Promise<{ removed: boolean }> {
+    return api(`/cases/${id}/reviewers/${encodeURIComponent(name)}`, { method: "DELETE", headers: keyed(id) });
   },
   async answer(id: string, itemId: string, answer: string, payload?: unknown): Promise<CaseView> {
     if (isReplayId(id)) return replay.answer(id, itemId, answer, payload);
     return api<CaseView>(`/cases/${id}/review/${encodeURIComponent(itemId)}?background=1`, {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ answer, payload, by: "reviewer" }),
+      headers: keyed(id, { "Content-Type": "application/json" }),
+      body: JSON.stringify({ answer, payload }),
     });
   },
   /** Erase a live case and its files from the server. Recorded replays have nothing on the server. */
   async remove(id: string): Promise<{ deleted: boolean }> {
     if (isReplayId(id)) return { deleted: false };
-    return api<{ deleted: boolean }>(`/cases/${id}`, { method: "DELETE" });
+    return api<{ deleted: boolean }>(`/cases/${id}`, { method: "DELETE", headers: keyed(id) });
   },
   async verify(id: string): Promise<VerifyResult> {
-    return isReplayId(id) ? replay.verify(id) : api<VerifyResult>(`/cases/${id}/verify`);
+    return isReplayId(id) ? replay.verify(id) : api<VerifyResult>(`/cases/${id}/verify`, { headers: keyed(id) });
   },
   inputUrl(id: string, path: string): string {
-    return isReplayId(id) ? replay.inputUrl(id, path) : `${API}/cases/${id}/inputs/${path.split("/").map(encodeURIComponent).join("/")}`;
+    return isReplayId(id) ? replay.inputUrl(id, path) : `${API}/cases/${id}/inputs/${path.split("/").map(encodeURIComponent).join("/")}${keyQuery(id)}`;
   },
   fileUrl(id: string, name: string): string {
-    return isReplayId(id) ? replay.fileUrl(id, name) : `${API}/cases/${id}/files/${encodeURIComponent(name)}`;
+    return isReplayId(id) ? replay.fileUrl(id, name) : `${API}/cases/${id}/files/${encodeURIComponent(name)}${keyQuery(id)}`;
   },
 };

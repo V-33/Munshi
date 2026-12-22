@@ -40,7 +40,7 @@ export default function ReviewConsole({ params }: { params: { id: string } }) {
       const v = await client.answer(c!.case_id, it.id, key, payload);
       const reject = key === "discard" || key === "hold";
       const label = key === "manual" ? "Keyed in" : reject ? "Rejected" : key === it.suggested ? "Approved" : "Overridden";
-      setStamp({ text: label, sub: `by reviewer · ${new Date().toLocaleTimeString("en-IN", { hour: "2-digit", minute: "2-digit" })}`, tone: reject ? "no" : "ok", n: Date.now() });
+      setStamp({ text: label, sub: `by ${c!.you?.name ?? "reviewer"} · ${new Date().toLocaleTimeString("en-IN", { hour: "2-digit", minute: "2-digit" })}`, tone: reject ? "no" : "ok", n: Date.now() });
       if (v.notice) setNotice(v.notice);
       // let the stamp land on this document before the console moves to the next one
       await new Promise((r) => setTimeout(r, 900));
